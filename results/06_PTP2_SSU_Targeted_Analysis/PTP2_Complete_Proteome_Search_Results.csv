@@ -1,0 +1,15 @@
+Species,Protein_ID,Protein_Length,Pfam_Domain,Pfam_Accession,Full_Evalue,Full_Score,Independent_Evalue,Domain_Score,HMM_Start,HMM_End,Protein_Start,Protein_End,Description
+Nosema_bombycis_CQ1,PTP2,217,EOB11665.1,-,1.1e-22,66.8,1.3e-22,66.6,1,87,54,131,"Polar tube protein 2 from Microsporidia
+"
+Nosema_bombycis_CQ1,PTP2,217,EOB15197.1,-,1.3e-64,203.8,1.6e-64,203.5,1,217,54,259,"Polar tube protein 2 from Microsporidia
+"
+Nosema_granulosis,PTP2,217,KAF9762372.1,-,7.5e-48,149.1,9.6e-48,148.7,1,210,51,250,"Polar tube protein 2 from Microsporidia
+"
+Vairimorpha_ceranae,PTP2,217,KAF5139732.1,-,1.5e-67,213.5,1.7e-67,213.2,1,216,58,262,"Polar tube protein 2 from Microsporidia
+"
+Encephalitozoon_intestinalis,PTP2,217,XP_003072630.1,-,4.7e-07,15.7,0.00033,6.4,5,81,79,157,"Polar tube protein 2 from Microsporidia
+"
+Encephalitozoon_intestinalis,PTP2,217,XP_003072630.1,-,4.7e-07,15.7,6.8e-05,8.6,46,89,192,235,"Polar tube protein 2 from Microsporidia
+"
+Encephalitozoon_intestinalis,PTP2,217,XP_003072983.1,-,2.6e-56,176.7,3e-56,176.5,1,213,43,243,"Polar tube protein 2 from Microsporidia
+"

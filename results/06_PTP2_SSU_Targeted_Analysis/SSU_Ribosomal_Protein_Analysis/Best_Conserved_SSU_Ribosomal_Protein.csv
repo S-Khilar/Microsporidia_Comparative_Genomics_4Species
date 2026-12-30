@@ -1,0 +1,5 @@
+Species,Protein_ID,Pfam_Name,Pfam_Accession,Independent_Evalue,HMM_Coverage_Percent
+Encephalitozoon_intestinalis,XP_003073722.1,Ribosom_S12_S23,PF00164.33,7.6e-40,98.18181818181819
+Nosema_bombycis_CQ1,EOB15500.1,Ribosom_S12_S23,PF00164.33,6.1e-40,97.27272727272728
+Nosema_granulosis,KAF9764818.1,Ribosom_S12_S23,PF00164.33,4.8e-41,98.18181818181819
+Vairimorpha_ceranae,KAF5141155.1,Ribosom_S12_S23,PF00164.33,1e-42,97.27272727272728

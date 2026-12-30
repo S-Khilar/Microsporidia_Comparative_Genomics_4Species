@@ -1,0 +1,48 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Ribosomal_S7         PF00177.29   148 KAF9761829.1         -            189   1.4e-41  132.7   0.6   1   1   4.6e-43   1.7e-41  132.5   0.6    20   148    48   189    23   189 0.90 Ribosomal protein S7p/S5e
+Ribosomal_S6e        PF01092.26   125 KAF9761841.1         -            204   9.1e-44  139.6   0.6   1   2   2.5e-45   9.1e-44  139.6   0.6    16   125     2   111     1   111 0.99 Ribosomal protein S6e
+Ribosomal_S6e        PF01092.26   125 KAF9761841.1         -            204   9.1e-44  139.6   0.6   2   2      0.53        20   -3.6   0.1    18    33   175   190   169   197 0.66 Ribosomal protein S6e
+40S_S4_C             PF16121.12    48 KAF9762109.1         -            173   5.7e-07   20.4   0.0   1   1   2.7e-08   9.9e-07   19.7   0.0    16    42   127   154   112   158 0.81 40S ribosomal protein S4 C-terminus
+Ribosomal_S11        PF00411.25   110 KAF9762453.1         -            135   9.1e-39  123.6   3.3   1   1   3.4e-40   1.2e-38  123.2   3.3     2   110    14   131    13   131 0.98 Ribosomal protein S11
+Ribosomal_S27        PF01599.28    47 KAF9762784.1         -            150     9e-07   19.9   0.2   1   2       0.3        11   -2.8   0.1     7    17    17    27    16    29 0.79 Ribosomal protein S27a
+Ribosomal_S27        PF01599.28    47 KAF9762784.1         -            150     9e-07   19.9   0.2   2   2   2.4e-08     9e-07   19.9   0.2     2    44   100   141    99   144 0.91 Ribosomal protein S27a
+Ribosomal_S7e        PF01251.25   182 KAF9762974.1         -            165   1.6e-06   19.2   6.0   1   1   1.3e-06     5e-05   14.3   6.0    45   103    37    96     2   159 0.81 Ribosomal protein S7e
+Ribosomal_S24e       PF01282.27    91 KAF9763342.1         -            131     3e-27   85.9   1.2   1   2   8.2e-29     3e-27   85.9   1.2     2    90     4    92     3    93 0.98 Ribosomal protein S24e
+Ribosomal_S24e       PF01282.27    91 KAF9763342.1         -            131     3e-27   85.9   1.2   2   2      0.33        12   -2.6   0.0    33    44   105   116    99   123 0.55 Ribosomal protein S24e
+Ribosomal_S4         PF00163.26    95 KAF9763597.1         -            177   2.4e-17   54.8   2.2   1   1   1.1e-18     4e-17   54.0   2.2     2    95     4   105     3   105 0.93 Ribosomal protein S4/S9 N-terminal domain
+Ribosomal_S3_C       PF00189.27    83 KAF9763880.1         -            214   2.6e-24   76.9   1.0   1   2      0.44        16   -2.5   0.0    59    81    16    38     9    39 0.71 Ribosomal protein S3, C-terminal domain
+Ribosomal_S3_C       PF00189.27    83 KAF9763880.1         -            214   2.6e-24   76.9   1.0   2   2   1.5e-25   5.5e-24   75.9   0.9     1    83   104   187   104   187 0.99 Ribosomal protein S3, C-terminal domain
+Ribosomal_S5         PF00333.28    65 KAF9764023.1         -            241   2.2e-25   79.8   2.6   1   1     2e-26   3.6e-25   79.1   2.6     2    65    62   125    61   125 0.98 Ribosomal protein S5, N-terminal domain
+Ribosomal_S5_C       PF03719.23    71 KAF9764023.1         -            241   3.2e-25   78.8   0.0   1   1   2.6e-26   4.9e-25   78.2   0.0     1    64   145   209   145   218 0.95 Ribosomal protein S5, C-terminal domain
+Ribosomal_S8e        PF01201.29   133 KAF9764108.1         -            258   3.8e-39  125.3   2.3   1   1   7.5e-40   2.8e-38  122.5   2.3     3   133    36   257    34   257 0.94 Ribosomal protein S8e
+Ribosomal_S10        PF00338.29    98 KAF9764116.1         -            119   1.9e-14   45.1   0.4   1   1   6.4e-16   2.4e-14   44.8   0.4     2    96    23   114    22   116 0.91 Ribosomal protein S10p/S20e
+Ribosomal_S2         PF00318.27   216 KAF9764214.1         -            263   1.6e-20   64.6   0.4   1   2   1.3e-10   4.7e-09   27.0   0.0     4    97    19   111    16   117 0.87 Ribosomal protein S2
+Ribosomal_S2         PF00318.27   216 KAF9764214.1         -            263   1.6e-20   64.6   0.4   2   2   2.3e-13   8.6e-12   36.0   0.2   149   204   117   172   113   186 0.92 Ribosomal protein S2
+Ribosomal_S13        PF00416.28   128 KAF9764293.1         -            115   9.2e-22   69.1   0.1   1   1   2.8e-23     1e-21   69.0   0.1    26   127     2   104     1   105 0.97 Ribosomal protein S13/S18
+Ribosomal_S8         PF00410.26   125 KAF9764497.1         -            127   3.1e-16   50.9   0.0   1   1   1.1e-17   4.1e-16   50.4   0.0     3   125     4   127     2   127 0.83 Ribosomal protein S8
+Ribosomal_S13        PF00416.28   128 KAF9764514.1         -            386      0.28    2.9  20.4   1   2   3.5e-05    0.0013   10.5   5.7    34   102   119   189    92   194 0.87 Ribosomal protein S13/S18
+Ribosomal_S13        PF00416.28   128 KAF9764514.1         -            386      0.28    2.9  20.4   2   2     0.075       2.8   -0.3   3.7    42    92   247   300   232   316 0.55 Ribosomal protein S13/S18
+Ribosomal_S27e       PF01667.24    55 KAF9764587.1         -            200   2.5e-05   15.3   1.5   1   1   1.8e-06   6.6e-05   13.9   1.5    10    34     4    29     2    32 0.85 Ribosomal protein S27
+Ribosomal_S8         PF00410.26   125 KAF9764650.1         -            415   0.00059   11.2   0.1   1   5     0.087       3.2   -0.9   0.1    42    66    30    55    23    96 0.73 Ribosomal protein S8
+Ribosomal_S8         PF00410.26   125 KAF9764650.1         -            415   0.00059   11.2   0.1   2   5      0.15       5.5   -1.7   0.6    20    30   152   163   116   199 0.53 Ribosomal protein S8
+Ribosomal_S8         PF00410.26   125 KAF9764650.1         -            415   0.00059   11.2   0.1   3   5     0.092       3.4   -1.0   0.4    30    67   163   195   136   219 0.49 Ribosomal protein S8
+Ribosomal_S8         PF00410.26   125 KAF9764650.1         -            415   0.00059   11.2   0.1   4   5   1.6e-05   0.00059   11.2   0.1    28    84   240   296   223   305 0.83 Ribosomal protein S8
+Ribosomal_S8         PF00410.26   125 KAF9764650.1         -            415   0.00059   11.2   0.1   5   5      0.12       4.3   -1.3   0.1    28    50   356   378   350   410 0.44 Ribosomal protein S8
+Ribosomal_S15        PF00312.29    81 KAF9764689.1         -            149   1.7e-11   35.5   0.3   1   1   6.3e-13   2.3e-11   35.0   0.3    10    71    77   140    70   148 0.84 Ribosomal protein S15
+Ribosom_S12_S23      PF00164.33   110 KAF9764818.1         -            140   3.9e-41  130.6   1.7   1   1   1.3e-42   4.8e-41  130.3   1.7     2   109    32   139    31   140 0.96 Ribosomal protein S12/S23
+Ribosomal_S19e       PF01090.27   137 KAF9764901.1         -            138   1.9e-32  103.2   0.0   1   1   5.6e-34   2.1e-32  103.0   0.0     2   132     5   134     4   138 0.94 Ribosomal protein S19e
+Ribosomal_S17        PF00366.28    68 KAF9764960.1         -            158   2.6e-25   79.7   1.0   1   2      0.34        13   -2.6   0.0    30    40     3    13     1    19 0.65 Ribosomal protein S17
+Ribosomal_S17        PF00366.28    68 KAF9764960.1         -            158   2.6e-25   79.7   1.0   2   2   1.2e-26   4.6e-25   78.9   0.6     1    67    72   141    72   142 0.98 Ribosomal protein S17
+Ribosomal_S19        PF00203.28    81 KAF9765026.1         -            143   1.5e-23   73.7   0.1   1   1   6.4e-25   2.4e-23   73.1   0.1     1    81    40   126    40   126 0.91 Ribosomal protein S19
+#
+# Program:         hmmscan
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SCAN
+# Query file:      /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Nosema_granulosis.faa
+# Target file:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/SSU_Ribosomal_Protein_Analysis/SSU_Ribosomal_Profiles.hmm
+# Option settings: hmmscan --domtblout /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/SSU_Ribosomal_Protein_Analysis/Nosema_granulosis_SSU_HMMER.domtbl --cpu 4 /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/SSU_Ribosomal_Protein_Analysis/SSU_Ribosomal_Profiles.hmm /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Nosema_granulosis.faa 
+# Current dir:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/notebooks/PTP2&SSU
+# Date:            Tue Dec 29 09:17:06 2026
+# [ok]

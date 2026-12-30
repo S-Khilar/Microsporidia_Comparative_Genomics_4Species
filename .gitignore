@@ -1,0 +1,73 @@
+﻿# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Large bioinformatics databases
+databases/Pfam/
+*.dmnd
+*.pin
+*.phr
+*.psq
+*.pdb
+*.fasta.fai
+
+# Temporary and intermediate files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# OrthoFinder intermediate files
+WorkingDirectory/
+
+# HMMER pressed database index files
+*.h3f
+*.h3i
+*.h3m
+*.h3p
+
+# BLAST database index files
+*.nhr
+*.nin
+*.nsq
+*.ndb
+*.not
+*.ntf
+*.nto
+
+# Large collections of generated OrthoFinder FASTA files
+**/Results_Dec23/MultipleSequenceAlignments/
+**/Results_Dec23/Orthogroup_Sequences/
+**/Results_Dec23/Single_Copy_Ortholog_Sequences/
+
+# Local documentation package (copies are maintained at repository root)
+Microsporidia_GitHub_Documentation_Package/
+
+# Exclude duplicate local documentation package
+Microsporidia_GitHub_Documentation_Package/
+
+# Duplicate local documentation package
+Microsporidia_GitHub_Documentation_Package/
+
+# BLAST database auxiliary files
+*.pjs
+*.pog
+*.pos
+*.pot
+*.ptf
+*.pto

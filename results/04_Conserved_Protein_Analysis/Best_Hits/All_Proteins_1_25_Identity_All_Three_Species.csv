@@ -1,0 +1,1 @@
+Reference_Protein_ID,N.g_Protein_ID,N.g_%_Identity,N.g_Query_Coverage,N.g_Subject_Coverage,N.g_Bit_Score,N.g_E_value,V.c_Protein_ID,V.c_%_Identity,V.c_Query_Coverage,V.c_Subject_Coverage,V.c_Bit_Score,V.c_E_value,E.i_Protein_ID,E.i_%_Identity,E.i_Query_Coverage,E.i_Subject_Coverage,E.i_Bit_Score,E.i_E_value,Average_Identity,Minimum_Identity

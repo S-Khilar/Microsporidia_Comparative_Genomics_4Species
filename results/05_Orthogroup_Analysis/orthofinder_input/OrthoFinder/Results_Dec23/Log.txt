@@ -1,0 +1,21 @@
+2026-12-23 08:13:44 : Started OrthoFinder version 3.2
+Command Line: /home/subha_2744/miniforge3/envs/orthofinder/bin/orthofinder -f /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/05_Orthogroup_Analysis/orthofinder_input
+
+Search program: diamond
+MSA program: famsa
+Tree program: fasttree
+Scoring matrix: BLOSUM62
+Gap extend: 1
+Gap open: 11
+
+WorkingDirectory_Base: /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/05_Orthogroup_Analysis/orthofinder_input/OrthoFinder/Results_Dec23/WorkingDirectory/
+
+Species used: 
+0: Encephalitozoon_intestinalis.faa
+1: Nosema_bombycis_CQ1.faa
+2: Nosema_granulosis.faa
+3: Vairimorpha_ceranae.faa
+
+FN_Orthogroups: /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/05_Orthogroup_Analysis/orthofinder_input/OrthoFinder/Results_Dec23/WorkingDirectory/clusters_OrthoFinder_I1.2.txt_id_pairs.txt
+WorkingDirectory_Trees: /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/05_Orthogroup_Analysis/orthofinder_input/OrthoFinder/Results_Dec23/WorkingDirectory/
+2026-12-23 08:19:18 : OrthoFinder run completed

@@ -1,0 +1,10 @@
+Pfam_Name,E.i_Protein_ID,Reference_Protein_ID,N.g_Protein_ID,V.c_Protein_ID,Average_Identity,Minimum_Identity,Maximum_Identity,Above_95_Percent_All_Pairs,Identity_Group,Pfam_Accession,Nosema_bombycis_CQ1_Protein names,Nosema_bombycis_CQ1_Gene Names,Nosema_bombycis_CQ1_Gene Ontology IDs,Nosema_bombycis_CQ1_EC number,Nosema_granulosis_Protein names,Nosema_granulosis_Gene Names,Nosema_granulosis_Gene Ontology IDs,Nosema_granulosis_EC number,Vairimorpha_ceranae_Protein names,Vairimorpha_ceranae_Gene Names,Vairimorpha_ceranae_Gene Ontology IDs,Vairimorpha_ceranae_EC number,Encephalitozoon_intestinalis_Protein names,Encephalitozoon_intestinalis_Gene Names,Encephalitozoon_intestinalis_Gene Ontology IDs,Encephalitozoon_intestinalis_EC number,Matching_Protein_Names,Shared_GO_Terms,Shared_GO_Term_Names,Matching_EC_Numbers
+40S_S4_C,XP_003073376.1,EOB14856.1,KAF9762109.1,KAF5141284.1,53.083333333333336,43.71,77.33,False,SSU_SUPPLEMENTAL,PF16121.12,,,,,,,,,,,,,,,,,,,,
+Ribosom_S12_S23,XP_003073722.1,EOB15500.1,KAF9764818.1,KAF5141155.1,80.35833333333333,73.57,92.86,False,SSU_SUPPLEMENTAL,PF00164.33,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S17,XP_003072708.1,EOB13643.1,KAF9764960.1,KAF5140713.1,72.26,60.26,95.08,False,SSU_SUPPLEMENTAL,PF00366.28,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S2,XP_003072689.1,EOB12089.1,KAF9764214.1,KAF5140679.1,61.59,52.44,76.92,False,SSU_SUPPLEMENTAL,PF00318.27,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S24e,XP_003073838.1,EOB15302.1,KAF9763342.1,KAF5141539.1,58.27,41.22,81.68,False,SSU_SUPPLEMENTAL,PF01282.27,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S27,XP_003072461.1,EOB12776.1,KAF9762784.1,KAF5140853.1,72.335,64.19,84.78,False,SSU_SUPPLEMENTAL,PF01599.28,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S3_C,XP_003073635.2,EOB14061.1,KAF9763880.1,KAF5141816.1,70.09166666666667,56.54,92.99,False,SSU_SUPPLEMENTAL,PF00189.27,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S7,XP_003072660.2,EOB13494.1,KAF9761829.1,KAF5139888.1,72.75166666666668,63.49,94.18,False,SSU_SUPPLEMENTAL,PF00177.29,,,,,,,,,,,,,,,,,,,,
+Ribosomal_S8,XP_003073624.1,EOB15270.1,KAF9764497.1,KAF5139625.1,75.72166666666668,66.14,90.55,False,SSU_SUPPLEMENTAL,PF00410.26,,,,,,,,,,,,,,,,,,,,

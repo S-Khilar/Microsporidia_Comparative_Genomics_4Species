@@ -1,0 +1,194 @@
+Pfam_Accession,Number_of_Species,Pfam_Domain,Description,Nosema_bombycis_CQ1_Protein_Count,Nosema_granulosis_Protein_Count,Vairimorpha_ceranae_Protein_Count,Encephalitozoon_intestinalis_Protein_Count
+PF00004.37,4,AAA,ATPase family associated with various cellular activities (AAA),4,3,3,3
+PF00005.34,4,ABC_tran,ABC transporter,2,2,2,2
+PF00006.33,4,ATP-synt_ab,"ATP synthase alpha/beta family, nucleotide-binding domain",3,2,2,2
+PF00009.34,4,GTP_EFTU,Elongation factor Tu GTP binding domain,4,3,2,3
+PF00022.27,4,Actin,Actin,2,1,1,1
+PF00025.28,4,Arf,ADP-ribosylation factor family,2,2,2,2
+PF00027.37,4,cNMP_binding,Cyclic nucleotide-binding domain,1,1,1,1
+PF00044.32,4,Gp_dh_N,"Glyceraldehyde 3-phosphate dehydrogenase, NAD binding domain",1,1,1,1
+PF00046.37,4,Homeodomain,Homeodomain,4,2,2,2
+PF00069.32,4,Pkinase,Protein kinase domain,7,6,5,6
+PF00070.35,4,Pyr_redox,Pyridine nucleotide-disulphide oxidoreductase,2,1,1,1
+PF00071.30,4,Ras,Ras family,2,2,2,2
+PF00083.31,4,Sugar_tr,Sugar (and other) transporter,1,1,1,1
+PF00085.27,4,Thioredoxin,Thioredoxin,1,1,2,2
+PF00091.33,4,Tubulin,"Tubulin/FtsZ family, GTPase domain",2,2,2,2
+PF00097.32,4,zf-C3HC4,"Zinc finger, C3HC4 type (RING finger)",1,1,1,1
+PF00113.29,4,Enolase_C,"Enolase, C-terminal TIM barrel domain",1,1,1,1
+PF00118.31,4,Cpn60_TCP1,TCP-1/cpn60 chaperonin family,1,1,1,1
+PF00133.29,4,tRNA-synt_1,"tRNA synthetases class I (I, L, M and V)",7,5,3,3
+PF00136.27,4,DNA_pol_B,DNA polymerase family B,1,1,1,1
+PF00149.35,4,Metallophos,Calcineurin-like phosphoesterase,2,1,1,1
+PF00154.28,4,RecA_N,RecA N-terminal domain,1,1,1,1
+PF00155.28,4,Aminotran_1_2,Aminotransferase class I and II,1,1,1,1
+PF00160.28,4,Pro_isomerase,Cyclophilin type peptidyl-prolyl cis-trans isomerase/CLD,1,1,1,1
+PF00176.30,4,SNF2-rel_dom,SNF2-related domain,2,1,2,2
+PF00179.32,4,UQ_con,Ubiquitin-conjugating enzyme,1,1,1,1
+PF00183.25,4,Hsp90_C,Hsp90 C-terminal domain,1,1,1,1
+PF00225.30,4,Kinesin,Kinesin motor domain,1,1,1,1
+PF00226.38,4,DnaJ,DnaJ domain,3,2,2,3
+PF00227.32,4,Proteasome,Proteasome subunit,2,1,1,1
+PF00233.27,4,PDEase_I,3'5'-cyclic nucleotide phosphodiesterase,1,1,1,1
+PF00249.39,4,Myb_DNA-binding,Myb-like DNA-binding domain,4,3,3,3
+PF00250.26,4,Forkhead,Forkhead domain,2,1,1,1
+PF00265.25,4,TK,Thymidine kinase,2,1,1,1
+PF00270.37,4,DEAD,DEAD/DEAH box helicase,3,2,2,3
+PF00271.39,4,Helicase_C,Helicase conserved C-terminal domain,4,4,4,4
+PF00274.27,4,Glycolytic,Fructose-bisphosphate aldolase class-I,1,1,1,1
+PF00342.25,4,PGI,Phosphoglucose isomerase,1,1,1,1
+PF00352.29,4,TBP,"Transcription factor TFIID (or TATA-binding protein, TBP)",2,1,1,1
+PF00368.25,4,HMG-CoA_red,Hydroxymethylglutaryl-coenzyme A reductase,1,1,1,1
+PF00382.25,4,TFIIB,Transcription factor TFIIB repeat,1,1,1,1
+PF00383.30,4,dCMP_cyt_deam_1,Cytidine and deoxycytidylate deaminase zinc-binding region,3,1,1,1
+PF00400.40,4,WD40,"WD domain, G-beta repeat",6,4,3,6
+PF00408.28,4,PGM_PMM_IV,"Phosphoglucomutase/phosphomannomutase, C-terminal domain",1,1,1,1
+PF00432.29,4,Prenyltrans,Prenyltransferase alpha-alpha toroid domain,2,1,1,1
+PF00439.31,4,Bromodomain,Bromodomain,2,1,1,1
+PF00448.29,4,SRP54,"SRP54-type protein, GTPase domain",2,1,1,1
+PF00493.30,4,MCM,MCM P-loop domain,1,1,1,1
+PF00535.33,4,Glycos_transf_2,Glycosyl transferase family 2,3,1,1,1
+PF00579.32,4,tRNA-synt_1b,tRNA synthetases class I (W and Y),1,1,1,1
+PF00587.31,4,tRNA-synt_2b,"tRNA synthetase class II core domain (G, H, P, S and T)",2,1,1,1
+PF00620.34,4,RhoGAP,RhoGAP domain,2,1,1,1
+PF00639.29,4,Rotamase,PPIC-type PPIASE domain,1,1,1,1
+PF00702.34,4,Hydrolase,haloacid dehalogenase-like hydrolase,4,2,2,1
+PF00808.31,4,CBFD_NFYB_HMF,Histone-like transcription factor (CBF/NF-Y) and archaeal histone,3,2,2,2
+PF00810.25,4,ER_lumen_recept,ER lumen protein retaining receptor,1,1,1,1
+PF00867.24,4,XPG_I,XPG I-region,1,1,1,1
+PF00924.26,4,MS_channel_2nd,"Mechanosensitive ion channel, beta-domain",2,1,1,1
+PF00995.30,4,Sec1,Sec1 family,1,1,1,1
+PF01096.24,4,Zn_ribbon_TFIIS,Transcription factor S-II (TFIIS),3,2,2,2
+PF01148.26,4,CTP_transf_1,Cytidylyltransferase family,1,1,1,1
+PF01154.23,4,HMG_CoA_synt_N,Hydroxymethylglutaryl-coenzyme A synthase N terminal,1,1,1,1
+PF01163.29,4,RIO1,RIO domain,1,1,1,1
+PF01230.30,4,HIT,HIT domain,3,1,1,1
+PF01248.32,4,Ribosomal_L7Ae,Ribosomal protein L7Ae/L30e/S12e/Gadd45 family,2,1,1,1
+PF01406.26,4,tRNA-synt_1e,tRNA synthetases class I (C) catalytic domain,2,2,2,2
+PF01409.26,4,tRNA-synt_2d,tRNA synthetases class II core domain (F),1,1,1,1
+PF01433.27,4,Peptidase_M1,Peptidase family M1 domain,2,1,1,1
+PF01467.33,4,CTP_transf_like,Cytidylyltransferase-like,1,1,1,1
+PF01529.26,4,DHHC,DHHC palmitoyltransferase,1,1,1,1
+PF01553.27,4,Acyltransferase,Acyltransferase,1,1,1,1
+PF01592.22,4,NifU_N,NifU-like N terminal domain,1,1,1,1
+PF01633.27,4,Choline_kinase,Choline/ethanolamine kinase,1,1,1,1
+PF01636.30,4,APH,Phosphotransferase enzyme family,1,1,1,1
+PF01853.27,4,MOZ_SAS,MOZ/SAS family,1,1,1,1
+PF01876.25,4,RNase_P_p30,RNase P subunit p30,1,1,1,1
+PF01926.31,4,MMR_HSR1,50S ribosome-binding GTPase,3,5,5,4
+PF02002.24,4,TFIIE_alpha,TFIIE alpha subunit,1,1,1,1
+PF02136.27,4,NTF2,Nuclear transport factor 2 (NTF2) domain,1,1,1,1
+PF02383.25,4,Syja_N,SacI homology domain,1,1,1,1
+PF02421.26,4,FeoB_N,Ferrous iron transport protein B,1,2,2,2
+PF02656.22,4,DUF202,Domain of unknown function (DUF202),1,1,1,1
+PF02779.30,4,Transket_pyr,"Transketolase, pyrimidine binding domain",1,1,1,1
+PF02780.26,4,Transketolase_C,"Transketolase, C-terminal domain",1,1,1,1
+PF02800.27,4,Gp_dh_C,"Glyceraldehyde 3-phosphate dehydrogenase, C-terminal domain",1,1,1,1
+PF02824.28,4,TGS,TGS domain,2,2,2,2
+PF02854.26,4,MIF4G,MIF4G domain,1,1,1,1
+PF02874.31,4,ATP-synt_ab_N,"ATP synthase alpha/beta family, beta-barrel domain",2,2,2,2
+PF02878.24,4,PGM_PMM_I,"Phosphoglucomutase/phosphomannomutase, alpha/beta/alpha domain I",1,1,1,1
+PF02969.24,4,TAF,TATA box binding protein associated factor (TAF),1,1,1,1
+PF03006.28,4,HlyIII,Haemolysin-III related,1,1,1,1
+PF03009.24,4,GDPD,Glycerophosphoryl diester phosphodiesterase family,1,1,1,1
+PF03031.26,4,NIF,NLI interacting factor-like phosphatase,1,1,1,1
+PF03104.26,4,DNA_pol_B_exo1,"DNA polymerase family B, exonuclease domain",1,1,1,1
+PF03109.23,4,ABC1,ABC1 atypical kinase-like domain,2,2,1,1
+PF03129.27,4,HGTP_anticodon,Anticodon binding domain,2,1,1,1
+PF03134.26,4,TB2_DP1_HVA22,"TB2/DP1, HVA22 family",1,1,1,1
+PF03143.25,4,GTP_EFTU_D3,Elongation factor Tu C-terminal domain,2,1,1,1
+PF03366.24,4,YEATS,YEATS family,1,1,1,1
+PF03463.23,4,eRF1_1,eRF1 domain 1,1,1,1,1
+PF03464.21,4,eRF1_2,eRF1 domain 2,1,1,1,1
+PF03465.22,4,eRF1_3,eRF1 domain 3,1,1,1,1
+PF03952.23,4,Enolase_N,"Enolase, N-terminal domain",1,1,1,1
+PF03953.23,4,Tubulin_C,Tubulin C-terminal domain,2,2,2,2
+PF04042.22,4,DNA_pol_E_B,DNA polymerase alpha/epsilon subunit B,1,1,1,1
+PF04046.23,4,PSP,PSP,1,1,1,1
+PF04055.28,4,Radical_SAM,Radical SAM superfamily,1,1,1,1
+PF04098.23,4,Rad52_Rad22,Rad52/22 family double-strand break repair protein,3,1,1,1
+PF04515.20,4,Choline_transpo,Plasma-membrane choline transporter,4,1,2,1
+PF04670.19,4,Gtr1_RagA,Gtr1/RagA G protein conserved region,1,1,1,1
+PF04677.21,4,CwfJ_C_1,Protein similar to CwfJ C-terminal,2,1,1,1
+PF04750.21,4,Far-17a_AIG1,FAR-17a/AIG1-like protein,1,1,1,1
+PF04777.20,4,Evr1_Alr,Erv1 / Alr family,1,1,1,1
+PF04851.23,4,ResIII,"Type III restriction enzyme, res subunit",4,3,4,4
+PF05175.21,4,MTS,Methyltransferase small domain,2,1,1,1
+PF05669.19,4,Med31,SOH1,2,1,1,1
+PF06046.21,4,Sec6,Exocyst complex component Sec6,1,1,1,1
+PF07500.21,4,TFIIS_M,"Transcription factor S-II (TFIIS), central domain",2,1,1,1
+PF07541.19,4,EIF_2_alpha,Eukaryotic translation initiation factor 2 alpha subunit,2,1,1,1
+PF07571.21,4,TAF6_C,TAF6 C-terminal HEAT repeat domain,1,1,1,1
+PF07690.23,4,MFS_1,Major Facilitator Superfamily,1,1,1,1
+PF07714.24,4,PK_Tyr_Ser-Thr,Protein tyrosine and serine/threonine kinase,7,6,5,6
+PF07717.23,4,OB_NTP_bind,Oligonucleotide/oligosaccharide-binding (OB)-fold,1,1,1,1
+PF07728.22,4,AAA_5,AAA domain (dynein-related subfamily),1,2,2,2
+PF07992.22,4,Pyr_redox_2,Pyridine nucleotide-disulphide oxidoreductase,3,2,2,2
+PF08264.21,4,Anticodon_1,Anticodon-binding domain of tRNA ligase,3,2,2,2
+PF08271.18,4,Zn_Ribbon_TF,TFIIB zinc-binding,1,1,1,1
+PF08423.18,4,Rad51,Rad51,2,1,1,1
+PF08477.20,4,Roc,"Ras of Complex, Roc, domain of DAPkinase",2,2,2,2
+PF08839.19,4,CDT1,DNA replication factor CDT1 like,2,1,1,1
+PF09180.18,4,ProRS-C_1,"Prolyl-tRNA synthetase, C-terminal",1,1,1,1
+PF09334.18,4,tRNA-synt_1g,tRNA synthetases class I (M),7,5,5,5
+PF09359.17,4,VTC,VTC domain,1,1,1,1
+PF10032.16,4,Pho88,Phosphate transport (Pho88),2,1,1,1
+PF10313.16,4,DUF2415,Uncharacterised protein domain (DUF2415),1,1,1,1
+PF11496.16,4,HDA2-3,Class II histone deacetylase complex subunits 2 and 3,1,1,1,1
+PF11717.15,4,Tudor-knot,RNA binding activity-knot of a chromodomain,1,1,1,1
+PF11838.16,4,ERAP1_C,ERAP1-like C-terminal domain,2,1,1,1
+PF11969.15,4,DcpS_C,Scavenger mRNA decapping enzyme C-term binding,3,1,1,1
+PF11987.15,4,IF-2,Translation-initiation factor 2,1,1,1,1
+PF12171.16,4,zf-C2H2_jaz,Zinc-finger double-stranded RNA-binding,1,1,1,1
+PF12678.14,4,zf-rbx1,RING-H2 zinc finger domain,2,2,1,2
+PF12848.14,4,ABC_tran_Xtn,ABC transporter,1,1,1,1
+PF12861.14,4,zf-ANAPC11,Anaphase-promoting complex subunit 11 RING-H2 finger,1,1,1,1
+PF12874.15,4,zf-met,Zinc-finger of C2H2 type,1,1,1,1
+PF13086.14,4,AAA_11,AAA domain,1,1,1,1
+PF13087.14,4,AAA_12,AAA domain,1,1,1,1
+PF13245.13,4,AAA_19,AAA domain,1,1,1,1
+PF13450.14,4,NAD_binding_8,NAD(P)-binding Rossmann-like domain,1,1,1,1
+PF13589.14,4,HATPase_c_3,"Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase",1,1,1,1
+PF13616.14,4,Rotamase_3,PPIC-type PPIASE domain,1,1,1,1
+PF13639.14,4,zf-RING_2,Ring finger domain,2,2,2,2
+PF13738.14,4,Pyr_redox_3,Pyridine nucleotide-disulphide oxidoreductase,2,1,1,1
+PF13921.14,4,Myb_DNA-bind_6,Myb-like DNA-binding domain,3,2,3,3
+PF13923.14,4,zf-C3HC4_2,"Zinc finger, C3HC4 type (RING finger)",1,1,1,1
+PF14260.13,4,zf-C4pol,C4-type zinc-finger of DNA polymerase delta,1,1,1,1
+PF14437.14,4,MafB19-deam,MafB19-like deaminase,2,1,1,1
+PF14531.13,4,Kinase-like,Kinase-like,3,2,1,1
+PF14551.13,4,MCM_N,MCM N-terminal domain,1,1,1,1
+PF14578.14,4,GTP_EFTU_D4,Elongation factor Tu domain 4,1,1,1,1
+PF16199.12,4,Radical_SAM_C,Radical_SAM C-terminal domain,1,1,1,1
+PF16450.13,4,Prot_ATP_ID_OB_C,Proteasomal ATPase OB C-terminal domain,1,1,1,1
+PF16796.13,4,Microtub_bd,Microtubule binding,1,1,1,1
+PF16886.13,4,ATP-synt_ab_Xtn,ATPsynthase alpha/beta subunit barrel-sandwich domain,1,1,1,1
+PF16897.12,4,MMR_HSR1_Xtn,C-terminal region of MMR_HSR1 domain,2,2,2,2
+PF17026.12,4,zf-RRPl_C4,Putative ribonucleoprotein zinc-finger pf C4 type,2,1,1,1
+PF17032.12,4,Zn_ribbon_15,zinc-ribbon family,1,1,1,1
+PF17035.12,4,BET,Bromodomain extra-terminal - transcription regulation,1,1,1,1
+PF17207.11,4,MCM_OB,MCM OB domain,1,1,1,1
+PF17772.9,4,zf-MYST,MYST family zinc finger domain,1,1,1,1
+PF17781.9,4,RPN1_RPN2_N,RPN1 N-terminal domain,2,1,1,1
+PF17855.8,4,MCM_lid,MCM AAA-lid domain,1,1,1,1
+PF17862.9,4,AAA_lid_3,AAA+ lid domain,2,1,2,2
+PF17900.7,4,Peptidase_M1_N,Peptidase M1 N-terminal domain,2,1,1,1
+PF18051.8,4,RPN1_C,26S proteasome non-ATPase regulatory subunit RPN1 C-terminal,2,1,1,1
+PF18553.9,4,PheRS_DBD3,PheRS DNA binding domain 3,1,1,1,1
+PF20305.6,4,pYEATS,prokaryotic YEATS domain,1,1,1,1
+PF21010.4,4,HA2_C,"Helicase associated domain (HA2), ratchet-like",1,1,1,1
+PF21262.5,4,RRP40_S1,"Exosome complex component RRP40, S1 domain",2,1,1,1
+PF21404.5,4,AMG1_III,"Phosphoacetylglucosamine mutase AMG1, domain III",1,1,1,1
+PF22062.4,4,OB_DPOA2,"DNA polymerase alpha subunit B, OB domain",1,1,1,1
+PF22594.4,4,GTP-eEF1A_C,GTP-eEF1A C-terminal domain-like,2,1,1,1
+PF22919.3,4,ATP-synt_VA_C,C-terminal domain of V and A type ATP synthase,3,2,2,2
+PF23302.3,4,HTH_DNAJC9,DNAJC9 HTH domain,2,1,1,1
+PF23613.3,4,ELP3_N,ELP3 N-terminal domain,1,1,1,1
+PF24805.3,4,EIF3I,EIF3I,1,1,1,1
+PF31314.1,4,DUF8860,Domain of unknown function (DUF8860),1,1,1,1
+PF31485.1,4,TUB2_C,"Tubulin beta chain-like, C-terminal domain",2,2,2,2
+PF32370.1,4,ECU10_0150_N,"ECU10_0150-like, N-terminal domain",1,1,1,1
+PF48613.1,4,DUF22996,Domain of unknown function (DUF22996),1,1,1,1
+PF48614.1,4,DUF22997,Domain of unknown function (DUF22997),1,1,1,1
+PF54205.1,4,DUF28218,Domain of unknown function (DUF28218),1,1,1,1
+PF54562.1,4,Hsp90_M,Hsp90 middle domain,1,1,1,1

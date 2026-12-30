@@ -1,0 +1,10 @@
+Pfam_Name,Average_Identity,Minimum_Identity,Maximum_Identity,Above_95_Percent_All_Pairs
+Ribosom_S12_S23,80.35833333333333,73.57,92.86,False
+Ribosomal_S8,75.72166666666668,66.14,90.55,False
+Ribosomal_S27,72.335,64.19,84.78,False
+Ribosomal_S7,72.75166666666668,63.49,94.18,False
+Ribosomal_S17,72.26,60.26,95.08,False
+Ribosomal_S3_C,70.09166666666667,56.54,92.99,False
+Ribosomal_S2,61.59,52.44,76.92,False
+40S_S4_C,53.083333333333336,43.71,77.33,False
+Ribosomal_S24e,58.27,41.22,81.68,False

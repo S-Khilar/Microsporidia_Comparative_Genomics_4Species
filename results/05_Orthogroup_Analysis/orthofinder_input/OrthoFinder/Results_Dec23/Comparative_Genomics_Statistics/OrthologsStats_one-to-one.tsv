@@ -1,0 +1,5 @@
+	Encephalitozoon_intestinalis	Nosema_bombycis_CQ1	Nosema_granulosis	Vairimorpha_ceranae
+Encephalitozoon_intestinalis	0.0	690.0	1433.0	1268.0
+Nosema_bombycis_CQ1	690.0	0.0	755.0	628.0
+Nosema_granulosis	1433.0	755.0	0.0	1302.0
+Vairimorpha_ceranae	1268.0	628.0	1302.0	0.0

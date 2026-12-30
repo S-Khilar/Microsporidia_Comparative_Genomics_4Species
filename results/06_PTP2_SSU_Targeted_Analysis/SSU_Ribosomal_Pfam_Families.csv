@@ -1,0 +1,40 @@
+Pfam_Name,Pfam_Accession,Description
+40S_S4_C,PF16121.12,40S ribosomal protein S4 C-terminus
+40S_SA_C,PF16122.11,40S ribosomal protein SA C-terminus
+AROS,PF15684.11,"Active regulator of SIRT1, or 40S ribosomal protein S19-binding 1"
+Morc6_S5,PF17942.10,Morc6 ribosomal protein S5 domain 2-like
+mS23,PF50897.1,Ribosomal protein S23-like
+Ribosomal_S10,PF00338.29,Ribosomal protein S10p/S20e
+Ribosomal_S11,PF00411.25,Ribosomal protein S11
+Ribosomal_S12,PF17487.9,Ribosomal protein S12
+Ribosomal_S13,PF00416.28,Ribosomal protein S13/S18
+Ribosomal_S14,PF00253.29,Ribosomal protein S14p/S29e
+Ribosomal_S15,PF00312.29,Ribosomal protein S15
+Ribosomal_S16,PF00886.26,Ribosomal protein S16
+Ribosomal_S17,PF00366.28,Ribosomal protein S17
+Ribosomal_S18,PF01084.28,Ribosomal protein S18
+Ribosomal_S19,PF00203.28,Ribosomal protein S19
+Ribosomal_S19e,PF01090.27,Ribosomal protein S19e
+Ribosomal_S2,PF00318.27,Ribosomal protein S2
+Ribosomal_S20p,PF01649.25,Ribosomal protein S20
+Ribosomal_S21,PF01165.27,Ribosomal protein S21
+Ribosomal_S21e,PF01249.25,Ribosomal protein S21e
+Ribosomal_S24e,PF01282.27,Ribosomal protein S24e
+Ribosomal_S26e,PF01283.25,Ribosomal protein S26e
+Ribosomal_S27,PF01599.28,Ribosomal protein S27a
+Ribosomal_S27e,PF01667.24,Ribosomal protein S27
+Ribosomal_S28e,PF01200.26,Ribosomal protein S28e
+Ribosomal_S30,PF04758.21,Ribosomal protein S30
+Ribosomal_S3_C,PF00189.27,"Ribosomal protein S3, C-terminal domain"
+Ribosomal_S4,PF00163.26,Ribosomal protein S4/S9 N-terminal domain
+Ribosomal_S5,PF00333.28,"Ribosomal protein S5, N-terminal domain"
+Ribosomal_S5_C,PF03719.23,"Ribosomal protein S5, C-terminal domain"
+Ribosomal_S6,PF01250.24,Ribosomal protein S6
+Ribosomal_S6e,PF01092.26,Ribosomal protein S6e
+Ribosomal_S7,PF00177.29,Ribosomal protein S7p/S5e
+Ribosomal_S7e,PF01251.25,Ribosomal protein S7e
+Ribosomal_S8,PF00410.26,Ribosomal protein S8
+Ribosomal_S8e,PF01201.29,Ribosomal protein S8e
+Ribosomal_S9,PF00380.27,Ribosomal protein S9/S16
+Ribosom_S12_S23,PF00164.33,Ribosomal protein S12/S23
+RPS31,PF17067.11,Ribosomal protein S31e

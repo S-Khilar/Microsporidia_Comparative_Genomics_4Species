@@ -1,0 +1,16 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+PTP2                 PF17022.11   217 XP_003072630.1       -            347   4.7e-07   15.7   2.0   1   2   0.00033   0.00033    6.4   0.0     5    81    79   157    76   185 0.75 Polar tube protein 2 from Microsporidia
+PTP2                 PF17022.11   217 XP_003072630.1       -            347   4.7e-07   15.7   2.0   2   2   6.8e-05   6.8e-05    8.6   0.5    46    89   192   235   183   240 0.83 Polar tube protein 2 from Microsporidia
+PTP2                 PF17022.11   217 XP_003072983.1       -            275   2.6e-56  176.7  15.0   1   1     3e-56     3e-56  176.5  15.0     1   213    43   243    43   248 0.96 Polar tube protein 2 from Microsporidia
+#
+# Program:         hmmscan
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SCAN
+# Query file:      /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Encephalitozoon_intestinalis.faa
+# Target file:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/PF17022.hmm
+# Option settings: hmmscan --domtblout /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/HMMER_Results/Encephalitozoon_intestinalis_PTP2.domtblout --cpu 4 /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/PF17022.hmm /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Encephalitozoon_intestinalis.faa 
+# Current dir:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/notebooks
+# Date:            Tue Dec 29 05:59:28 2026
+# [ok]

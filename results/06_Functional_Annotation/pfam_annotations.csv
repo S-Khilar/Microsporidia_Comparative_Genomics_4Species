@@ -1,0 +1,189 @@
+Protein_ID,Species,Pfam_ID,Pfam_Name,Full_Evalue,Full_Score,Domain_Independent_Evalue,Domain_Score,HMM_Start,HMM_End,Protein_Start,Protein_End,Description
+Encephalitozoon_intestinalis|XP_003072507.1,Encephalitozoon_intestinalis,PF07753.18,DUF1609,1.3e-14,55.9,1.3e-14,55.8,113,169,1,57,Protein of unknown function (DUF1609)
+Encephalitozoon_intestinalis|XP_003072508.1,Encephalitozoon_intestinalis,PF12376.15,DUF3654,4.9e-23,83.4,4.9e-23,83.4,2,138,173,312,Protein of unknown function (DUF3654)
+Encephalitozoon_intestinalis|XP_003072508.1,Encephalitozoon_intestinalis,PF32077.1,Upf0329_N,1.2e-17,65.7,4e-17,64.1,5,103,45,149,"UPF0329-like, N-terminal domain"
+Encephalitozoon_intestinalis|XP_003072656.1,Encephalitozoon_intestinalis,PF12376.15,DUF3654,5.7e-23,83.2,5.7e-23,83.2,7,125,175,298,Protein of unknown function (DUF3654)
+Encephalitozoon_intestinalis|XP_003072656.1,Encephalitozoon_intestinalis,PF32077.1,Upf0329_N,2.7e-12,48.6,8.6e-12,46.9,3,90,44,133,"UPF0329-like, N-terminal domain"
+Encephalitozoon_intestinalis|XP_003072812.1,Encephalitozoon_intestinalis,PF07753.18,DUF1609,7.6e-38,131.8,7.6e-38,131.8,4,145,380,517,Protein of unknown function (DUF1609)
+Encephalitozoon_intestinalis|XP_003072812.1,Encephalitozoon_intestinalis,PF12376.15,DUF3654,1.6e-23,85.0,1.6e-23,85.0,9,138,189,322,Protein of unknown function (DUF3654)
+Encephalitozoon_intestinalis|XP_003072812.1,Encephalitozoon_intestinalis,PF32077.1,Upf0329_N,5e-12,47.7,1.7e-11,46.0,3,99,62,159,"UPF0329-like, N-terminal domain"
+Encephalitozoon_intestinalis|XP_003073123.1,Encephalitozoon_intestinalis,PF32077.1,Upf0329_N,3.5e-30,106.0,8.3e-30,104.8,4,102,56,156,"UPF0329-like, N-terminal domain"
+Encephalitozoon_intestinalis|XP_003073123.1,Encephalitozoon_intestinalis,PF12376.15,DUF3654,4.7e-17,64.0,4.7e-17,64.0,2,60,178,236,Protein of unknown function (DUF3654)
+Encephalitozoon_intestinalis|XP_003073124.1,Encephalitozoon_intestinalis,PF07753.18,DUF1609,2.6e-70,238.1,2.6e-70,238.1,4,225,116,336,Protein of unknown function (DUF1609)
+Encephalitozoon_intestinalis|XP_003073124.1,Encephalitozoon_intestinalis,PF12376.15,DUF3654,2.2e-06,29.5,2.2e-06,29.5,86,138,6,58,Protein of unknown function (DUF3654)
+Encephalitozoon_intestinalis|XP_003073491.1,Encephalitozoon_intestinalis,PF12376.15,DUF3654,7.9e-20,73.0,7.9e-20,73.0,9,138,188,321,Protein of unknown function (DUF3654)
+Encephalitozoon_intestinalis|XP_003073491.1,Encephalitozoon_intestinalis,PF32077.1,Upf0329_N,7.4e-11,43.9,7.3e-10,40.8,3,96,60,155,"UPF0329-like, N-terminal domain"
+Encephalitozoon_intestinalis|XP_003072362.1,Encephalitozoon_intestinalis,PF09591.17,DUF2463,6.6e-20,73.5,8.2e-20,73.1,2,206,40,241,Protein of unknown function (DUF2463)
+Encephalitozoon_intestinalis|XP_003073490.2,Encephalitozoon_intestinalis,PF09591.17,DUF2463,8.3e-55,187.5,1e-54,187.2,1,207,38,248,Protein of unknown function (DUF2463)
+Encephalitozoon_intestinalis|XP_003073692.1,Encephalitozoon_intestinalis,PF09591.17,DUF2463,1.4e-15,59.3,1.9e-15,58.9,2,206,44,233,Protein of unknown function (DUF2463)
+Encephalitozoon_intestinalis|XP_003073864.1,Encephalitozoon_intestinalis,PF09591.17,DUF2463,1.2e-38,134.7,1.4e-38,134.4,1,210,43,245,Protein of unknown function (DUF2463)
+Encephalitozoon_intestinalis|XP_003073543.1,Encephalitozoon_intestinalis,PF07937.18,DUF1686,6.4e-21,76.6,1.5e-20,75.4,3,182,74,237,Protein of unknown function (DUF1686)
+Encephalitozoon_intestinalis|XP_003073598.1,Encephalitozoon_intestinalis,PF07937.18,DUF1686,2.3e-22,81.3,1.3e-21,78.9,3,182,323,486,Protein of unknown function (DUF1686)
+Encephalitozoon_intestinalis|XP_003073644.1,Encephalitozoon_intestinalis,PF07937.18,DUF1686,8e-34,118.7,1.2e-33,118.1,3,181,345,533,Protein of unknown function (DUF1686)
+Encephalitozoon_intestinalis|XP_003072231.1,Encephalitozoon_intestinalis,PF00005.34,ABC_tran,1.3e-25,92.1,2.1e-25,91.4,1,137,378,520,ABC transporter
+Encephalitozoon_intestinalis|XP_003072231.1,Encephalitozoon_intestinalis,PF00664.29,ABC_membrane,1.3e-06,29.9,2.3e-06,29.0,3,267,30,296,ABC transporter transmembrane region
+Encephalitozoon_intestinalis|XP_003072357.2,Encephalitozoon_intestinalis,PF00005.34,ABC_tran,1.3e-25,92.1,2.1e-25,91.4,1,137,378,520,ABC transporter
+Encephalitozoon_intestinalis|XP_003072357.2,Encephalitozoon_intestinalis,PF00664.29,ABC_membrane,1.3e-06,29.9,2.3e-06,29.0,3,267,30,296,ABC transporter transmembrane region
+Encephalitozoon_intestinalis|XP_003072228.1,Encephalitozoon_intestinalis,PF00186.26,DHFR_1,3.3e-29,103.1,2.7e-05,25.4,1,40,1,42,Dihydrofolate reductase
+Encephalitozoon_intestinalis|XP_003072228.1,Encephalitozoon_intestinalis,PF00186.26,DHFR_1,3.3e-29,103.1,8.6e-21,75.8,37,137,55,161,Dihydrofolate reductase
+Encephalitozoon_intestinalis|XP_003072360.1,Encephalitozoon_intestinalis,PF00186.26,DHFR_1,3.3e-29,103.1,2.7e-05,25.4,1,40,1,42,Dihydrofolate reductase
+Encephalitozoon_intestinalis|XP_003072360.1,Encephalitozoon_intestinalis,PF00186.26,DHFR_1,3.3e-29,103.1,8.6e-21,75.8,37,137,55,161,Dihydrofolate reductase
+Encephalitozoon_intestinalis|XP_003072229.1,Encephalitozoon_intestinalis,PF00303.26,Thymidylat_synt,6.9e-114,381.0,7.8e-114,380.8,1,265,10,294,Thymidylate synthase
+Encephalitozoon_intestinalis|XP_003072359.1,Encephalitozoon_intestinalis,PF00303.26,Thymidylat_synt,6.9e-114,381.0,7.8e-114,380.8,1,265,10,294,Thymidylate synthase
+Encephalitozoon_intestinalis|XP_003072230.1,Encephalitozoon_intestinalis,PF00464.26,SHMT,8.1e-160,533.3,9.3e-160,533.1,2,399,15,406,Serine hydroxymethyltransferase
+Encephalitozoon_intestinalis|XP_003072358.1,Encephalitozoon_intestinalis,PF00464.26,SHMT,8.1e-160,533.3,9.3e-160,533.1,2,399,15,406,Serine hydroxymethyltransferase
+Nosema_bombycis_CQ1|EOB13617.1,Nosema_bombycis_CQ1,PF10516.16,SHNi-TPR,5.2e-05,24.2,7.7e-05,23.6,6,29,27,50,SHNi-TPR
+Nosema_bombycis_CQ1|EOB12443.1,Nosema_bombycis_CQ1,PF00125.31,Histone,3.6e-16,60.8,3.9e-16,60.7,36,88,3,55,Core histone H2A/H2B/H3/H4 domain
+Nosema_bombycis_CQ1|EOB13927.1,Nosema_bombycis_CQ1,PF00125.31,Histone,3.6e-16,60.8,3.9e-16,60.7,36,88,3,55,Core histone H2A/H2B/H3/H4 domain
+Nosema_bombycis_CQ1|EOB13939.1,Nosema_bombycis_CQ1,PF00125.31,Histone,3.6e-16,60.8,3.9e-16,60.7,36,88,3,55,Core histone H2A/H2B/H3/H4 domain
+Nosema_bombycis_CQ1|EOB12581.1,Nosema_bombycis_CQ1,PF00179.32,UQ_con,6.1e-34,118.1,9.6e-34,117.5,1,138,4,141,Ubiquitin-conjugating enzyme
+Nosema_bombycis_CQ1|EOB14357.1,Nosema_bombycis_CQ1,PF00179.32,UQ_con,1e-29,104.4,1.7e-29,103.7,34,138,3,106,Ubiquitin-conjugating enzyme
+Nosema_bombycis_CQ1|EOB11569.1,Nosema_bombycis_CQ1,PF00118.31,Cpn60_TCP1,7.2e-28,99.0,8.3e-28,98.8,14,134,1,114,TCP-1/cpn60 chaperonin family
+Nosema_bombycis_CQ1|EOB13937.1,Nosema_bombycis_CQ1,PF00118.31,Cpn60_TCP1,8.1e-33,115.4,9.3e-33,115.2,2,114,31,139,TCP-1/cpn60 chaperonin family
+Nosema_bombycis_CQ1|EOB11572.1,Nosema_bombycis_CQ1,PF13634.13,Nucleoporin_FG,2.1e-09,39.6,0.00021,23.6,1,80,44,109,Nucleoporin FG repeat region
+Nosema_bombycis_CQ1|EOB14348.1,Nosema_bombycis_CQ1,PF13634.13,Nucleoporin_FG,5.3e-09,38.3,0.018,17.4,2,90,46,126,Nucleoporin FG repeat region
+Nosema_bombycis_CQ1|EOB14348.1,Nosema_bombycis_CQ1,PF13634.13,Nucleoporin_FG,5.3e-09,38.3,21.0,7.6,23,79,201,274,Nucleoporin FG repeat region
+Nosema_bombycis_CQ1|EOB11885.1,Nosema_bombycis_CQ1,PF00133.29,tRNA-synt_1,1.1e-16,62.2,1.3e-16,61.9,47,145,3,91,"tRNA synthetases class I (I, L, M and V)"
+Nosema_bombycis_CQ1|EOB11885.1,Nosema_bombycis_CQ1,PF09334.18,tRNA-synt_1g,2.3e-05,24.9,2.3e-05,24.9,25,79,5,59,tRNA synthetases class I (M)
+Nosema_bombycis_CQ1|EOB12025.1,Nosema_bombycis_CQ1,PF00133.29,tRNA-synt_1,1.6e-18,68.3,1.6e-18,68.3,30,81,2,53,"tRNA synthetases class I (I, L, M and V)"
+Nosema_bombycis_CQ1|EOB12025.1,Nosema_bombycis_CQ1,PF09334.18,tRNA-synt_1g,1.2e-09,38.9,1.4e-09,38.8,10,65,6,61,tRNA synthetases class I (M)
+Nosema_bombycis_CQ1|EOB12253.1,Nosema_bombycis_CQ1,PF01527.27,HTH_Tnp_1,1.4e-07,33.1,1.6e-07,32.9,16,57,2,43,Transposase
+Nosema_bombycis_CQ1|EOB12254.1,Nosema_bombycis_CQ1,PF00345.27,PapD_N,1.6e-10,42.6,2.7e-10,41.8,68,124,4,58,"Pili and flagellar-assembly chaperone, PapD N-terminal domain"
+Nosema_bombycis_CQ1|EOB12917.1,Nosema_bombycis_CQ1,PF00345.27,PapD_N,3.6e-31,109.3,4.7e-31,108.9,1,100,54,149,"Pili and flagellar-assembly chaperone, PapD N-terminal domain"
+Nosema_bombycis_CQ1|EOB12289.1,Nosema_bombycis_CQ1,PF02777.25,Sod_Fe_C,8.7e-29,101.1,8.7e-29,101.1,3,101,102,202,"Iron/manganese superoxide dismutases, C-terminal domain"
+Nosema_bombycis_CQ1|EOB12289.1,Nosema_bombycis_CQ1,PF00081.29,Sod_Fe_N,6.1e-18,66.6,6.1e-18,66.6,2,82,3,92,"Iron/manganese superoxide dismutases, alpha-hairpin domain"
+Nosema_bombycis_CQ1|EOB15374.1,Nosema_bombycis_CQ1,PF02777.25,Sod_Fe_C,1.3e-29,103.7,1.7e-29,103.4,3,101,102,202,"Iron/manganese superoxide dismutases, C-terminal domain"
+Nosema_bombycis_CQ1|EOB15374.1,Nosema_bombycis_CQ1,PF00081.29,Sod_Fe_N,2.8e-19,70.9,2.8e-19,70.9,2,82,3,92,"Iron/manganese superoxide dismutases, alpha-hairpin domain"
+Nosema_bombycis_CQ1|EOB12290.1,Nosema_bombycis_CQ1,PF13639.14,zf-RING_2,1.2e-06,30.2,1.2e-06,30.2,2,44,46,88,Ring finger domain
+Nosema_bombycis_CQ1|EOB15375.1,Nosema_bombycis_CQ1,PF13639.14,zf-RING_2,1.9e-06,29.5,1.9e-06,29.5,2,44,68,110,Ring finger domain
+Nosema_bombycis_CQ1|EOB12298.1,Nosema_bombycis_CQ1,PF54562.1,Hsp90_M,1.1e-27,98.2,4.1e-27,96.4,43,128,2,87,Hsp90 middle domain
+Nosema_bombycis_CQ1|EOB13221.1,Nosema_bombycis_CQ1,PF54562.1,Hsp90_M,9.4e-41,140.4,2.6e-40,139.0,2,128,233,359,Hsp90 middle domain
+Nosema_bombycis_CQ1|EOB13221.1,Nosema_bombycis_CQ1,PF13589.14,HATPase_c_3,1.2e-09,39.9,4.1e-09,38.1,2,96,28,152,"Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase"
+Nosema_bombycis_CQ1|EOB14913.1,Nosema_bombycis_CQ1,PF31957.1,ECU08_1550,4.7e-06,28.3,6.1e-06,28.0,9,93,2,89,Uncharacterized membrane protein ECU08_1550
+Nosema_bombycis_CQ1|EOB12909.1,Nosema_bombycis_CQ1,PF00563.27,EAL,6.3e-62,210.6,7e-62,210.4,18,237,3,219,EAL domain
+Nosema_bombycis_CQ1|EOB13013.1,Nosema_bombycis_CQ1,PF00563.27,EAL,1.1e-32,114.8,1.2e-32,114.7,138,237,9,108,EAL domain
+Nosema_bombycis_CQ1|EOB14844.1,Nosema_bombycis_CQ1,PF00079.27,Serpin,2.7e-08,35.0,7.6e-08,33.5,160,267,151,263,Serpin (serine protease inhibitor)
+Nosema_granulosis|KAF9752791.1,Nosema_granulosis,PF00078.34,RVT_1,6.8e-12,47.2,1.5e-11,46.1,6,80,259,345,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9754375.1,Nosema_granulosis,PF00078.34,RVT_1,9.1e-11,43.6,1e-10,43.4,7,123,2,140,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9756153.1,Nosema_granulosis,PF14529.14,Exo_endo_phos_2,1.7e-08,36.0,2.9e-08,35.2,3,116,15,124,Endonuclease-reverse transcriptase
+Nosema_granulosis|KAF9756173.1,Nosema_granulosis,PF00078.34,RVT_1,7.3e-33,115.7,1.4e-32,114.7,5,200,114,365,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9756173.1,Nosema_granulosis,PF46243.1,DUF20717,2.1e-08,35.6,4.1e-08,34.6,2,124,371,489,Domain of unknown function (DUF20717)
+Nosema_granulosis|KAF9760598.1,Nosema_granulosis,PF00078.34,RVT_1,2.3e-08,35.7,2.8e-08,35.4,1,87,24,124,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9760634.1,Nosema_granulosis,PF00078.34,RVT_1,5e-12,47.7,5.1e-12,47.6,46,129,17,102,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9760681.1,Nosema_granulosis,PF00078.34,RVT_1,4.5e-21,77.2,7.1e-21,76.5,1,134,477,638,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9760681.1,Nosema_granulosis,PF14529.14,Exo_endo_phos_2,2.6e-15,57.9,9.5e-15,56.1,3,115,100,208,Endonuclease-reverse transcriptase
+Nosema_granulosis|KAF9760681.1,Nosema_granulosis,PF03372.31,Exo_endo_phos,6.6e-15,57.0,1e-14,56.3,2,226,2,205,Endonuclease/Exonuclease/phosphatase family
+Nosema_granulosis|KAF9760894.1,Nosema_granulosis,PF46243.1,DUF20717,2.2e-08,35.6,2.6e-08,35.3,9,82,5,79,Domain of unknown function (DUF20717)
+Nosema_granulosis|KAF9760954.1,Nosema_granulosis,PF14529.14,Exo_endo_phos_2,7.4e-16,59.7,2.3e-15,58.1,2,116,102,212,Endonuclease-reverse transcriptase
+Nosema_granulosis|KAF9760954.1,Nosema_granulosis,PF03372.31,Exo_endo_phos,8.1e-14,53.4,3.7e-13,51.2,1,226,5,208,Endonuclease/Exonuclease/phosphatase family
+Nosema_granulosis|KAF9760956.1,Nosema_granulosis,PF00078.34,RVT_1,1.4e-30,108.2,2.2e-30,107.6,1,200,38,288,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9760956.1,Nosema_granulosis,PF47826.1,DUF22209,4.7e-09,38.2,1.7e-08,36.4,4,89,279,364,Domain of unknown function (DUF22209)
+Nosema_granulosis|KAF9761029.1,Nosema_granulosis,PF00078.34,RVT_1,4.8e-31,109.8,4.8e-31,109.8,1,199,477,726,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9761029.1,Nosema_granulosis,PF14529.14,Exo_endo_phos_2,1.7e-15,58.5,5.8e-15,56.8,3,115,100,208,Endonuclease-reverse transcriptase
+Nosema_granulosis|KAF9761029.1,Nosema_granulosis,PF47826.1,DUF22209,9.4e-14,53.4,9.4e-14,53.4,2,90,716,804,Domain of unknown function (DUF22209)
+Nosema_granulosis|KAF9761029.1,Nosema_granulosis,PF03372.31,Exo_endo_phos,2.1e-13,52.1,3.5e-13,51.3,2,226,2,205,Endonuclease/Exonuclease/phosphatase family
+Nosema_granulosis|KAF9761618.1,Nosema_granulosis,PF00078.34,RVT_1,8.6e-09,37.1,9.5e-09,37.0,110,190,4,89,Reverse transcriptase (RNA-dependent DNA polymerase)
+Nosema_granulosis|KAF9764076.1,Nosema_granulosis,PF46243.1,DUF20717,3.7e-10,41.3,5.9e-10,40.6,8,123,78,190,Domain of unknown function (DUF20717)
+Nosema_granulosis|KAF9751285.1,Nosema_granulosis,PF03184.27,DDE_1,3.7e-12,47.6,3.2e-11,44.6,15,132,81,188,DDE superfamily endonuclease
+Nosema_granulosis|KAF9756145.1,Nosema_granulosis,PF03184.27,DDE_1,1.1e-28,101.4,1.4e-28,101.1,1,141,24,154,DDE superfamily endonuclease
+Nosema_granulosis|KAF9756146.1,Nosema_granulosis,PF03221.24,HTH_Tnp_Tc5,5.7e-13,50.1,9.3e-13,49.4,4,65,55,113,Tc5 transposase DNA-binding domain
+Nosema_granulosis|KAF9758226.1,Nosema_granulosis,PF03184.27,DDE_1,3.6e-19,70.4,4.3e-19,70.2,1,116,35,140,DDE superfamily endonuclease
+Nosema_granulosis|KAF9761126.1,Nosema_granulosis,PF03221.24,HTH_Tnp_Tc5,5.6e-06,27.7,1.5e-05,26.3,19,65,2,45,Tc5 transposase DNA-binding domain
+Nosema_granulosis|KAF9761286.1,Nosema_granulosis,PF03221.24,HTH_Tnp_Tc5,2.8e-11,44.7,4.5e-11,44.0,3,65,16,75,Tc5 transposase DNA-binding domain
+Nosema_granulosis|KAF9761887.1,Nosema_granulosis,PF03184.27,DDE_1,1.4e-06,29.4,1.7e-06,29.2,106,178,1,77,DDE superfamily endonuclease
+Nosema_granulosis|KAF9761949.1,Nosema_granulosis,PF03221.24,HTH_Tnp_Tc5,8.5e-06,27.1,2.1e-05,25.8,19,65,2,45,Tc5 transposase DNA-binding domain
+Nosema_granulosis|KAF9762420.1,Nosema_granulosis,PF03184.27,DDE_1,2.8e-11,44.7,3.5e-11,44.4,74,177,3,106,DDE superfamily endonuclease
+Nosema_granulosis|KAF9762966.1,Nosema_granulosis,PF03184.27,DDE_1,4.5e-11,44.1,5.4e-11,43.8,99,178,2,82,DDE superfamily endonuclease
+Nosema_granulosis|KAF9763707.1,Nosema_granulosis,PF03184.27,DDE_1,2.8e-15,57.7,7.7e-15,56.3,1,94,204,292,DDE superfamily endonuclease
+Nosema_granulosis|KAF9763803.1,Nosema_granulosis,PF03184.27,DDE_1,5.7e-09,37.2,6.8e-09,37.0,90,178,8,91,DDE superfamily endonuclease
+Nosema_granulosis|KAF9764763.1,Nosema_granulosis,PF03184.27,DDE_1,4.2e-09,37.6,6.1e-09,37.1,116,178,2,69,DDE superfamily endonuclease
+Nosema_granulosis|KAF9745489.1,Nosema_granulosis,PF13358.14,DDE_3,4e-16,60.8,5.4e-16,60.3,2,144,78,226,DDE superfamily endonuclease
+Nosema_granulosis|KAF9756193.1,Nosema_granulosis,PF13384.14,HTH_23,1.6e-09,38.8,1.4e-07,32.7,5,49,6,51,Homeodomain-like domain
+Nosema_granulosis|KAF9756193.1,Nosema_granulosis,PF00292.25,PAX,0.00018,22.9,0.00029,22.3,19,103,4,87,'Paired box' domain
+Nosema_granulosis|KAF9756194.1,Nosema_granulosis,PF13358.14,DDE_3,3.5e-08,35.0,3.9e-08,34.9,86,134,49,95,DDE superfamily endonuclease
+Nosema_granulosis|KAF9758194.1,Nosema_granulosis,PF13565.14,HTH_32,3.2e-10,41.9,4.8e-10,41.3,1,72,34,103,Homeodomain-like domain
+Nosema_granulosis|KAF9758194.1,Nosema_granulosis,PF13384.14,HTH_23,8.8e-10,39.7,6.7e-08,33.7,6,49,7,51,Homeodomain-like domain
+Nosema_granulosis|KAF9758194.1,Nosema_granulosis,PF13551.14,HTH_29,3.1e-07,31.8,9.6e-07,30.3,1,53,8,57,Winged helix-turn helix
+Nosema_granulosis|KAF9758239.1,Nosema_granulosis,PF13358.14,DDE_3,1e-07,33.5,1.6e-07,32.8,86,145,5,61,DDE superfamily endonuclease
+Nosema_granulosis|KAF9761201.1,Nosema_granulosis,PF13565.14,HTH_32,7.2e-10,40.8,1e-09,40.3,1,72,34,103,Homeodomain-like domain
+Nosema_granulosis|KAF9761201.1,Nosema_granulosis,PF13384.14,HTH_23,3.4e-08,34.6,1e-06,29.9,5,46,6,47,Homeodomain-like domain
+Nosema_granulosis|KAF9742198.1,Nosema_granulosis,PF47791.1,DUF22177,8.5e-12,45.7,1.5e-11,44.9,1,32,61,92,Domain of unknown function (DUF22177)
+Nosema_granulosis|KAF9761844.1,Nosema_granulosis,PF47791.1,DUF22177,7.1e-09,36.4,1.2e-08,35.7,3,32,43,72,Domain of unknown function (DUF22177)
+Nosema_granulosis|KAF9761876.1,Nosema_granulosis,PF47791.1,DUF22177,2.1e-10,41.3,3e-10,40.8,2,31,65,94,Domain of unknown function (DUF22177)
+Nosema_granulosis|KAF9761757.1,Nosema_granulosis,PF26215.2,HTH_animal,3.5e-19,69.8,1.2e-18,68.0,1,60,473,533,Animal helix-turn-helix domain
+Nosema_granulosis|KAF9754362.1,Nosema_granulosis,PF54137.1,DUF28150,1.3e-21,77.8,3e-21,76.6,1,63,82,144,Domain of unknown function (DUF28150)
+Nosema_granulosis|KAF9754362.1,Nosema_granulosis,PF54056.1,DUF28069,7.6e-13,49.4,1.7e-12,48.2,8,48,281,321,Domain of unknown function (DUF28069)
+Nosema_granulosis|KAF9756170.1,Nosema_granulosis,PF54056.1,DUF28069,6.4e-14,52.8,1.4e-13,51.7,8,57,144,193,Domain of unknown function (DUF28069)
+Nosema_granulosis|KAF9763613.1,Nosema_granulosis,PF00675.27,Peptidase_M16,3.5e-08,35.0,8.7e-08,33.8,26,127,62,158,Insulinase (Peptidase family M16)
+Nosema_granulosis|KAF9760994.1,Nosema_granulosis,PF27039.2,ZBED1_RNase-like_helical,3.6e-07,31.6,7.6e-07,30.6,4,71,97,161,ZBED1 RNase-like helical domain
+Nosema_granulosis|KAF9760995.1,Nosema_granulosis,PF02892.22,zf-BED,0.00025,22.5,0.00045,21.7,4,44,9,48,BED zinc finger
+Nosema_granulosis|KAF9742714.1,Nosema_granulosis,PF27046.2,FAM200-GTF2IRD2-like,3.6e-31,109.6,5.9e-31,108.9,48,148,1,103,FAM200/GTF2IRD2 helical domain
+Nosema_granulosis|KAF9761359.1,Nosema_granulosis,PF27046.2,FAM200-GTF2IRD2-like,1e-09,40.0,1.2e-09,39.7,87,147,18,78,FAM200/GTF2IRD2 helical domain
+Nosema_granulosis|KAF9745488.1,Nosema_granulosis,PF33423.1,DUF9410,6.3e-54,182.5,7.7e-54,182.3,1,120,18,137,Domain of unknown function (DUF9410)
+Nosema_granulosis|KAF9751301.1,Nosema_granulosis,PF33423.1,DUF9410,2.2e-51,174.4,5.2e-51,173.1,1,120,82,201,Domain of unknown function (DUF9410)
+Nosema_granulosis|KAF9751301.1,Nosema_granulosis,PF14214.13,Helitron_like_N,8.7e-09,37.3,2.2e-08,36.0,10,66,362,415,Helitron helicase-like domain at N-terminus
+Nosema_granulosis|KAF9746890.1,Nosema_granulosis,PF27073.1,FAM200-ZBED5_RNase-like,1e-58,199.3,1.3e-58,199.0,2,159,93,250,FAM200/ZBED5 RNase-like
+Nosema_granulosis|KAF9746890.1,Nosema_granulosis,PF18658.10,zf-C2H2-SPIN-DOC,8.1e-07,30.2,1.5e-06,29.3,1,46,15,58,"Spin-doc/GT2D2-like, zinc finger domain"
+Nosema_granulosis|KAF9746901.1,Nosema_granulosis,PF47826.1,DUF22209,3.4e-09,38.6,4.2e-09,38.3,18,99,25,102,Domain of unknown function (DUF22209)
+Nosema_granulosis|KAF9756172.1,Nosema_granulosis,PF47826.1,DUF22209,5.9e-10,41.1,5.9e-10,41.1,18,100,66,144,Domain of unknown function (DUF22209)
+Nosema_granulosis|KAF9760632.1,Nosema_granulosis,PF13358.14,DDE_3,3.1e-12,48.1,3.7e-12,47.9,35,143,17,123,DDE superfamily endonuclease
+Nosema_granulosis|KAF9748553.1,Nosema_granulosis,PF13087.14,AAA_12,2.9e-46,159.0,4.2e-46,158.5,18,193,2,158,AAA domain
+Nosema_granulosis|KAF9761885.1,Nosema_granulosis,PF13087.14,AAA_12,4.9e-44,151.7,7.3e-44,151.2,18,193,2,158,AAA domain
+Nosema_granulosis|KAF9756150.1,Nosema_granulosis,PF00098.29,zf-CCHC,4.5e-07,31.2,7.4e-07,30.5,2,17,162,177,Zinc knuckle
+Nosema_granulosis|KAF9760565.1,Nosema_granulosis,PF19259.5,Ty3_capsid,8.3e-08,33.4,8.3e-08,33.4,7,168,158,312,Ty3 transposon capsid-like protein
+Nosema_granulosis|KAF9760565.1,Nosema_granulosis,PF00098.29,zf-CCHC,2.3e-07,32.1,3.8e-07,31.4,2,17,402,417,Zinc knuckle
+Nosema_granulosis|KAF9756182.1,Nosema_granulosis,PF01436.28,NHL,1.7e-26,92.3,2.9e-07,31.6,1,25,228,252,NHL repeat
+Nosema_granulosis|KAF9756182.1,Nosema_granulosis,PF01436.28,NHL,1.7e-26,92.3,4.2e-06,28.0,1,28,278,305,NHL repeat
+Nosema_granulosis|KAF9758246.1,Nosema_granulosis,PF01436.28,NHL,8.9e-14,52.2,0.00016,23.0,1,28,153,180,NHL repeat
+Nosema_granulosis|KAF9758259.1,Nosema_granulosis,PF29258.1,OTU_Vertnin,3.1e-10,41.8,7.8e-07,30.8,3,44,524,565,"Vertnin, OTU domain"
+Nosema_granulosis|KAF9758259.1,Nosema_granulosis,PF02338.26,OTU,5e-08,35.0,3.3e-07,32.4,2,92,527,614,OTU-like cysteine protease
+Nosema_granulosis|KAF9758259.1,Nosema_granulosis,PF14529.14,Exo_endo_phos_2,4.5e-07,31.4,4.5e-07,31.4,2,115,256,358,Endonuclease-reverse transcriptase
+Nosema_granulosis|KAF9758276.1,Nosema_granulosis,PF13505.14,OMP_b-brl,1e-06,30.7,1.1e-06,30.5,2,116,8,127,Outer membrane protein beta-barrel domain
+Nosema_granulosis|KAF9758277.1,Nosema_granulosis,PF13505.14,OMP_b-brl,1.7e-08,36.5,2.1e-08,36.2,2,174,8,184,Outer membrane protein beta-barrel domain
+Nosema_granulosis|KAF9761897.1,Nosema_granulosis,PF00350.30,Dynamin_N,3.6e-14,54.7,3.6e-14,54.7,3,151,64,282,Dynamin family
+Nosema_granulosis|KAF9761898.1,Nosema_granulosis,PF00350.30,Dynamin_N,9.3e-11,43.6,9.3e-11,43.6,8,156,2,223,Dynamin family
+Nosema_granulosis|KAF9762740.1,Nosema_granulosis,PF27046.2,FAM200-GTF2IRD2-like,2.3e-08,35.6,6e-08,34.2,1,66,70,136,FAM200/GTF2IRD2 helical domain
+Nosema_granulosis|KAF9762740.1,Nosema_granulosis,PF27073.1,FAM200-ZBED5_RNase-like,7.8e-07,30.4,1.8e-06,29.3,121,173,9,61,FAM200/ZBED5 RNase-like
+Nosema_granulosis|KAF9762987.1,Nosema_granulosis,PF27046.2,FAM200-GTF2IRD2-like,1.1e-14,56.0,1.4e-14,55.8,1,88,23,111,FAM200/GTF2IRD2 helical domain
+Nosema_granulosis|KAF9764351.1,Nosema_granulosis,PF46085.1,DUF20564,2e-09,39.6,2e-09,39.6,23,106,256,338,Domain of unknown function (DUF20564)
+Vairimorpha_ceranae|KAF5140256.1,Vairimorpha_ceranae,PF09734.17,Tau95,8.6e-11,44.2,1.2e-10,43.7,117,151,3,37,RNA polymerase III transcription factor (TF)IIIC subunit HTH domain
+Vairimorpha_ceranae|KAF5140731.1,Vairimorpha_ceranae,PF00632.31,HECT,7.5e-63,214.5,9.1e-37,128.8,2,154,35,183,HECT-domain (ubiquitin-transferase)
+Vairimorpha_ceranae|KAF5140731.1,Vairimorpha_ceranae,PF00632.31,HECT,7.5e-63,214.5,5.6e-24,86.8,170,249,181,258,HECT-domain (ubiquitin-transferase)
+Vairimorpha_ceranae|KAF5140783.1,Vairimorpha_ceranae,PF09734.17,Tau95,1.4e-14,56.5,2.3e-14,55.7,95,151,164,223,RNA polymerase III transcription factor (TF)IIIC subunit HTH domain
+Vairimorpha_ceranae|KAF5139559.1,Vairimorpha_ceranae,PF03175.20,DNA_pol_B_2,1.2e-09,39.1,1.3e-09,38.9,379,467,1,78,"DNA polymerase type B, organellar and viral"
+Vairimorpha_ceranae|KAF5139560.1,Vairimorpha_ceranae,PF03175.20,DNA_pol_B_2,8.7e-29,102.2,1e-28,102.0,207,337,2,114,"DNA polymerase type B, organellar and viral"
+Vairimorpha_ceranae|KAF5139563.1,Vairimorpha_ceranae,PF03175.20,DNA_pol_B_2,1.4e-46,160.8,1.4e-45,157.6,207,467,2,223,"DNA polymerase type B, organellar and viral"
+Vairimorpha_ceranae|KAF5139575.1,Vairimorpha_ceranae,PF03175.20,DNA_pol_B_2,2e-31,110.9,8.3e-25,89.0,208,333,1,108,"DNA polymerase type B, organellar and viral"
+Vairimorpha_ceranae|KAF5139622.1,Vairimorpha_ceranae,PF13843.13,DDE_Tnp_1_7,5e-17,63.8,5.2e-17,63.7,151,249,2,101,Transposase IS4
+Vairimorpha_ceranae|KAF5141027.1,Vairimorpha_ceranae,PF13843.13,DDE_Tnp_1_7,7.1e-15,56.7,7.3e-15,56.6,151,273,2,127,Transposase IS4
+Vairimorpha_ceranae|KAF5141797.1,Vairimorpha_ceranae,PF13843.13,DDE_Tnp_1_7,5e-17,63.8,5.2e-17,63.7,151,249,2,101,Transposase IS4
+Vairimorpha_ceranae|KAF5141798.1,Vairimorpha_ceranae,PF13843.13,DDE_Tnp_1_7,5e-17,63.8,5.2e-17,63.7,151,249,2,101,Transposase IS4
+Vairimorpha_ceranae|KAF5140039.1,Vairimorpha_ceranae,PF01490.25,Aa_trans,1.1e-22,81.8,8.5e-22,78.9,4,408,6,413,Transmembrane amino acid transporter protein
+Vairimorpha_ceranae|KAF5140160.1,Vairimorpha_ceranae,PF01490.25,Aa_trans,2.1e-28,100.7,3.4e-27,96.7,6,409,8,416,Transmembrane amino acid transporter protein
+Vairimorpha_ceranae|KAF5140160.1,Vairimorpha_ceranae,PF03222.20,Trp_Tyr_perm,8.1e-05,23.4,8.1e-05,23.4,6,213,8,223,Tryptophan/tyrosine permease family
+Vairimorpha_ceranae|KAF5141424.1,Vairimorpha_ceranae,PF01490.25,Aa_trans,1.3e-20,75.0,4e-19,70.1,6,409,8,416,Transmembrane amino acid transporter protein
+Vairimorpha_ceranae|KAF5140405.1,Vairimorpha_ceranae,PF00079.27,Serpin,8.4e-46,158.4,1e-45,158.1,3,353,8,355,Serpin (serine protease inhibitor)
+Vairimorpha_ceranae|KAF5141748.1,Vairimorpha_ceranae,PF00079.27,Serpin,1.1e-23,85.7,9.5e-23,82.6,4,357,9,360,Serpin (serine protease inhibitor)
+Vairimorpha_ceranae|KAF5141814.1,Vairimorpha_ceranae,PF00079.27,Serpin,6e-65,221.4,6.9e-65,221.2,5,356,10,358,Serpin (serine protease inhibitor)
+Vairimorpha_ceranae|KAF5139564.1,Vairimorpha_ceranae,PF00187.26,Chitin_bind_1,2.3e-07,32.5,2.3e-07,32.5,2,32,133,167,Chitin recognition protein
+Vairimorpha_ceranae|KAF5139564.1,Vairimorpha_ceranae,PF01476.28,LysM,0.00012,23.5,0.00023,22.5,1,42,70,117,LysM domain
+Vairimorpha_ceranae|KAF5139576.1,Vairimorpha_ceranae,PF00187.26,Chitin_bind_1,1.5e-07,33.0,1.5e-07,33.0,2,38,118,160,Chitin recognition protein
+Vairimorpha_ceranae|KAF5139596.1,Vairimorpha_ceranae,PF00361.27,Proton_antipo_M,1e-15,59.3,1e-15,59.3,2,102,43,139,"NADH:quinone oxidoreductase/Mrp antiporter, TM"
+Vairimorpha_ceranae|KAF5139604.1,Vairimorpha_ceranae,PF00361.27,Proton_antipo_M,1e-15,59.3,1e-15,59.3,2,102,43,139,"NADH:quinone oxidoreductase/Mrp antiporter, TM"
+Vairimorpha_ceranae|KAF5139597.1,Vairimorpha_ceranae,PF03161.20,LAGLIDADG_2,6.2e-16,60.3,7e-16,60.1,2,70,23,96,LAGLIDADG DNA endonuclease family
+Vairimorpha_ceranae|KAF5139598.1,Vairimorpha_ceranae,PF03161.20,LAGLIDADG_2,5.4e-12,47.5,6.2e-12,47.3,109,169,1,61,LAGLIDADG DNA endonuclease family
+Vairimorpha_ceranae|KAF5139606.1,Vairimorpha_ceranae,PF03161.20,LAGLIDADG_2,5.4e-12,47.5,6.2e-12,47.3,109,169,1,61,LAGLIDADG DNA endonuclease family
+Vairimorpha_ceranae|KAF5140042.1,Vairimorpha_ceranae,PF00085.27,Thioredoxin,2.8e-09,38.4,4.2e-09,37.9,19,100,25,107,Thioredoxin
+Vairimorpha_ceranae|KAF5140043.1,Vairimorpha_ceranae,PF00085.27,Thioredoxin,5.2e-06,27.9,7.9e-06,27.3,16,101,23,107,Thioredoxin
+Vairimorpha_ceranae|KAF5140118.1,Vairimorpha_ceranae,PF01435.26,Peptidase_M48,7.1e-12,47.1,1.5e-11,46.0,43,198,230,392,Peptidase family M48
+Vairimorpha_ceranae|KAF5141052.1,Vairimorpha_ceranae,PF01435.26,Peptidase_M48,7.1e-12,47.1,1.5e-11,46.0,43,198,230,392,Peptidase family M48
+Vairimorpha_ceranae|KAF5140863.1,Vairimorpha_ceranae,PF13843.13,DDE_Tnp_1_7,4.9e-13,50.6,7.6e-13,50.0,1,130,54,183,Transposase IS4
+Vairimorpha_ceranae|KAF5141018.1,Vairimorpha_ceranae,PF13843.13,DDE_Tnp_1_7,4.9e-13,50.6,7.6e-13,50.0,1,130,54,183,Transposase IS4
+Vairimorpha_ceranae|KAF5141063.1,Vairimorpha_ceranae,PF00079.27,Serpin,1e-24,89.1,1.5e-24,88.5,21,357,91,426,Serpin (serine protease inhibitor)
+Vairimorpha_ceranae|KAF5141064.1,Vairimorpha_ceranae,PF00079.27,Serpin,1e-18,69.3,1.7e-18,68.5,20,356,89,419,Serpin (serine protease inhibitor)
+Vairimorpha_ceranae|KAF5141447.1,Vairimorpha_ceranae,PF17921.9,Integrase_H2C2,1.8e-08,35.9,3.9e-08,34.8,5,58,1,52,Integrase zinc binding domain
+Vairimorpha_ceranae|KAF5141450.1,Vairimorpha_ceranae,PF17921.9,Integrase_H2C2,1.8e-08,35.9,3.9e-08,34.8,5,58,1,52,Integrase zinc binding domain
+Vairimorpha_ceranae|KAF5141448.1,Vairimorpha_ceranae,PF17917.9,RT_RNaseH,4.4e-21,76.5,4.9e-21,76.4,3,86,2,83,RNase H-like domain found in reverse transcriptase
+Vairimorpha_ceranae|KAF5141448.1,Vairimorpha_ceranae,PF17919.9,RT_RNaseH_2,2.1e-16,61.3,2.6e-16,61.0,28,96,2,69,RNase H-like domain found in reverse transcriptase
+Vairimorpha_ceranae|KAF5141449.1,Vairimorpha_ceranae,PF17917.9,RT_RNaseH,4.4e-21,76.5,4.9e-21,76.4,3,86,2,83,RNase H-like domain found in reverse transcriptase
+Vairimorpha_ceranae|KAF5141449.1,Vairimorpha_ceranae,PF17919.9,RT_RNaseH_2,2.1e-16,61.3,2.6e-16,61.0,28,96,2,69,RNase H-like domain found in reverse transcriptase

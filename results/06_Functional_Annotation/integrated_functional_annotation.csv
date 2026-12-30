@@ -1,0 +1,1413 @@
+Protein_ID,Species,UniProt_Accession,Identity,Query_Coverage,Subject_Coverage,Evalue,Bit_Score,Protein names,Gene Ontology IDs,EC number,Pfam_Domains,Pfam_Accessions,Number_of_Domains,Evidence_Category
+Encephalitozoon_intestinalis|XP_003072507.1,Encephalitozoon_intestinalis,,,,,,,,,,DUF1609,PF07753.18,1.0,Pfam only
+Encephalitozoon_intestinalis|XP_003072508.1,Encephalitozoon_intestinalis,Q8SVP2,33.9,80.7,52.2,6.86e-54,182.0,UPF0329 protein ECU04_1670,,,DUF3654; Upf0329_N,PF12376.15; PF32077.1,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072656.1,Encephalitozoon_intestinalis,Q8SWH6,31.5,89.7,56.8,4.2e-36,133.0,UPF0329 protein ECU02_0060,,,DUF3654; Upf0329_N,PF12376.15; PF32077.1,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072812.1,Encephalitozoon_intestinalis,Q8SVF3,38.9,87.6,78.4,7.18e-56,192.0,UPF0329 protein ECU06_0090,,,DUF1609; DUF3654; Upf0329_N,PF07753.18; PF12376.15; PF32077.1,3.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073123.1,Encephalitozoon_intestinalis,Q8ST53,39.9,92.9,60.4,8e-52,167.0,UPF0329 protein ECU01_0130/ECU01_1480/ECU08_0060,,,DUF3654; Upf0329_N,PF12376.15; PF32077.1,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073124.1,Encephalitozoon_intestinalis,Q8SV64,36.3,97.9,56.8,1.87e-43,152.0,UPF0329 protein ECU06_1610,,,DUF1609; DUF3654,PF07753.18; PF12376.15,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073491.1,Encephalitozoon_intestinalis,Q8SU96,26.9,91.2,51.6,1.17e-25,102.0,UPF0329 protein ECU10_1810,,,DUF3654; Upf0329_N,PF12376.15; PF32077.1,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072362.1,Encephalitozoon_intestinalis,Q8SW83,30.4,84.3,81.3,2.59e-15,68.2,UPF0328 protein ECU03_0040,,,DUF2463,PF09591.17,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073490.2,Encephalitozoon_intestinalis,P0CS99,36.7,87.9,82.5,1e-39,133.0,UPF0328 protein ECU09_2030,,,DUF2463,PF09591.17,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073692.1,Encephalitozoon_intestinalis,Q8STF1,28.2,77.1,77.6,4.69e-08,47.0,UPF0328 protein ECU05_1640/ECU11_0090,,,DUF2463,PF09591.17,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073864.1,Encephalitozoon_intestinalis,Q8SU92,34.7,87.5,87.7,1.51e-25,96.3,UPF0328 protein ECU10_1850,,,DUF2463,PF09591.17,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073543.1,Encephalitozoon_intestinalis,,,,,,,,,,DUF1686,PF07937.18,1.0,Pfam only
+Encephalitozoon_intestinalis|XP_003073598.1,Encephalitozoon_intestinalis,,,,,,,,,,DUF1686,PF07937.18,1.0,Pfam only
+Encephalitozoon_intestinalis|XP_003073605.1,Encephalitozoon_intestinalis,,,,,,,,,,,,,No detected annotation
+Encephalitozoon_intestinalis|XP_003073644.1,Encephalitozoon_intestinalis,,,,,,,,,,DUF1686,PF07937.18,1.0,Pfam only
+Encephalitozoon_intestinalis|XP_003072231.1,Encephalitozoon_intestinalis,Q8SQI5,59.4,95.6,99.3,1.61e-240,671.0,Probable ABC transporter ECU01_0200/ECU01_1410,GO:0005524; GO:0016020; GO:0016887; GO:0140359,,ABC_membrane; ABC_tran,PF00005.34; PF00664.29,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072357.2,Encephalitozoon_intestinalis,Q8SQI5,59.4,95.6,99.3,1.61e-240,671.0,Probable ABC transporter ECU01_0200/ECU01_1410,GO:0005524; GO:0016020; GO:0016887; GO:0140359,,ABC_membrane; ABC_tran,PF00005.34; PF00664.29,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072228.1,Encephalitozoon_intestinalis,O62583,66.7,98.5,98.0,5.38e-101,285.0,Dihydrofolate reductase (EC 1.5.1.3),GO:0004146; GO:0005739; GO:0046452; GO:0046654; GO:0046655; GO:0050661,1.5.1.3,DHFR_1,PF00186.26,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072360.1,Encephalitozoon_intestinalis,O62583,66.7,98.5,98.0,5.38e-101,285.0,Dihydrofolate reductase (EC 1.5.1.3),GO:0004146; GO:0005739; GO:0046452; GO:0046654; GO:0046655; GO:0050661,1.5.1.3,DHFR_1,PF00186.26,2.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072229.1,Encephalitozoon_intestinalis,O62584,78.2,99.7,99.7,3.87e-182,498.0,Thymidylate synthase 1/2 (TS 1/2) (TSase 1/2) (EC 2.1.1.45),GO:0004799; GO:0005739; GO:0005829; GO:0006231; GO:0006235,2.1.1.45,Thymidylat_synt,PF00303.26,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072359.1,Encephalitozoon_intestinalis,O62584,78.2,99.7,99.7,3.87e-182,498.0,Thymidylate synthase 1/2 (TS 1/2) (TSase 1/2) (EC 2.1.1.45),GO:0004799; GO:0005739; GO:0005829; GO:0006231; GO:0006235,2.1.1.45,Thymidylat_synt,PF00303.26,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072230.1,Encephalitozoon_intestinalis,O62585,75.2,100.0,100.0,1.26e-261,713.0,"Serine hydroxymethyltransferase, cytosolic (SHMT) (EC 2.1.2.1) (Glycine hydroxymethyltransferase) (Serine methylase)",GO:0004372; GO:0005739; GO:0006545; GO:0030170; GO:0035999,2.1.2.1,SHMT,PF00464.26,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003072358.1,Encephalitozoon_intestinalis,O62585,75.2,100.0,100.0,1.26e-261,713.0,"Serine hydroxymethyltransferase, cytosolic (SHMT) (EC 2.1.2.1) (Glycine hydroxymethyltransferase) (Serine methylase)",GO:0004372; GO:0005739; GO:0006545; GO:0030170; GO:0035999,2.1.2.1,SHMT,PF00464.26,1.0,DIAMOND + Pfam
+Encephalitozoon_intestinalis|XP_003073481.1,Encephalitozoon_intestinalis,,,,,,,,,,,,,No detected annotation
+Encephalitozoon_intestinalis|XP_003073693.1,Encephalitozoon_intestinalis,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11331.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11548.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11723.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11804.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11808.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11854.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11980.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12217.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12230.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12231.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12287.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12368.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12480.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12481.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12482.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12572.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12603.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12604.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12795.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12796.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12806.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12842.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12857.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12950.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13055.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13066.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13067.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13070.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13190.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13209.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13293.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13375.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13376.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13465.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13535.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13555.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13736.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13737.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13987.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13995.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14081.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14369.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14400.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14401.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14402.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14403.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14876.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14906.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14907.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14955.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14956.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15086.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15552.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11534.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11619.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11792.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11838.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11844.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11907.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11912.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12066.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12201.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12513.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12627.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12851.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12957.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13179.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14082.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14241.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14243.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14284.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14285.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14674.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14712.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14805.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14898.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15366.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15423.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11180.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11244.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11248.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12056.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12284.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12553.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13079.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13381.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13541.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13542.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13579.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14093.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14576.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14578.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14579.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14679.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14897.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14922.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11268.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11269.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11816.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11984.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12029.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13829.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13830.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13831.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13941.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14547.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14586.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15005.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15158.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15185.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15394.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15396.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15397.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15557.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11405.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11456.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12367.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12508.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12573.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12642.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12761.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12900.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12901.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13068.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13069.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13351.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13387.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13389.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13501.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14231.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14232.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15378.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11332.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11333.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11800.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11827.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11900.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12216.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12455.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12456.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12457.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12764.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13118.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13349.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13576.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13577.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13578.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13876.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14370.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11765.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11983.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12243.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12283.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12868.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13119.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13374.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13545.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13817.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13818.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14814.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15502.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15503.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15504.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15505.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11143.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11944.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11945.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12081.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12082.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13533.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13534.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13536.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13537.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13538.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14957.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14958.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14960.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14962.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11181.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11574.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12116.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13107.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13108.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13862.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14582.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14583.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14584.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14589.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14649.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14652.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15509.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15555.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11501.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11507.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11576.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11847.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12600.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12601.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12602.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13900.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13901.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14220.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14569.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14763.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15250.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11585.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11866.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12476.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12477.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12478.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13121.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13612.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13613.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13614.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13615.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13617.1,Nosema_bombycis_CQ1,,,,,,,,,,SHNi-TPR,PF10516.16,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB13618.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11187.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11189.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11277.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12372.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12373.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13152.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13216.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13825.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14080.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15153.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15322.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11703.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11704.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11705.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12131.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14715.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14716.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14717.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15430.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15431.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15433.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15434.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11949.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12495.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12496.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12501.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12624.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12625.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12877.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13114.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13249.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13251.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13252.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11209.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11214.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11977.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12307.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12308.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12514.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14522.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14842.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14948.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14949.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11265.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11266.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11267.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11917.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12746.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14600.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14824.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14899.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14901.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15415.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11169.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11278.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12804.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12805.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12970.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12971.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14129.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14514.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14515.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11427.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12555.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12998.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12999.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14459.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14461.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14536.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14538.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11261.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15106.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15107.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15108.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15566.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15567.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15569.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11783.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11860.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12735.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12891.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13721.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13722.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13724.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11198.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12770.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13025.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13543.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15251.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15550.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11784.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12028.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12296.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12781.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12911.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15365.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11924.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11925.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12825.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13300.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13301.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14146.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12314.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12315.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12318.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12319.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13696.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13699.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13039.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13763.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13764.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13877.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13878.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13879.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11415.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11416.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13330.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13331.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13332.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11528.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11529.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11901.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12749.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13040.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11533.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13965.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14143.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15554.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15558.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11798.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12008.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14592.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15235.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15253.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11981.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12031.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13828.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15187.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15188.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12078.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13136.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13137.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13963.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13964.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13057.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13180.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14000.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15007.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15220.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11505.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11506.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14754.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14755.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11530.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12750.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12751.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12752.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11920.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12509.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13306.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14770.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12016.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12017.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15119.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15598.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12065.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14551.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15417.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15518.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12211.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12212.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13145.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13147.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12843.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12844.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14874.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14875.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13199.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13200.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14225.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14574.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13827.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15144.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15150.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15549.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15110.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15579.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15588.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15589.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11144.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12469.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14361.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11247.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11768.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14577.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11252.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11253.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15128.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11419.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15008.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15009.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11500.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13998.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14762.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11535.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11657.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14653.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11687.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11998.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12267.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11764.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12027.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15364.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11773.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13329.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13439.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11845.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14265.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14266.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11881.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11960.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15232.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12000.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12001.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13405.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12115.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14651.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15560.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12123.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12261.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14896.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12186.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15494.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15495.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12227.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15115.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15584.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12228.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15116.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15585.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12229.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15118.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15587.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12232.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14151.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14155.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12265.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12968.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12969.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12355.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12412.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13138.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12443.1,Nosema_bombycis_CQ1,,,,,,,,,,Histone,PF00125.31,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB13927.1,Nosema_bombycis_CQ1,,,,,,,,,,Histone,PF00125.31,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB13939.1,Nosema_bombycis_CQ1,,,,,,,,,,Histone,PF00125.31,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12846.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12849.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14872.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12847.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14871.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15204.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12997.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14221.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14570.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13193.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13194.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14655.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13250.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13394.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13395.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13507.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15507.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15508.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13977.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15133.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15134.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15109.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15572.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15573.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15362.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15367.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15368.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12581.1,Nosema_bombycis_CQ1,,,,,,,,,,UQ_con,PF00179.32,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB14357.1,Nosema_bombycis_CQ1,,,,,,,,,,UQ_con,PF00179.32,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB11145.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14513.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11147.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12144.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11160.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13589.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11161.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13590.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11166.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14697.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11186.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15469.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11188.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13824.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11195.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14978.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11280.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13556.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11282.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13559.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11371.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15574.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11466.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13516.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11489.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15292.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11495.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14756.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11569.1,Nosema_bombycis_CQ1,,,,,,,,,,Cpn60_TCP1,PF00118.31,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB13937.1,Nosema_bombycis_CQ1,,,,,,,,,,Cpn60_TCP1,PF00118.31,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB11572.1,Nosema_bombycis_CQ1,,,,,,,,,,Nucleoporin_FG,PF13634.13,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB14348.1,Nosema_bombycis_CQ1,,,,,,,,,,Nucleoporin_FG,PF13634.13,2.0,Pfam only
+Nosema_bombycis_CQ1|EOB11675.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15474.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11733.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14952.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11734.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14953.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11735.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14954.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11748.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15071.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11749.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15072.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11760.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13563.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11772.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12491.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11815.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14810.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11819.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14444.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11832.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14214.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11837.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12758.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11848.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15237.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11870.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12397.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11871.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12398.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11882.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15233.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11883.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13619.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11885.1,Nosema_bombycis_CQ1,,,,,,,,,,tRNA-synt_1; tRNA-synt_1g,PF00133.29; PF09334.18,2.0,Pfam only
+Nosema_bombycis_CQ1|EOB12025.1,Nosema_bombycis_CQ1,,,,,,,,,,tRNA-synt_1; tRNA-synt_1g,PF00133.29; PF09334.18,2.0,Pfam only
+Nosema_bombycis_CQ1|EOB11946.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15095.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11953.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15154.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11959.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15231.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11964.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14877.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11967.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12756.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11978.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12858.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB11996.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12269.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12026.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15363.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12064.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15553.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12117.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12803.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12132.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12262.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12251.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12253.1,Nosema_bombycis_CQ1,,,,,,,,,,HTH_Tnp_1,PF01527.27,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12254.1,Nosema_bombycis_CQ1,,,,,,,,,,PapD_N,PF00345.27,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12917.1,Nosema_bombycis_CQ1,,,,,,,,,,PapD_N,PF00345.27,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12264.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12967.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12277.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12987.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12289.1,Nosema_bombycis_CQ1,,,,,,,,,,Sod_Fe_C; Sod_Fe_N,PF00081.29; PF02777.25,2.0,Pfam only
+Nosema_bombycis_CQ1|EOB15374.1,Nosema_bombycis_CQ1,,,,,,,,,,Sod_Fe_C; Sod_Fe_N,PF00081.29; PF02777.25,2.0,Pfam only
+Nosema_bombycis_CQ1|EOB12290.1,Nosema_bombycis_CQ1,,,,,,,,,,zf-RING_2,PF13639.14,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB15375.1,Nosema_bombycis_CQ1,,,,,,,,,,zf-RING_2,PF13639.14,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12298.1,Nosema_bombycis_CQ1,,,,,,,,,,Hsp90_M,PF54562.1,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB13221.1,Nosema_bombycis_CQ1,Q8SSE8,53.5,97.9,64.3,2.71e-157,455.0,Heat shock protein 90,GO:0005524; GO:0005737; GO:0016887; GO:0140662,,HATPase_c_3; Hsp90_M,PF13589.14; PF54562.1,2.0,DIAMOND + Pfam
+Nosema_bombycis_CQ1|EOB12341.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15570.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12342.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15571.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12424.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14447.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12441.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15241.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12442.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14216.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12493.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13113.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12518.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14913.1,Nosema_bombycis_CQ1,,,,,,,,,,ECU08_1550,PF31957.1,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12526.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14921.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12560.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12612.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12562.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13703.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12662.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15104.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12778.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15203.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12793.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12800.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12845.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14873.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12909.1,Nosema_bombycis_CQ1,,,,,,,,,,EAL,PF00563.27,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB13013.1,Nosema_bombycis_CQ1,,,,,,,,,,EAL,PF00563.27,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB12960.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB12961.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13404.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13406.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13500.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13951.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13565.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13566.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13591.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13592.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13727.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15236.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13734.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14534.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13735.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14535.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13848.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14798.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB13850.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14800.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14015.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14179.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14046.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14052.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14223.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14572.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14303.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14989.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14352.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14353.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14359.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14360.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14462.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14463.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14650.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15510.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14676.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15013.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14678.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14693.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14706.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15541.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14826.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14900.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14843.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14844.1,Nosema_bombycis_CQ1,,,,,,,,,,Serpin,PF00079.27,1.0,Pfam only
+Nosema_bombycis_CQ1|EOB14903.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15315.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB14927.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15254.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15040.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15054.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15084.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15240.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15105.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15565.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15112.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15590.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15114.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15580.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15229.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15230.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15393.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15395.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15511.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_bombycis_CQ1|EOB15561.1,Nosema_bombycis_CQ1,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9749460.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756158.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756176.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758208.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758264.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760817.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760818.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760953.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760985.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761894.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761896.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761998.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761999.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762443.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762444.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762633.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762811.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762889.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763042.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763100.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763138.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763457.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763719.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763722.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763776.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764449.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764527.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764528.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764529.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764530.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764531.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764765.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764766.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764767.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764769.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764879.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742033.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742199.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742201.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742979.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9744821.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9745493.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9748550.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9750333.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9750339.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751282.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751284.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751289.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751294.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9752807.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754369.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756142.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756143.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756164.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756198.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756205.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758195.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758196.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758197.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758225.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758234.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758287.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760568.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761591.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762792.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763253.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763254.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764074.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9752785.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760813.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760820.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761544.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761588.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761701.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761858.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762134.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762887.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763035.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763039.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763046.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763098.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763290.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763294.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763589.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763621.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763672.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763948.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763949.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763952.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763960.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763966.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764266.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764341.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764512.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764654.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764663.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764905.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9747743.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9750348.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9752791.1,Nosema_granulosis,,,,,,,,,,RVT_1,PF00078.34,1.0,Pfam only
+Nosema_granulosis|KAF9752797.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754349.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754350.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754375.1,Nosema_granulosis,,,,,,,,,,RVT_1,PF00078.34,1.0,Pfam only
+Nosema_granulosis|KAF9756153.1,Nosema_granulosis,,,,,,,,,,Exo_endo_phos_2,PF14529.14,1.0,Pfam only
+Nosema_granulosis|KAF9756173.1,Nosema_granulosis,,,,,,,,,,DUF20717; RVT_1,PF00078.34; PF46243.1,2.0,Pfam only
+Nosema_granulosis|KAF9758228.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760598.1,Nosema_granulosis,,,,,,,,,,RVT_1,PF00078.34,1.0,Pfam only
+Nosema_granulosis|KAF9760634.1,Nosema_granulosis,,,,,,,,,,RVT_1,PF00078.34,1.0,Pfam only
+Nosema_granulosis|KAF9760681.1,Nosema_granulosis,,,,,,,,,,Exo_endo_phos; Exo_endo_phos_2; RVT_1,PF00078.34; PF03372.31; PF14529.14,3.0,Pfam only
+Nosema_granulosis|KAF9760894.1,Nosema_granulosis,,,,,,,,,,DUF20717,PF46243.1,1.0,Pfam only
+Nosema_granulosis|KAF9760954.1,Nosema_granulosis,,,,,,,,,,Exo_endo_phos; Exo_endo_phos_2,PF03372.31; PF14529.14,2.0,Pfam only
+Nosema_granulosis|KAF9760956.1,Nosema_granulosis,,,,,,,,,,DUF22209; RVT_1,PF00078.34; PF47826.1,2.0,Pfam only
+Nosema_granulosis|KAF9761029.1,Nosema_granulosis,,,,,,,,,,DUF22209; Exo_endo_phos; Exo_endo_phos_2; RVT_1,PF00078.34; PF03372.31; PF14529.14; PF47826.1,4.0,Pfam only
+Nosema_granulosis|KAF9761618.1,Nosema_granulosis,,,,,,,,,,RVT_1,PF00078.34,1.0,Pfam only
+Nosema_granulosis|KAF9762457.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764076.1,Nosema_granulosis,,,,,,,,,,DUF20717,PF46243.1,1.0,Pfam only
+Nosema_granulosis|KAF9743253.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751285.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9756145.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9756146.1,Nosema_granulosis,,,,,,,,,,HTH_Tnp_Tc5,PF03221.24,1.0,Pfam only
+Nosema_granulosis|KAF9758226.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9761126.1,Nosema_granulosis,,,,,,,,,,HTH_Tnp_Tc5,PF03221.24,1.0,Pfam only
+Nosema_granulosis|KAF9761286.1,Nosema_granulosis,,,,,,,,,,HTH_Tnp_Tc5,PF03221.24,1.0,Pfam only
+Nosema_granulosis|KAF9761458.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761887.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9761926.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761949.1,Nosema_granulosis,,,,,,,,,,HTH_Tnp_Tc5,PF03221.24,1.0,Pfam only
+Nosema_granulosis|KAF9762420.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9762433.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762966.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9763707.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9763803.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9764096.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764763.1,Nosema_granulosis,,,,,,,,,,DDE_1,PF03184.27,1.0,Pfam only
+Nosema_granulosis|KAF9742722.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760810.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760823.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761614.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761700.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763040.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763188.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763262.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763263.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763264.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763265.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763517.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763646.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764234.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764640.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764641.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9745489.1,Nosema_granulosis,,,,,,,,,,DDE_3,PF13358.14,1.0,Pfam only
+Nosema_granulosis|KAF9756193.1,Nosema_granulosis,,,,,,,,,,HTH_23; PAX,PF00292.25; PF13384.14,2.0,Pfam only
+Nosema_granulosis|KAF9756194.1,Nosema_granulosis,,,,,,,,,,DDE_3,PF13358.14,1.0,Pfam only
+Nosema_granulosis|KAF9758194.1,Nosema_granulosis,,,,,,,,,,HTH_23; HTH_29; HTH_32,PF13384.14; PF13551.14; PF13565.14,3.0,Pfam only
+Nosema_granulosis|KAF9758239.1,Nosema_granulosis,,,,,,,,,,DDE_3,PF13358.14,1.0,Pfam only
+Nosema_granulosis|KAF9760554.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760563.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761166.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761201.1,Nosema_granulosis,,,,,,,,,,HTH_23; HTH_32,PF13384.14; PF13565.14,2.0,Pfam only
+Nosema_granulosis|KAF9761289.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761418.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761922.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762864.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763472.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754376.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758247.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760764.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761548.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761650.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761702.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762419.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762779.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763054.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763088.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763198.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764908.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9748563.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751306.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760683.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761426.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761673.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762919.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762920.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762921.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762923.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762924.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763890.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742198.1,Nosema_granulosis,,,,,,,,,,DUF22177,PF47791.1,1.0,Pfam only
+Nosema_granulosis|KAF9744009.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751296.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761844.1,Nosema_granulosis,,,,,,,,,,DUF22177,PF47791.1,1.0,Pfam only
+Nosema_granulosis|KAF9761876.1,Nosema_granulosis,,,,,,,,,,DUF22177,PF47791.1,1.0,Pfam only
+Nosema_granulosis|KAF9763215.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763519.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742975.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760745.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761547.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761622.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762004.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762191.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763617.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9743255.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761329.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763012.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763258.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763259.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764732.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764937.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760743.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761304.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761305.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762481.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762533.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762534.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762536.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751300.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756207.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758199.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758248.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761070.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761757.1,Nosema_granulosis,,,,,,,,,,HTH_animal,PF26215.2,1.0,Pfam only
+Nosema_granulosis|KAF9754362.1,Nosema_granulosis,,,,,,,,,,DUF28069; DUF28150,PF54056.1; PF54137.1,2.0,Pfam only
+Nosema_granulosis|KAF9756170.1,Nosema_granulosis,,,,,,,,,,DUF28069,PF54056.1,1.0,Pfam only
+Nosema_granulosis|KAF9756171.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760682.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760955.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761028.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758213.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760794.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761237.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763079.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763462.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763492.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760853.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762067.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762300.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762554.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762556.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764518.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9746896.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9748562.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9752784.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754359.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761235.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760829.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760830.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760831.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761422.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764780.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761508.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762061.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762062.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763245.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763496.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742715.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758295.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761195.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763613.1,Nosema_granulosis,,,,,,,,,,Peptidase_M16,PF00675.27,1.0,Pfam only
+Nosema_granulosis|KAF9743251.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756139.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760581.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761090.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760899.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760900.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761092.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762810.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760994.1,Nosema_granulosis,,,,,,,,,,ZBED1_RNase-like_helical,PF27039.2,1.0,Pfam only
+Nosema_granulosis|KAF9760995.1,Nosema_granulosis,,,,,,,,,,zf-BED,PF02892.22,1.0,Pfam only
+Nosema_granulosis|KAF9761996.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763060.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761183.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761899.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761900.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762806.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762055.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762056.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762057.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763741.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763043.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763045.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763047.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764102.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742714.1,Nosema_granulosis,,,,,,,,,,FAM200-GTF2IRD2-like,PF27046.2,1.0,Pfam only
+Nosema_granulosis|KAF9756191.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761359.1,Nosema_granulosis,,,,,,,,,,FAM200-GTF2IRD2-like,PF27046.2,1.0,Pfam only
+Nosema_granulosis|KAF9745487.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761397.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763660.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751291.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761424.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764289.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758302.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761936.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762181.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760580.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761194.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761711.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760684.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763053.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763056.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760798.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762759.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763086.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761013.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9765016.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9765017.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761487.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761556.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762458.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762131.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764444.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764445.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762541.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763037.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764773.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762588.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762589.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762590.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764388.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764561.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764566.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9742721.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762053.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9744011.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754351.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9745480.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9747740.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9745488.1,Nosema_granulosis,,,,,,,,,,DUF9410,PF33423.1,1.0,Pfam only
+Nosema_granulosis|KAF9751301.1,Nosema_granulosis,,,,,,,,,,DUF9410; Helitron_like_N,PF14214.13; PF33423.1,2.0,Pfam only
+Nosema_granulosis|KAF9746150.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756155.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9746151.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761478.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9746890.1,Nosema_granulosis,,,,,,,,,,FAM200-ZBED5_RNase-like; zf-C2H2-SPIN-DOC,PF18658.10; PF27073.1,2.0,Pfam only
+Nosema_granulosis|KAF9761142.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9746901.1,Nosema_granulosis,,,,,,,,,,DUF22209,PF47826.1,1.0,Pfam only
+Nosema_granulosis|KAF9756172.1,Nosema_granulosis,,,,,,,,,,DUF22209,PF47826.1,1.0,Pfam only
+Nosema_granulosis|KAF9747732.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760632.1,Nosema_granulosis,,,,,,,,,,DDE_3,PF13358.14,1.0,Pfam only
+Nosema_granulosis|KAF9748553.1,Nosema_granulosis,,,,,,,,,,AAA_12,PF13087.14,1.0,Pfam only
+Nosema_granulosis|KAF9761885.1,Nosema_granulosis,,,,,,,,,,AAA_12,PF13087.14,1.0,Pfam only
+Nosema_granulosis|KAF9749462.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762019.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9750352.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762739.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751288.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758294.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9751290.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762622.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9754357.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760567.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9756150.1,Nosema_granulosis,,,,,,,,,,zf-CCHC,PF00098.29,1.0,Pfam only
+Nosema_granulosis|KAF9760565.1,Nosema_granulosis,,,,,,,,,,Ty3_capsid; zf-CCHC,PF00098.29; PF19259.5,2.0,Pfam only
+Nosema_granulosis|KAF9756182.1,Nosema_granulosis,,,,,,,,,,NHL,PF01436.28,2.0,Pfam only
+Nosema_granulosis|KAF9758246.1,Nosema_granulosis,,,,,,,,,,NHL,PF01436.28,1.0,Pfam only
+Nosema_granulosis|KAF9758259.1,Nosema_granulosis,,,,,,,,,,Exo_endo_phos_2; OTU; OTU_Vertnin,PF02338.26; PF14529.14; PF29258.1,3.0,Pfam only
+Nosema_granulosis|KAF9763728.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9758276.1,Nosema_granulosis,,,,,,,,,,OMP_b-brl,PF13505.14,1.0,Pfam only
+Nosema_granulosis|KAF9758277.1,Nosema_granulosis,,,,,,,,,,OMP_b-brl,PF13505.14,1.0,Pfam only
+Nosema_granulosis|KAF9758289.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761760.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760721.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764159.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760850.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761191.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9760907.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762273.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761291.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762225.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761616.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761921.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761883.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762611.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9761897.1,Nosema_granulosis,,,,,,,,,,Dynamin_N,PF00350.30,1.0,Pfam only
+Nosema_granulosis|KAF9761898.1,Nosema_granulosis,,,,,,,,,,Dynamin_N,PF00350.30,1.0,Pfam only
+Nosema_granulosis|KAF9761997.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762678.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762022.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762460.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762459.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763436.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762497.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762501.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762532.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764731.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762636.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764923.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762681.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762683.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762718.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763106.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762740.1,Nosema_granulosis,,,,,,,,,,FAM200-GTF2IRD2-like; FAM200-ZBED5_RNase-like,PF27046.2; PF27073.1,2.0,Pfam only
+Nosema_granulosis|KAF9762987.1,Nosema_granulosis,,,,,,,,,,FAM200-GTF2IRD2-like,PF27046.2,1.0,Pfam only
+Nosema_granulosis|KAF9762778.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762780.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9762925.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764165.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763165.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763168.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763244.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764535.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763518.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763521.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763649.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9763650.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764145.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764146.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764211.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764212.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764351.1,Nosema_granulosis,,,,,,,,,,DUF20564,PF46085.1,1.0,Pfam only
+Nosema_granulosis|KAF9764352.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764442.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764730.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764515.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764516.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764542.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764545.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764874.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9764876.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9765013.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9765014.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9765067.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Nosema_granulosis|KAF9765068.1,Nosema_granulosis,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139613.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139704.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139895.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139993.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140197.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140397.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140512.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140961.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140964.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140965.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141246.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141532.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141533.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141534.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141536.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139654.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139655.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139656.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139786.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139787.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139788.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140793.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140794.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140800.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140801.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140802.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141164.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139659.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140552.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140753.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140754.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140755.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140756.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140828.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140874.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140958.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140959.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140960.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139928.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139929.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140336.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140785.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140787.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140792.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140797.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140798.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141574.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141721.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141722.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139778.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139779.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139780.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139781.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139983.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139984.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140530.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141395.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141397.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141467.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140175.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140823.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140824.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140827.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140830.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140831.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140832.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140834.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141105.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139611.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139612.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141491.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141492.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141493.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141494.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139976.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139977.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139978.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141144.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141145.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141163.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139994.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140399.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140826.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140833.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141079.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141535.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139871.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140255.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140256.1,Vairimorpha_ceranae,,,,,,,,,,Tau95,PF09734.17,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140731.1,Vairimorpha_ceranae,,,,,,,,,,HECT,PF00632.31,2.0,Pfam only
+Vairimorpha_ceranae|KAF5140783.1,Vairimorpha_ceranae,,,,,,,,,,Tau95,PF09734.17,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139902.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140260.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140493.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140494.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141367.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140388.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140391.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140392.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140867.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141022.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139559.1,Vairimorpha_ceranae,,,,,,,,,,DNA_pol_B_2,PF03175.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139560.1,Vairimorpha_ceranae,,,,,,,,,,DNA_pol_B_2,PF03175.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139563.1,Vairimorpha_ceranae,,,,,,,,,,DNA_pol_B_2,PF03175.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139575.1,Vairimorpha_ceranae,,,,,,,,,,DNA_pol_B_2,PF03175.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139561.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139562.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139573.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139574.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139587.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139609.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139705.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139789.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139622.1,Vairimorpha_ceranae,,,,,,,,,,DDE_Tnp_1_7,PF13843.13,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141027.1,Vairimorpha_ceranae,,,,,,,,,,DDE_Tnp_1_7,PF13843.13,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141797.1,Vairimorpha_ceranae,,,,,,,,,,DDE_Tnp_1_7,PF13843.13,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141798.1,Vairimorpha_ceranae,,,,,,,,,,DDE_Tnp_1_7,PF13843.13,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139670.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139804.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139805.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139806.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139743.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140784.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141383.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141444.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140869.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140870.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141024.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141025.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139565.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139572.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139577.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139649.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139650.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140421.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139745.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140254.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140977.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139897.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139901.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140184.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139923.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139925.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140177.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139972.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139974.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141400.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140039.1,Vairimorpha_ceranae,,,,,,,,,,Aa_trans,PF01490.25,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140160.1,Vairimorpha_ceranae,,,,,,,,,,Aa_trans; Trp_Tyr_perm,PF01490.25; PF03222.20,2.0,Pfam only
+Vairimorpha_ceranae|KAF5141424.1,Vairimorpha_ceranae,,,,,,,,,,Aa_trans,PF01490.25,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140286.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140287.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141624.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140405.1,Vairimorpha_ceranae,,,,,,,,,,Serpin,PF00079.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141748.1,Vairimorpha_ceranae,,,,,,,,,,Serpin,PF00079.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141814.1,Vairimorpha_ceranae,,,,,,,,,,Serpin,PF00079.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140670.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141550.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141551.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140872.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141464.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141466.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140981.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141112.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141490.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141431.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141435.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141437.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139564.1,Vairimorpha_ceranae,,,,,,,,,,Chitin_bind_1; LysM,PF00187.26; PF01476.28,2.0,Pfam only
+Vairimorpha_ceranae|KAF5139576.1,Vairimorpha_ceranae,,,,,,,,,,Chitin_bind_1,PF00187.26,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139567.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139675.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139583.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140253.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139596.1,Vairimorpha_ceranae,,,,,,,,,,Proton_antipo_M,PF00361.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139604.1,Vairimorpha_ceranae,,,,,,,,,,Proton_antipo_M,PF00361.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139597.1,Vairimorpha_ceranae,,,,,,,,,,LAGLIDADG_2,PF03161.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139605.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139598.1,Vairimorpha_ceranae,,,,,,,,,,LAGLIDADG_2,PF03161.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139606.1,Vairimorpha_ceranae,,,,,,,,,,LAGLIDADG_2,PF03161.20,1.0,Pfam only
+Vairimorpha_ceranae|KAF5139599.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139607.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139621.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139873.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139637.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139768.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139638.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139767.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139646.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140891.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139664.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139797.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139707.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139920.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139924.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140176.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139926.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141719.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139927.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141720.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139950.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139951.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139971.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139973.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139975.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141401.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139997.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140001.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5139999.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140417.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140042.1,Vairimorpha_ceranae,,,,,,,,,,Thioredoxin,PF00085.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140043.1,Vairimorpha_ceranae,,,,,,,,,,Thioredoxin,PF00085.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140116.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141050.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140118.1,Vairimorpha_ceranae,,,,,,,,,,Peptidase_M48,PF01435.26,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141052.1,Vairimorpha_ceranae,,,,,,,,,,Peptidase_M48,PF01435.26,1.0,Pfam only
+Vairimorpha_ceranae|KAF5140122.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141056.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140123.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141057.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140173.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140174.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140232.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141785.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140429.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140734.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140430.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140733.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140431.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140732.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140450.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140451.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140547.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140550.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140671.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140672.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140742.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140743.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5140863.1,Vairimorpha_ceranae,,,,,,,,,,DDE_Tnp_1_7,PF13843.13,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141018.1,Vairimorpha_ceranae,,,,,,,,,,DDE_Tnp_1_7,PF13843.13,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141005.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141519.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141014.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141509.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141015.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141508.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141017.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141506.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141063.1,Vairimorpha_ceranae,,,,,,,,,,Serpin,PF00079.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141064.1,Vairimorpha_ceranae,,,,,,,,,,Serpin,PF00079.27,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141398.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141399.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141446.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141452.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141447.1,Vairimorpha_ceranae,,,,,,,,,,Integrase_H2C2,PF17921.9,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141450.1,Vairimorpha_ceranae,,,,,,,,,,Integrase_H2C2,PF17921.9,1.0,Pfam only
+Vairimorpha_ceranae|KAF5141448.1,Vairimorpha_ceranae,,,,,,,,,,RT_RNaseH; RT_RNaseH_2,PF17917.9; PF17919.9,2.0,Pfam only
+Vairimorpha_ceranae|KAF5141449.1,Vairimorpha_ceranae,,,,,,,,,,RT_RNaseH; RT_RNaseH_2,PF17917.9; PF17919.9,2.0,Pfam only
+Vairimorpha_ceranae|KAF5141652.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141653.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141725.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation
+Vairimorpha_ceranae|KAF5141833.1,Vairimorpha_ceranae,,,,,,,,,,,,,No detected annotation

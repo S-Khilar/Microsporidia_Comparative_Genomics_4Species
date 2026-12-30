@@ -1,0 +1,14 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+PTP2                 PF17022.11   217 KAF9762372.1         -            278   7.5e-48  149.1  12.3   1   1   9.6e-48   9.6e-48  148.7  12.3     1   210    51   250    51   259 0.94 Polar tube protein 2 from Microsporidia
+#
+# Program:         hmmscan
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SCAN
+# Query file:      /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Nosema_granulosis.faa
+# Target file:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/PF17022.hmm
+# Option settings: hmmscan --domtblout /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/HMMER_Results/Nosema_granulosis_PTP2.domtblout --cpu 4 /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/PF17022.hmm /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Nosema_granulosis.faa 
+# Current dir:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/notebooks
+# Date:            Tue Dec 29 05:58:26 2026
+# [ok]

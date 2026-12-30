@@ -1,0 +1,402 @@
+Pfam_Domain,Pfam_Accession,Domain_Length,Protein_ID,Protein_Accession,Protein_Length,Full_Evalue,Full_Score,Full_Bias,Domain_Number,Total_Domains,Conditional_Evalue,Independent_Evalue,Domain_Score,Domain_Bias,HMM_Start,HMM_End,Alignment_Start,Alignment_End,Envelope_Start,Envelope_End,Accuracy,Description,Species
+TBP,PF00352.29,85,EOB15344.1,-,107,2.5e-33,115.3,0.0,1,1,7.1e-38,3.8e-33,114.7,0.0,1,85,21,104,21,104,0.97,"Transcription factor TFIID (or TATA-binding protein, TBP)",Nosema_bombycis_CQ1
+TBP,PF00352.29,85,EOB15340.1,-,137,4.8e-50,168.9,0.6,1,2,6.1e-19,3.3e-14,54.0,0.2,43,85,1,43,1,43,0.98,"Transcription factor TFIID (or TATA-binding protein, TBP)",Nosema_bombycis_CQ1
+TBP,PF00352.29,85,EOB15340.1,-,137,4.8e-50,168.9,0.6,2,2,1.5e-37,8.2e-33,113.6,0.0,1,85,51,134,51,134,0.97,"Transcription factor TFIID (or TATA-binding protein, TBP)",Nosema_bombycis_CQ1
+Tubulin,PF00091.33,190,EOB14994.2,-,441,2.1e-63,215.6,0.0,1,1,1.8e-67,3.2e-63,215.0,0.0,1,189,3,211,3,212,0.99,"Tubulin/FtsZ family, GTPase domain",Nosema_bombycis_CQ1
+Tubulin_C,PF03953.23,126,EOB14994.2,-,441,6.4e-43,147.4,0.2,1,1,6e-47,1.1e-42,146.7,0.2,1,125,261,382,261,383,0.99,Tubulin C-terminal domain,Nosema_bombycis_CQ1
+TUB2_C,PF31485.1,50,EOB14994.2,-,441,2.2e-29,102.4,7.4,1,1,2.2e-33,3.9e-29,101.6,7.4,1,50,386,435,386,435,0.98,"Tubulin beta chain-like, C-terminal domain",Nosema_bombycis_CQ1
+Tubulin,PF00091.33,190,EOB13968.1,-,440,2.6e-61,208.8,0.0,1,1,2.6e-65,4.6e-61,208.0,0.0,1,189,3,210,3,211,0.98,"Tubulin/FtsZ family, GTPase domain",Nosema_bombycis_CQ1
+Tubulin_C,PF03953.23,126,EOB13968.1,-,440,4e-49,167.5,0.1,1,1,3.5e-53,6.2e-49,166.9,0.1,1,125,259,388,259,389,0.99,Tubulin C-terminal domain,Nosema_bombycis_CQ1
+TUB2_C,PF31485.1,50,EOB13968.1,-,440,4.8e-21,75.7,1.2,1,1,4.8e-25,8.5e-21,74.9,1.2,1,40,392,431,392,439,0.92,"Tubulin beta chain-like, C-terminal domain",Nosema_bombycis_CQ1
+AAA,PF00004.37,131,EOB15478.1,-,379,5.2e-45,154.6,0.0,1,1,1.2e-48,1e-44,153.6,0.0,1,131,163,296,163,296,0.97,ATPase family associated with various cellular activities (AAA),Nosema_bombycis_CQ1
+Prot_ATP_ID_OB_C,PF16450.13,56,EOB15478.1,-,379,1.3e-12,48.9,0.1,1,1,7.8e-16,6.9e-12,46.5,0.0,2,56,51,105,50,105,0.98,Proteasomal ATPase OB C-terminal domain,Nosema_bombycis_CQ1
+AAA_5,PF07728.22,140,EOB15478.1,-,379,6.4e-09,37.4,0.0,1,1,1.8e-12,1.6e-08,36.1,0.0,1,138,162,284,162,285,0.77,AAA domain (dynein-related subfamily),Nosema_bombycis_CQ1
+AAA_lid_3,PF17862.9,45,EOB15478.1,-,379,3.4e-08,34.4,0.0,1,1,7.9e-12,7e-08,33.4,0.0,1,45,318,362,318,362,0.98,AAA+ lid domain,Nosema_bombycis_CQ1
+Rad51,PF08423.18,244,EOB11895.1,-,333,3.4e-126,421.0,0.0,1,1,3.2e-130,4.2e-126,420.7,0.0,1,244,88,331,88,331,1.0,Rad51,Nosema_bombycis_CQ1
+HHH_5,PF14520.14,57,EOB11895.1,-,333,2.9e-12,48.4,1.0,1,1,4e-16,5.3e-12,47.5,0.2,2,57,18,73,17,73,0.96,SAM-like Helix-hairpin-helix tandem,Nosema_bombycis_CQ1
+RecA_N,PF00154.28,262,EOB11895.1,-,333,3.3e-10,41.4,0.1,1,1,3.5e-14,4.7e-10,40.9,0.1,24,221,86,299,66,308,0.78,RecA N-terminal domain,Nosema_bombycis_CQ1
+ATP-synt_ab,PF00006.33,213,EOB12729.1,-,486,1.6e-75,255.0,0.0,1,1,1.2e-79,2.1e-75,254.6,0.0,1,213,143,368,143,368,0.98,"ATP synthase alpha/beta family, nucleotide-binding domain",Nosema_bombycis_CQ1
+ATP-synt_VA_C,PF22919.3,101,EOB12729.1,-,486,3.2e-31,108.8,0.4,1,1,3.4e-35,6.1e-31,107.9,0.0,2,100,374,472,373,473,0.98,C-terminal domain of V and A type ATP synthase,Nosema_bombycis_CQ1
+ATP-synt_ab_N,PF02874.31,69,EOB12729.1,-,486,5.1e-13,50.8,1.5,1,1,5.2e-17,9.2e-13,50.0,1.5,1,69,20,86,20,86,0.93,"ATP synthase alpha/beta family, beta-barrel domain",Nosema_bombycis_CQ1
+Actin,PF00022.27,410,EOB14404.1,-,375,2.5e-140,469.2,0.0,1,1,2.3e-144,1.2e-139,466.9,0.0,3,410,4,375,2,375,0.98,Actin,Nosema_bombycis_CQ1
+Actin,PF00022.27,410,EOB12853.1,-,332,7e-122,408.5,0.0,1,1,7.6e-126,4e-121,406.0,0.0,44,410,7,332,2,332,0.97,Actin,Nosema_bombycis_CQ1
+ATP-synt_ab,PF00006.33,213,EOB13704.1,-,429,2.1e-72,244.8,0.0,1,1,1.2e-76,3.1e-72,244.2,0.0,1,213,52,275,52,275,0.98,"ATP synthase alpha/beta family, nucleotide-binding domain",Nosema_bombycis_CQ1
+ATP-synt_VA_C,PF22919.3,101,EOB13704.1,-,429,1.2e-25,90.9,0.1,1,1,7.8e-30,2.1e-25,90.1,0.1,2,94,282,377,281,384,0.93,C-terminal domain of V and A type ATP synthase,Nosema_bombycis_CQ1
+MMR_HSR1_Xtn,PF16897.12,106,EOB13768.1,-,363,2.2e-30,106.3,0.1,1,1,3.4e-34,4.5e-30,105.3,0.1,13,106,193,286,185,286,0.96,C-terminal region of MMR_HSR1 domain,Nosema_bombycis_CQ1
+MMR_HSR1,PF01926.31,113,EOB13768.1,-,363,1.3e-22,81.5,0.0,1,1,2.4e-26,3.2e-22,80.3,0.0,1,108,65,177,65,183,0.86,50S ribosome-binding GTPase,Nosema_bombycis_CQ1
+TGS,PF02824.28,60,EOB13768.1,-,363,8.1e-17,62.5,0.1,1,1,1.2e-20,1.6e-16,61.6,0.1,1,60,287,361,287,361,0.97,TGS domain,Nosema_bombycis_CQ1
+FeoB_N,PF02421.26,156,EOB13768.1,-,363,4e-10,41.0,0.0,1,1,7.3e-14,9.7e-10,39.7,0.0,3,57,66,120,64,126,0.96,Ferrous iron transport protein B,Nosema_bombycis_CQ1
+eRF1_1,PF03463.23,131,EOB11731.1,-,402,6.7e-52,176.4,0.0,1,1,1e-55,1.4e-51,175.4,0.0,2,129,22,148,21,150,0.97,eRF1 domain 1,Nosema_bombycis_CQ1
+eRF1_2,PF03464.21,133,EOB11731.1,-,402,5.3e-36,125.4,0.6,1,1,6.2e-40,8.3e-36,124.8,0.6,1,133,154,282,154,282,0.97,eRF1 domain 2,Nosema_bombycis_CQ1
+eRF1_3,PF03465.22,106,EOB11731.1,-,402,1.1e-29,104.5,0.2,1,1,1.9e-33,2.5e-29,103.4,0.2,2,106,286,383,285,383,0.95,eRF1 domain 3,Nosema_bombycis_CQ1
+baeRF_family10,PF18854.8,143,EOB11731.1,-,402,1.5e-06,30.2,0.0,1,1,1.6e-10,2.2e-06,29.6,0.0,2,122,141,260,141,281,0.89,Bacterial archaeo-eukaryotic release factor family 10,Nosema_bombycis_CQ1
+ELP3_N,PF23613.3,70,EOB11204.1,-,336,4.8e-25,88.8,2.4,1,1,7.3e-29,1.3e-24,87.5,2.4,1,70,4,72,4,72,0.98,ELP3 N-terminal domain,Nosema_bombycis_CQ1
+Radical_SAM,PF04055.28,166,EOB11204.1,-,336,9.3e-14,53.4,0.1,1,1,9.7e-18,1.7e-13,52.6,0.1,10,156,96,282,84,290,0.89,Radical SAM superfamily,Nosema_bombycis_CQ1
+Radical_SAM_C,PF16199.12,85,EOB11204.1,-,336,1e-10,43.1,0.0,1,1,1.5e-14,2.7e-10,41.7,0.0,2,36,301,335,300,336,0.96,Radical_SAM C-terminal domain,Nosema_bombycis_CQ1
+Metallophos,PF00149.35,194,EOB11367.1,-,227,5.9e-35,123.0,0.0,1,1,1.5e-39,8.2e-35,122.5,0.0,38,193,2,162,1,163,0.96,Calcineurin-like phosphoesterase,Nosema_bombycis_CQ1
+Rad51,PF08423.18,244,EOB11223.1,-,196,2.1e-45,156.4,0.0,1,1,1.1e-49,2.9e-45,156.0,0.0,1,92,88,179,88,184,0.98,Rad51,Nosema_bombycis_CQ1
+HHH_5,PF14520.14,57,EOB11223.1,-,196,1.4e-12,49.4,0.9,1,1,8e-17,2.1e-12,48.8,0.2,2,57,18,73,17,73,0.96,SAM-like Helix-hairpin-helix tandem,Nosema_bombycis_CQ1
+ATP-synt_ab,PF00006.33,213,EOB12563.1,-,612,4.7e-72,243.6,0.0,1,1,5.4e-76,7.2e-72,243.0,0.0,1,213,235,458,235,458,0.98,"ATP synthase alpha/beta family, nucleotide-binding domain",Nosema_bombycis_CQ1
+ATP-synt_VA_C,PF22919.3,101,EOB12563.1,-,612,2e-25,90.2,0.1,1,1,2.8e-29,3.7e-25,89.3,0.1,2,94,465,560,464,567,0.93,C-terminal domain of V and A type ATP synthase,Nosema_bombycis_CQ1
+ATP-synt_ab_Xtn,PF16886.13,87,EOB12563.1,-,612,2.4e-25,89.7,0.0,1,1,4.7e-29,6.3e-25,88.3,0.0,1,87,131,217,131,217,0.99,ATPsynthase alpha/beta subunit barrel-sandwich domain,Nosema_bombycis_CQ1
+ATP-synt_ab_N,PF02874.31,69,EOB12563.1,-,612,3e-12,48.4,2.6,1,1,4.5e-16,6e-12,47.4,2.6,1,68,28,89,28,90,0.97,"ATP synthase alpha/beta family, beta-barrel domain",Nosema_bombycis_CQ1
+NifU_N,PF01592.22,127,EOB12699.1,-,140,1.1e-52,179.0,0.1,1,1,2.4e-57,1.3e-52,178.8,0.1,1,126,13,138,13,139,0.98,NifU-like N terminal domain,Nosema_bombycis_CQ1
+Metallophos,PF00149.35,194,EOB13635.1,-,301,5.6e-47,162.2,0.1,1,1,1.4e-51,7.6e-47,161.8,0.1,2,193,43,236,42,237,0.97,Calcineurin-like phosphoesterase,Nosema_bombycis_CQ1
+zf-rbx1,PF12678.14,55,EOB11462.1,-,92,1.7e-22,80.9,11.8,1,1,1.8e-26,2.4e-22,80.4,11.8,1,54,24,79,24,80,0.91,RING-H2 zinc finger domain,Nosema_bombycis_CQ1
+zf-ANAPC11,PF12861.14,65,EOB11462.1,-,92,1.2e-13,52.3,8.3,1,1,1.2e-17,1.6e-13,52.0,8.3,2,63,24,85,23,87,0.89,Anaphase-promoting complex subunit 11 RING-H2 finger,Nosema_bombycis_CQ1
+zf-RING_2,PF13639.14,44,EOB11462.1,-,92,3.9e-09,38.1,6.3,1,1,2.9e-13,3.9e-09,38.1,6.3,1,42,35,78,35,80,0.9,Ring finger domain,Nosema_bombycis_CQ1
+TFIIB,PF00382.25,92,EOB13568.1,-,312,1.1e-45,155.1,1.3,1,2,3.2e-28,5.6e-24,85.5,0.1,4,90,109,195,106,197,0.95,Transcription factor TFIIB repeat,Nosema_bombycis_CQ1
+TFIIB,PF00382.25,92,EOB13568.1,-,312,1.1e-45,155.1,1.3,2,2,5e-23,8.9e-19,68.8,0.1,5,89,203,288,199,290,0.93,Transcription factor TFIIB repeat,Nosema_bombycis_CQ1
+Zn_Ribbon_TF,PF08271.18,43,EOB13568.1,-,312,6.7e-14,52.7,5.5,1,1,8.1e-18,1.4e-13,51.6,5.5,2,43,13,55,12,55,0.97,TFIIB zinc-binding,Nosema_bombycis_CQ1
+TAF6_C,PF07571.21,184,EOB12129.1,-,308,3.7e-41,142.4,0.3,1,1,2.2e-45,5.7e-41,141.8,0.3,2,154,162,302,161,307,0.96,TAF6 C-terminal HEAT repeat domain,Nosema_bombycis_CQ1
+TAF,PF02969.24,66,EOB12129.1,-,308,1.1e-18,68.6,0.0,1,1,9.1e-23,2.4e-18,67.5,0.0,4,65,3,64,1,65,0.96,TATA box binding protein associated factor (TAF),Nosema_bombycis_CQ1
+GTP_EFTU,PF00009.34,188,EOB11236.1,-,683,1.8e-32,114.0,2.8,1,1,1.6e-35,1.7e-31,110.8,0.0,4,183,102,303,99,308,0.81,Elongation factor Tu GTP binding domain,Nosema_bombycis_CQ1
+IF-2,PF11987.15,100,EOB11236.1,-,683,1.4e-15,58.8,1.0,1,1,5.2e-19,5.6e-15,56.9,1.0,5,98,443,537,440,539,0.9,Translation-initiation factor 2,Nosema_bombycis_CQ1
+GTP_EFTU_D4,PF14578.14,87,EOB11236.1,-,683,8.3e-12,46.4,0.0,1,1,2.3e-15,2.4e-11,44.9,0.0,2,86,553,645,552,646,0.81,Elongation factor Tu domain 4,Nosema_bombycis_CQ1
+MMR_HSR1,PF01926.31,113,EOB11236.1,-,683,5.3e-08,34.5,2.3,1,1,8.1e-11,8.7e-07,30.6,0.0,3,113,105,221,103,221,0.71,50S ribosome-binding GTPase,Nosema_bombycis_CQ1
+DNA_pol_B,PF00136.27,453,EOB12369.1,-,976,2.3e-134,450.1,1.8,1,1,1.9e-138,3.4e-134,449.6,1.8,3,453,426,851,424,851,0.96,DNA polymerase family B,Nosema_bombycis_CQ1
+DNA_pol_B_exo1,PF03104.26,242,EOB12369.1,-,976,1e-48,167.4,0.3,1,1,1.1e-52,1.9e-48,166.5,0.1,2,242,132,360,131,360,0.91,"DNA polymerase family B, exonuclease domain",Nosema_bombycis_CQ1
+zf-C4pol,PF14260.13,70,EOB12369.1,-,976,6.9e-16,59.8,10.9,1,1,8.6e-20,1.5e-15,58.7,10.9,1,70,887,954,887,954,0.96,C4-type zinc-finger of DNA polymerase delta,Nosema_bombycis_CQ1
+Ras,PF00071.30,162,EOB14054.1,-,199,6.8e-49,167.1,0.7,1,1,1.1e-52,8.3e-49,166.8,0.7,1,159,11,170,11,173,0.96,Ras family,Nosema_bombycis_CQ1
+Roc,PF08477.20,119,EOB14054.1,-,199,3.4e-34,119.1,0.4,1,1,6.6e-38,5e-34,118.6,0.4,1,119,11,124,11,124,0.94,"Ras of Complex, Roc, domain of DAPkinase",Nosema_bombycis_CQ1
+Arf,PF00025.28,174,EOB14054.1,-,199,3.9e-18,67.1,0.8,1,1,6e-22,4.6e-18,66.8,0.8,12,162,7,159,1,171,0.75,ADP-ribosylation factor family,Nosema_bombycis_CQ1
+GTP_EFTU,PF00009.34,188,EOB14054.1,-,199,2.3e-10,41.9,0.1,1,1,3.1e-13,2.4e-09,38.6,0.1,55,185,44,170,8,173,0.81,Elongation factor Tu GTP binding domain,Nosema_bombycis_CQ1
+MMR_HSR1,PF01926.31,113,EOB14054.1,-,199,2.7e-08,35.4,0.1,1,1,5.5e-12,4.2e-08,34.8,0.1,1,113,11,122,11,122,0.8,50S ribosome-binding GTPase,Nosema_bombycis_CQ1
+Gtr1_RagA,PF04670.19,232,EOB14054.1,-,199,4e-07,31.2,1.1,1,1,6.4e-11,4.9e-07,30.9,1.1,1,132,11,134,11,180,0.78,Gtr1/RagA G protein conserved region,Nosema_bombycis_CQ1
+SRPRB,PF09439.17,178,EOB14054.1,-,199,1.8e-05,25.7,0.9,1,1,3.7e-09,2.8e-05,25.1,0.9,5,144,11,142,7,177,0.79,Signal recognition particle receptor beta subunit,Nosema_bombycis_CQ1
+SNF2-rel_dom,PF00176.30,288,EOB14309.1,-,1233,4.3e-78,263.9,2.7,1,1,9.4e-82,8.4e-78,262.9,2.7,1,288,308,589,308,589,0.97,SNF2-related domain,Nosema_bombycis_CQ1
+Helicase_C,PF00271.39,110,EOB14309.1,-,1233,1.2e-25,91.4,0.0,1,1,9.5e-29,8.5e-25,88.7,0.0,2,110,632,744,631,744,0.92,Helicase conserved C-terminal domain,Nosema_bombycis_CQ1
+HDA2-3,PF11496.16,279,EOB14309.1,-,1233,7e-08,33.5,0.1,1,1,4.7e-11,4.1e-07,31.0,0.0,83,228,623,762,614,775,0.88,Class II histone deacetylase complex subunits 2 and 3,Nosema_bombycis_CQ1
+ResIII,PF04851.23,164,EOB14309.1,-,1233,3e-07,32.0,0.0,1,1,1.3e-10,1.1e-06,30.1,0.0,3,162,304,470,303,472,0.79,"Type III restriction enzyme, res subunit",Nosema_bombycis_CQ1
+Chromo,PF00385.32,53,EOB14309.1,-,1233,3.9e-07,31.4,9.8,1,1,6.9e-10,6.1e-06,27.6,2.8,2,53,220,271,219,271,0.93,Chromo (CHRromatin Organisation MOdifier) domain,Nosema_bombycis_CQ1
+DEAD,PF00270.37,167,EOB14309.1,-,1233,5.4e-07,31.0,0.0,1,1,1.3e-10,1.2e-06,29.9,0.0,16,164,325,475,306,478,0.71,DEAD/DEAH box helicase,Nosema_bombycis_CQ1
+MMR_HSR1_Xtn,PF16897.12,106,EOB14838.1,-,209,2.5e-34,118.9,3.3,1,1,1.7e-38,4.4e-34,118.2,3.3,1,106,28,134,28,134,0.94,C-terminal region of MMR_HSR1 domain,Nosema_bombycis_CQ1
+TGS,PF02824.28,60,EOB14838.1,-,209,1.9e-17,64.6,0.0,1,1,1.4e-21,3.7e-17,63.6,0.0,2,59,136,207,135,208,0.98,TGS domain,Nosema_bombycis_CQ1
+Transket_pyr,PF02779.30,174,EOB14269.1,-,320,4.3e-34,119.2,0.0,1,1,2.1e-38,5.5e-34,118.8,0.0,5,172,3,174,1,177,0.97,"Transketolase, pyrimidine binding domain",Nosema_bombycis_CQ1
+Transketolase_C,PF02780.26,124,EOB14269.1,-,320,2.3e-27,96.8,0.0,1,1,1.5e-31,4e-27,96.1,0.0,3,124,193,311,191,311,0.97,"Transketolase, C-terminal domain",Nosema_bombycis_CQ1
+tRNA-synt_2b,PF00587.31,179,EOB13806.1,-,485,2.8e-22,81.2,0.0,1,1,1.8e-26,4.8e-22,80.4,0.0,6,176,103,280,96,283,0.87,"tRNA synthetase class II core domain (G, H, P, S and T)",Nosema_bombycis_CQ1
+HGTP_anticodon,PF03129.27,94,EOB13806.1,-,485,1.6e-14,55.4,0.0,1,1,1.5e-18,3.9e-14,54.1,0.0,1,91,299,397,299,398,0.88,Anticodon binding domain,Nosema_bombycis_CQ1
+MCM,PF00493.30,224,EOB12182.1,-,699,9e-94,314.3,0.0,1,1,1.9e-97,1.6e-93,313.4,0.0,3,224,294,513,292,513,0.97,MCM P-loop domain,Nosema_bombycis_CQ1
+MCM_OB,PF17207.11,126,EOB12182.1,-,699,3.1e-32,112.5,0.1,1,1,6.1e-36,5.4e-32,111.7,0.1,2,125,138,260,137,261,0.96,MCM OB domain,Nosema_bombycis_CQ1
+MCM_lid,PF17855.8,87,EOB12182.1,-,699,1.2e-27,97.7,2.9,1,1,1.4e-31,1.2e-27,97.7,2.9,2,86,528,617,527,618,0.94,MCM AAA-lid domain,Nosema_bombycis_CQ1
+MCM_N,PF14551.13,95,EOB12182.1,-,699,5.1e-06,28.3,0.3,1,1,1.6e-09,1.4e-05,26.9,0.2,1,76,26,95,26,130,0.83,MCM N-terminal domain,Nosema_bombycis_CQ1
+Hsp90_M,PF54562.1,128,EOB12779.1,-,682,3.3e-40,138.7,2.1,1,1,3.4e-44,6e-40,137.8,0.1,2,128,284,410,283,410,0.98,Hsp90 middle domain,Nosema_bombycis_CQ1
+Hsp90_C,PF00183.25,171,EOB12779.1,-,682,1.7e-36,127.2,1.6,1,1,9.3e-41,1.7e-36,127.2,1.6,1,139,541,679,541,682,0.94,Hsp90 C-terminal domain,Nosema_bombycis_CQ1
+HATPase_c_3,PF13589.14,137,EOB12779.1,-,682,2.3e-09,38.9,0.4,1,1,5.4e-13,9.6e-09,36.9,0.1,2,96,28,152,27,169,0.8,"Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase",Nosema_bombycis_CQ1
+AAA,PF00004.37,131,EOB11746.1,-,456,3.2e-61,207.0,0.1,1,2,3.7e-16,1e-12,50.1,0.0,1,128,23,129,23,132,0.91,ATPase family associated with various cellular activities (AAA),Nosema_bombycis_CQ1
+AAA,PF00004.37,131,EOB11746.1,-,456,3.2e-61,207.0,0.1,2,2,6.1e-48,1.7e-44,152.9,0.0,1,131,249,377,249,377,0.98,ATPase family associated with various cellular activities (AAA),Nosema_bombycis_CQ1
+AAA_lid_3,PF17862.9,45,EOB11746.1,-,456,7.1e-16,58.9,0.0,1,1,4.4e-11,1.2e-07,32.6,0.0,12,37,407,432,405,444,0.83,AAA+ lid domain,Nosema_bombycis_CQ1
+EIF_2_alpha,PF07541.19,114,EOB12120.1,-,175,8.8e-22,78.8,0.4,1,1,2.5e-26,1.3e-21,78.2,0.4,1,114,15,118,15,118,0.96,Eukaryotic translation initiation factor 2 alpha subunit,Nosema_bombycis_CQ1
+EIF_2_alpha,PF07541.19,114,EOB12361.1,-,165,8.1e-22,78.9,0.4,1,1,2.1e-26,1.1e-21,78.4,0.4,1,114,6,109,6,109,0.96,Eukaryotic translation initiation factor 2 alpha subunit,Nosema_bombycis_CQ1
+Pro_isomerase,PF00160.28,159,EOB14559.1,-,162,2.3e-49,169.2,0.1,1,1,4.8e-54,2.5e-49,169.1,0.1,1,158,5,160,5,161,0.9,Cyclophilin type peptidyl-prolyl cis-trans isomerase/CLD,Nosema_bombycis_CQ1
+SNF2-rel_dom,PF00176.30,288,EOB12241.1,-,571,9.2e-28,98.7,0.0,1,1,1.5e-31,2.7e-27,97.1,0.0,20,238,157,363,142,371,0.88,SNF2-related domain,Nosema_bombycis_CQ1
+Helicase_C,PF00271.39,110,EOB12241.1,-,571,1.4e-15,58.9,0.1,1,1,2.6e-19,4.6e-15,57.3,0.1,3,110,396,507,394,507,0.9,Helicase conserved C-terminal domain,Nosema_bombycis_CQ1
+ResIII,PF04851.23,164,EOB12241.1,-,571,6e-08,34.3,0.0,1,1,8.8e-12,1.6e-07,32.9,0.0,21,162,152,280,129,282,0.75,"Type III restriction enzyme, res subunit",Nosema_bombycis_CQ1
+ABC_tran,PF00005.34,137,EOB14131.1,-,561,5e-40,138.8,2.8,1,3,5.5e-10,3.6e-06,29.1,0.3,6,33,119,146,115,158,0.92,ABC transporter,Nosema_bombycis_CQ1
+ABC_tran,PF00005.34,137,EOB14131.1,-,561,5e-40,138.8,2.8,2,3,7.2e-11,4.8e-07,32.0,0.0,97,137,187,227,168,227,0.86,ABC transporter,Nosema_bombycis_CQ1
+ABC_tran,PF00005.34,137,EOB14131.1,-,561,5e-40,138.8,2.8,3,3,2.5e-24,1.6e-20,75.6,0.2,2,137,375,499,374,499,0.91,ABC transporter,Nosema_bombycis_CQ1
+ABC_tran_Xtn,PF12848.14,85,EOB14131.1,-,561,2.1e-24,86.9,0.1,1,1,7.8e-28,5.2e-24,85.7,0.1,1,85,265,348,265,348,0.97,ABC transporter,Nosema_bombycis_CQ1
+AAA_21,PF13304.13,304,EOB14131.1,-,561,8.5e-16,60.3,12.9,1,1,1.4e-09,9.6e-06,27.3,0.0,234,303,467,530,438,531,0.82,"AAA domain, putative AbiEii toxin, Type IV TA system",Nosema_bombycis_CQ1
+PGI,PF00342.25,486,EOB13893.1,-,503,8.6e-152,507.7,0.5,1,1,2.3e-156,1.2e-151,507.2,0.5,1,486,31,497,31,497,0.94,Phosphoglucose isomerase,Nosema_bombycis_CQ1
+TFIIE_alpha,PF02002.24,105,EOB14500.1,-,224,8e-16,59.3,11.1,1,1,1.5e-20,8e-16,59.3,11.1,1,101,9,112,9,115,0.96,TFIIE alpha subunit,Nosema_bombycis_CQ1
+TFIIS_M,PF07500.21,114,EOB12593.1,-,170,9.2e-24,85.6,1.0,1,1,5.9e-28,1.6e-23,84.8,1.0,2,113,13,119,12,120,0.93,"Transcription factor S-II (TFIIS), central domain",Nosema_bombycis_CQ1
+Zn_ribbon_TFIIS,PF01096.24,39,EOB12593.1,-,170,4.9e-17,63.0,3.6,1,1,3.4e-21,9.1e-17,62.1,3.6,1,39,132,169,132,169,0.98,Transcription factor S-II (TFIIS),Nosema_bombycis_CQ1
+TFIIS_M,PF07500.21,114,EOB13654.1,-,170,9.2e-24,85.6,1.0,1,1,5.9e-28,1.6e-23,84.8,1.0,2,113,13,119,12,120,0.93,"Transcription factor S-II (TFIIS), central domain",Nosema_bombycis_CQ1
+Zn_ribbon_TFIIS,PF01096.24,39,EOB13654.1,-,170,4.9e-17,63.0,3.6,1,1,3.4e-21,9.1e-17,62.1,3.6,1,39,132,169,132,169,0.98,Transcription factor S-II (TFIIS),Nosema_bombycis_CQ1
+Bromodomain,PF00439.31,84,EOB12214.1,-,372,8e-50,168.3,6.4,1,2,3e-30,5.3e-26,91.9,0.6,1,83,16,100,16,101,0.95,Bromodomain,Nosema_bombycis_CQ1
+Bromodomain,PF00439.31,84,EOB12214.1,-,372,8e-50,168.3,6.4,2,2,4.1e-26,7.3e-22,78.7,0.3,5,80,161,236,154,238,0.89,Bromodomain,Nosema_bombycis_CQ1
+BET,PF17035.12,64,EOB12214.1,-,372,5e-06,28.0,0.8,1,1,2.8e-10,5e-06,28.0,0.8,6,62,300,356,296,358,0.9,Bromodomain extra-terminal - transcription regulation,Nosema_bombycis_CQ1
+Pyr_redox_2,PF07992.22,291,EOB13265.1,-,310,4e-38,133.0,0.3,1,1,2.6e-42,4.6e-38,132.8,0.3,2,291,4,297,3,297,0.89,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+Pyr_redox_3,PF13738.14,304,EOB13265.1,-,310,2.3e-19,71.3,1.6,1,1,1.6e-22,2.8e-18,67.8,0.1,99,304,79,280,57,280,0.76,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+Pyr_redox,PF00070.35,81,EOB13265.1,-,310,3.8e-11,44.8,0.6,1,1,3.4e-13,6e-09,37.7,0.1,2,80,150,222,149,223,0.94,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+Gp_dh_C,PF02800.27,165,EOB14166.1,-,296,2.2e-43,149.5,1.4,1,2,7.2e-34,1.9e-29,104.1,0.4,1,74,145,219,145,221,0.98,"Glyceraldehyde 3-phosphate dehydrogenase, C-terminal domain",Nosema_bombycis_CQ1
+Gp_dh_C,PF02800.27,165,EOB14166.1,-,296,2.2e-43,149.5,1.4,2,2,5.4e-16,1.4e-11,46.0,0.0,104,165,218,278,217,278,0.95,"Glyceraldehyde 3-phosphate dehydrogenase, C-terminal domain",Nosema_bombycis_CQ1
+Gp_dh_N,PF00044.32,101,EOB14166.1,-,296,6.8e-27,95.2,0.0,1,1,5.2e-31,1.4e-26,94.2,0.0,2,100,4,101,3,102,0.94,"Glyceraldehyde 3-phosphate dehydrogenase, NAD binding domain",Nosema_bombycis_CQ1
+AAA,PF00004.37,131,EOB15533.1,-,292,1.2e-11,46.7,0.0,1,1,2.9e-15,2.2e-11,45.8,0.0,1,124,38,136,38,143,0.91,ATPase family associated with various cellular activities (AAA),Nosema_bombycis_CQ1
+Rep_fac_C,PF08542.18,88,EOB15533.1,-,292,1.7e-07,33.0,1.7,1,1,3.7e-11,2.8e-07,32.3,0.4,3,86,199,283,197,284,0.86,Replication factor C C-terminal domain,Nosema_bombycis_CQ1
+Pyr_redox_2,PF07992.22,291,EOB15596.1,-,311,1.2e-37,131.5,0.1,1,1,7.6e-42,1.3e-37,131.3,0.1,2,291,4,297,3,297,0.88,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+Pyr_redox_3,PF13738.14,304,EOB15596.1,-,311,3.6e-19,70.7,1.0,1,1,3.6e-22,6.4e-18,66.6,0.0,99,304,79,280,57,280,0.77,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+Pyr_redox,PF00070.35,81,EOB15596.1,-,311,1.3e-10,43.0,0.3,1,1,3.7e-13,6.5e-09,37.6,0.0,2,80,150,222,149,223,0.94,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+tRNA-synt_2d,PF01409.26,246,EOB13695.1,-,473,3.1e-86,290.4,0.1,1,1,3.2e-90,4.3e-86,289.9,0.1,2,242,189,464,188,468,0.97,tRNA synthetases class II core domain (F),Nosema_bombycis_CQ1
+PheRS_DBD3,PF18553.9,60,EOB13695.1,-,473,1.8e-10,42.4,0.1,1,1,7.2e-14,9.6e-10,40.1,0.0,1,59,66,114,66,115,0.89,PheRS DNA binding domain 3,Nosema_bombycis_CQ1
+AAA,PF00004.37,131,EOB11316.1,-,288,1.3e-11,46.6,0.0,1,1,2.8e-15,2.1e-11,45.9,0.0,1,124,38,136,38,143,0.91,ATPase family associated with various cellular activities (AAA),Nosema_bombycis_CQ1
+Rep_fac_C,PF08542.18,88,EOB11316.1,-,288,2.6e-07,32.4,1.6,1,1,5.9e-11,4.5e-07,31.6,0.3,5,86,196,278,193,279,0.84,Replication factor C C-terminal domain,Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB15043.1,-,197,9.9e-37,126.4,5.6,1,2,1.9e-21,5.1e-17,63.2,1.5,1,46,15,61,15,61,0.98,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB15043.1,-,197,9.9e-37,126.4,5.6,2,2,5.7e-22,1.5e-17,64.9,0.1,1,44,67,110,67,112,0.97,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-bind_6,PF13921.14,60,EOB15043.1,-,197,6.8e-29,101.3,3.6,1,2,7.4e-23,2e-18,67.8,0.4,1,58,18,76,18,78,0.95,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-bind_6,PF13921.14,60,EOB15043.1,-,197,6.8e-29,101.3,3.6,2,2,7e-14,1.9e-09,39.1,0.2,2,50,71,119,70,123,0.89,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Phosducin,PF02114.23,265,EOB11834.1,-,150,4e-08,34.1,2.2,1,1,5.1e-12,1.3e-07,32.4,2.2,135,224,36,126,8,142,0.78,Phosducin,Nosema_bombycis_CQ1
+Thioredoxin,PF00085.27,103,EOB11834.1,-,150,8.7e-08,33.6,0.1,1,1,4.7e-12,1.2e-07,33.1,0.1,14,90,43,119,34,127,0.92,Thioredoxin,Nosema_bombycis_CQ1
+Bromodomain,PF00439.31,84,EOB14372.1,-,336,6.3e-50,168.6,5.2,1,2,2.7e-30,7.1e-26,91.5,0.6,1,83,16,100,16,101,0.95,Bromodomain,Nosema_bombycis_CQ1
+Bromodomain,PF00439.31,84,EOB14372.1,-,336,6.3e-50,168.6,5.2,2,2,2.3e-26,6.1e-22,78.9,0.3,5,80,161,236,154,238,0.89,Bromodomain,Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB12110.1,-,1025,1e-139,467.4,12.0,1,2,6e-114,1.1e-109,368.5,4.2,2,324,15,540,14,549,0.97,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB12110.1,-,1025,1e-139,467.4,12.0,2,2,1e-32,1.9e-28,100.9,0.0,324,412,566,654,554,656,0.93,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+Anticodon_1,PF08264.21,147,EOB12110.1,-,1025,2.5e-31,110.1,4.1,1,1,2.6e-35,4.7e-31,109.2,1.1,1,143,694,824,694,829,0.91,Anticodon-binding domain of tRNA ligase,Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB12110.1,-,1025,3.6e-13,50.6,13.9,1,2,1.4e-08,0.00025,21.5,1.1,8,79,45,117,43,190,0.67,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB12110.1,-,1025,3.6e-13,50.6,13.9,2,2,6.9e-09,0.00012,22.5,0.0,311,375,600,666,571,678,0.81,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+Med31,PF05669.19,95,EOB13697.1,-,106,1.9e-31,109.4,5.9,1,1,4.1e-36,2.2e-31,109.2,5.9,2,93,4,95,3,97,0.98,SOH1,Nosema_bombycis_CQ1
+Med31,PF05669.19,95,EOB12316.1,-,106,1.1e-31,110.2,5.1,1,1,2.4e-36,1.3e-31,110.0,5.1,2,93,4,95,3,97,0.98,SOH1,Nosema_bombycis_CQ1
+ProRS-C_1,PF09180.18,70,EOB13800.1,-,381,3.6e-25,89.4,1.9,1,1,4.4e-28,7.7e-24,85.1,1.8,1,70,302,381,302,381,0.97,"Prolyl-tRNA synthetase, C-terminal",Nosema_bombycis_CQ1
+tRNA-synt_2b,PF00587.31,179,EOB13800.1,-,381,3.6e-17,64.5,0.0,1,1,4.4e-21,7.8e-17,63.4,0.0,31,176,3,156,1,159,0.89,"tRNA synthetase class II core domain (G, H, P, S and T)",Nosema_bombycis_CQ1
+HGTP_anticodon,PF03129.27,94,EOB13800.1,-,381,8.1e-15,56.3,0.1,1,1,1.4e-18,2.6e-14,54.7,0.0,1,91,175,273,175,274,0.88,Anticodon binding domain,Nosema_bombycis_CQ1
+DEAD,PF00270.37,167,EOB12185.1,-,1366,1.1e-24,88.6,0.0,1,1,3.2e-28,3.4e-24,87.0,0.0,4,163,531,685,529,689,0.86,DEAD/DEAH box helicase,Nosema_bombycis_CQ1
+DUF22996,PF48613.1,93,EOB12185.1,-,1366,1.7e-22,81.0,2.0,1,1,1.6e-26,1.7e-22,81.0,2.0,1,92,740,831,740,832,0.98,Domain of unknown function (DUF22996),Nosema_bombycis_CQ1
+ResIII,PF04851.23,164,EOB12185.1,-,1366,4.3e-15,57.5,0.0,1,1,2.3e-18,2.4e-14,55.1,0.0,21,162,539,683,512,685,0.76,"Type III restriction enzyme, res subunit",Nosema_bombycis_CQ1
+DUF22997,PF48614.1,164,EOB12185.1,-,1366,1.4e-14,56.0,2.3,1,1,1.3e-18,1.4e-14,56.0,2.3,20,113,21,111,9,137,0.91,Domain of unknown function (DUF22997),Nosema_bombycis_CQ1
+Helicase_C,PF00271.39,110,EOB12185.1,-,1366,2e-10,42.4,0.4,1,1,1.1e-13,1.1e-09,40.0,0.0,41,110,979,1049,958,1049,0.91,Helicase conserved C-terminal domain,Nosema_bombycis_CQ1
+Rad52_Rad22,PF04098.23,153,EOB11724.1,-,205,5.6e-50,170.7,0.1,1,1,1.3e-54,6.9e-50,170.4,0.1,3,150,12,157,10,160,0.97,Rad52/22 family double-strand break repair protein,Nosema_bombycis_CQ1
+Rad52_Rad22,PF04098.23,153,EOB11722.1,-,194,4.8e-50,171.0,0.1,1,1,1.1e-54,5.8e-50,170.7,0.1,3,150,12,157,10,160,0.97,Rad52/22 family double-strand break repair protein,Nosema_bombycis_CQ1
+YEATS,PF03366.24,80,EOB12168.1,-,147,5.8e-18,66.1,1.5,1,1,3.6e-22,9.7e-18,65.4,1.5,2,79,25,95,24,96,0.93,YEATS family,Nosema_bombycis_CQ1
+pYEATS,PF20305.6,73,EOB12168.1,-,147,9.5e-11,42.9,0.2,1,1,5.6e-15,1.5e-10,42.3,0.2,2,72,28,92,27,93,0.9,prokaryotic YEATS domain,Nosema_bombycis_CQ1
+MTS,PF05175.21,169,EOB11602.1,-,168,4.4e-06,27.9,0.0,1,1,2.5e-10,6.7e-06,27.3,0.0,23,109,12,92,5,98,0.83,Methyltransferase small domain,Nosema_bombycis_CQ1
+FtsJ,PF01728.27,181,EOB11602.1,-,168,4.8e-05,24.9,0.0,1,1,2.2e-09,6e-05,24.6,0.0,12,85,15,82,9,117,0.86,FtsJ-like methyltransferase,Nosema_bombycis_CQ1
+Rad52_Rad22,PF04098.23,153,EOB11728.1,-,194,4.7e-50,171.0,0.1,1,1,1.1e-54,5.8e-50,170.7,0.1,3,150,12,157,10,160,0.97,Rad52/22 family double-strand break repair protein,Nosema_bombycis_CQ1
+AMG1_III,PF21404.5,140,EOB11938.1,-,530,7e-23,82.5,0.2,1,1,8.9e-27,1.6e-22,81.3,0.2,1,137,300,425,300,428,0.9,"Phosphoacetylglucosamine mutase AMG1, domain III",Nosema_bombycis_CQ1
+PGM_PMM_I,PF02878.24,138,EOB11938.1,-,530,1.1e-17,65.5,0.3,1,2,4.2e-11,7.4e-07,30.5,0.0,93,122,61,90,37,101,0.9,"Phosphoglucomutase/phosphomannomutase, alpha/beta/alpha domain I",Nosema_bombycis_CQ1
+PGM_PMM_I,PF02878.24,138,EOB11938.1,-,530,1.1e-17,65.5,0.3,2,2,1.8e-11,3.2e-07,31.6,0.0,40,92,128,180,114,184,0.93,"Phosphoglucomutase/phosphomannomutase, alpha/beta/alpha domain I",Nosema_bombycis_CQ1
+PGM_PMM_IV,PF00408.28,69,EOB11938.1,-,530,2e-09,38.9,0.0,1,1,2.6e-13,4.5e-09,37.7,0.0,2,68,440,511,439,512,0.74,"Phosphoglucomutase/phosphomannomutase, C-terminal domain",Nosema_bombycis_CQ1
+zf-MYST,PF17772.9,55,EOB11892.1,-,202,2.5e-22,79.8,2.0,1,1,1.4e-26,2.5e-22,79.8,2.0,1,55,99,153,99,153,0.99,MYST family zinc finger domain,Nosema_bombycis_CQ1
+MOZ_SAS,PF01853.27,212,EOB11892.1,-,202,4.7e-18,66.9,0.1,1,1,5.7e-22,1e-17,65.9,0.1,1,46,157,202,157,202,0.99,MOZ/SAS family,Nosema_bombycis_CQ1
+Tudor-knot,PF11717.15,55,EOB11892.1,-,202,9.3e-18,65.4,0.3,1,1,5.2e-22,9.3e-18,65.4,0.3,1,54,3,55,3,56,0.95,RNA binding activity-knot of a chromodomain,Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB11138.1,-,576,2.2e-72,245.7,1.0,1,2,3.5e-45,9.4e-41,141.5,0.3,163,324,1,365,1,374,0.96,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB11138.1,-,576,2.2e-72,245.7,1.0,2,2,1.9e-33,5.1e-29,102.8,0.0,324,410,391,477,379,483,0.92,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB11138.1,-,576,3.2e-11,44.2,0.5,1,1,5.7e-11,1.5e-06,28.8,0.0,311,376,425,491,409,503,0.82,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+SRP54,PF00448.29,196,EOB15491.1,-,426,3.3e-50,172.0,0.2,1,1,4.9e-54,8.7e-50,170.6,0.1,4,195,221,425,218,426,0.93,"SRP54-type protein, GTPase domain",Nosema_bombycis_CQ1
+MeaB,PF03308.23,273,EOB15491.1,-,426,7.6e-06,26.7,0.0,1,1,1.1e-09,2e-05,25.3,0.0,20,135,203,315,194,337,0.78,Methylmalonyl Co-A mutase-associated GTPase MeaB,Nosema_bombycis_CQ1
+Glycolytic,PF00274.27,349,EOB13948.1,-,337,2.5e-106,356.9,0.0,1,1,5.4e-111,2.9e-106,356.7,0.0,2,329,11,335,10,337,0.98,Fructose-bisphosphate aldolase class-I,Nosema_bombycis_CQ1
+Evr1_Alr,PF04777.20,93,EOB13550.1,-,174,1.3e-33,116.7,0.1,1,1,4.2e-38,2.2e-33,116.0,0.1,1,92,75,166,75,167,0.98,Erv1 / Alr family,Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB14811.1,-,555,9.3e-133,444.3,3.9,1,1,6.4e-137,1.1e-132,444.0,3.9,2,391,5,406,4,406,0.95,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB14811.1,-,555,8.8e-11,42.7,0.1,1,1,4.5e-11,8.1e-07,29.7,0.0,27,245,6,245,3,294,0.83,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+Anticodon_3,PF19303.7,152,EOB14811.1,-,555,1.4e-05,26.5,0.0,1,1,1.6e-09,2.8e-05,25.6,0.0,12,113,428,523,420,553,0.8,Anticodon binding domain of methionyl tRNA ligase,Nosema_bombycis_CQ1
+Enolase_C,PF00113.29,296,EOB15126.1,-,413,1.1e-83,282.5,0.0,1,1,4.9e-88,1.3e-83,282.2,0.0,3,280,146,412,144,413,0.96,"Enolase, C-terminal TIM barrel domain",Nosema_bombycis_CQ1
+Enolase_N,PF03952.23,131,EOB15126.1,-,413,2.3e-33,116.7,0.0,1,1,1.4e-37,3.8e-33,116.0,0.0,3,131,9,137,8,137,0.95,"Enolase, N-terminal domain",Nosema_bombycis_CQ1
+MTS,PF05175.21,169,EOB14114.1,-,167,1.8e-06,29.1,0.0,1,1,5.1e-11,2.7e-06,28.6,0.0,20,109,9,92,2,98,0.83,Methyltransferase small domain,Nosema_bombycis_CQ1
+Sec6,PF06046.21,537,EOB13693.1,-,648,8.5e-71,240.6,14.0,1,1,3.1e-70,1.6e-65,223.2,6.1,144,535,252,615,249,616,0.94,Exocyst complex component Sec6,Nosema_bombycis_CQ1
+tRNA-synt_1e,PF01406.26,301,EOB12429.1,-,497,6e-106,355.7,4.7,1,1,7.3e-110,9.7e-106,355.1,4.7,2,300,18,327,17,328,0.91,tRNA synthetases class I (C) catalytic domain,Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB12429.1,-,497,1e-11,45.8,3.8,1,2,3.7e-09,4.9e-05,23.8,0.4,12,126,37,151,28,171,0.9,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB12429.1,-,497,1e-11,45.8,3.8,2,2,6.5e-09,8.6e-05,23.0,0.2,313,388,266,338,246,342,0.83,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+CysRS,PF32955.1,65,EOB12429.1,-,497,8.7e-11,43.0,0.0,1,1,1.3e-14,1.8e-10,42.0,0.0,11,63,446,495,438,497,0.91,Cysteinyl-tRNA synthetase domain,Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB12429.1,-,497,7.2e-06,26.5,0.2,1,1,5.4e-09,7.2e-05,23.3,0.0,330,413,235,318,230,319,0.95,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+ER_lumen_recept,PF00810.25,143,EOB15180.1,-,132,2.3e-25,91.6,7.0,1,1,6.6e-30,3.5e-25,91.0,7.0,1,87,35,125,35,131,0.94,ER lumen protein retaining receptor,Nosema_bombycis_CQ1
+SRP54,PF00448.29,196,EOB12189.1,-,475,4.5e-50,171.5,0.2,1,1,6.4e-54,1.1e-49,170.2,0.1,4,195,270,474,267,475,0.93,"SRP54-type protein, GTPase domain",Nosema_bombycis_CQ1
+MeaB,PF03308.23,273,EOB12189.1,-,475,1.2e-05,26.0,0.0,1,1,1.3e-09,2.4e-05,25.0,0.0,20,135,252,364,243,386,0.78,Methylmalonyl Co-A mutase-associated GTPase MeaB,Nosema_bombycis_CQ1
+CBFD_NFYB_HMF,PF00808.31,65,EOB11622.1,-,145,4.1e-13,50.9,0.1,1,1,1.2e-17,6.4e-13,50.3,0.1,2,65,11,75,10,75,0.98,Histone-like transcription factor (CBF/NF-Y) and archaeal histone,Nosema_bombycis_CQ1
+Aminotran_1_2,PF00155.28,361,EOB13892.1,-,474,4e-49,169.3,0.0,1,1,1.7e-53,4.6e-49,169.0,0.0,3,359,106,459,104,461,0.91,Aminotransferase class I and II,Nosema_bombycis_CQ1
+Beta_elim_lyase,PF01212.28,288,EOB13892.1,-,474,1.4e-06,29.4,0.0,1,1,9.1e-11,2.4e-06,28.6,0.0,31,274,149,395,129,402,0.83,Beta-eliminating lyase,Nosema_bombycis_CQ1
+CTP_transf_like,PF01467.33,133,EOB15287.1,-,284,8.4e-27,95.5,0.1,1,1,3.3e-31,1.8e-26,94.5,0.1,1,132,53,180,53,181,0.97,Cytidylyltransferase-like,Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB13891.1,-,741,4.9e-51,175.2,0.1,1,1,3.7e-55,4.9e-51,175.2,0.1,5,262,57,308,53,308,0.91,Protein kinase domain,Nosema_bombycis_CQ1
+DUF28218,PF54205.1,63,EOB13891.1,-,741,1.7e-48,163.6,0.4,1,2,5.3e-32,7.1e-28,97.5,0.0,1,63,586,648,586,648,0.98,Domain of unknown function (DUF28218),Nosema_bombycis_CQ1
+DUF28218,PF54205.1,63,EOB13891.1,-,741,1.7e-48,163.6,0.4,2,2,2.7e-21,3.6e-17,63.3,0.0,3,61,677,734,675,736,0.9,Domain of unknown function (DUF28218),Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB13891.1,-,741,7.6e-38,131.8,0.0,1,1,9.5e-42,1.3e-37,131.1,0.0,4,254,56,303,54,307,0.88,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+dCMP_cyt_deam_1,PF00383.30,102,EOB11825.1,-,154,1.4e-21,77.8,0.1,1,1,7.3e-26,1.9e-21,77.3,0.1,5,101,3,96,1,97,0.9,Cytidine and deoxycytidylate deaminase zinc-binding region,Nosema_bombycis_CQ1
+MafB19-deam,PF14437.14,144,EOB11825.1,-,154,4.1e-20,73.6,0.1,1,1,2e-24,5.3e-20,73.2,0.1,3,140,2,130,1,133,0.85,MafB19-like deaminase,Nosema_bombycis_CQ1
+CBFD_NFYB_HMF,PF00808.31,65,EOB14624.1,-,145,7.5e-13,50.1,0.1,1,1,2.2e-17,1.2e-12,49.4,0.1,2,65,11,75,10,75,0.97,Histone-like transcription factor (CBF/NF-Y) and archaeal histone,Nosema_bombycis_CQ1
+Ras,PF00071.30,162,EOB11523.1,-,178,5.2e-31,108.9,0.0,1,1,4.6e-35,8.1e-31,108.3,0.0,21,159,2,152,1,155,0.95,Ras family,Nosema_bombycis_CQ1
+Roc,PF08477.20,119,EOB11523.1,-,178,2.2e-08,35.9,0.0,1,1,2.7e-12,4.8e-08,34.8,0.0,22,119,3,95,1,95,0.77,"Ras of Complex, Roc, domain of DAPkinase",Nosema_bombycis_CQ1
+Arf,PF00025.28,174,EOB11523.1,-,178,6.6e-05,24.0,0.0,1,1,4.8e-09,8.5e-05,23.6,0.0,37,173,7,152,1,153,0.82,ADP-ribosylation factor family,Nosema_bombycis_CQ1
+Glycos_transf_2,PF00535.33,168,EOB13327.1,-,230,5.4e-27,96.3,0.0,1,1,1.3e-31,6.9e-27,95.9,0.0,2,164,4,165,3,169,0.97,Glycosyl transferase family 2,Nosema_bombycis_CQ1
+Glycos_transf_2,PF00535.33,168,EOB11418.1,-,230,2e-27,97.7,0.0,1,1,4.8e-32,2.6e-27,97.3,0.0,2,164,4,165,3,169,0.97,Glycosyl transferase family 2,Nosema_bombycis_CQ1
+TB2_DP1_HVA22,PF03134.26,77,EOB14563.1,-,171,6.6e-16,59.5,1.1,1,1,1.9e-20,9.9e-16,59.0,0.6,1,75,58,134,58,136,0.88,"TB2/DP1, HVA22 family",Nosema_bombycis_CQ1
+HlyIII,PF03006.28,223,EOB15171.1,-,221,3.3e-40,139.7,11.2,1,1,6.9e-45,3.7e-40,139.5,11.2,4,223,4,204,1,204,0.95,Haemolysin-III related,Nosema_bombycis_CQ1
+Glycos_transf_2,PF00535.33,168,EOB13440.1,-,238,7.8e-27,95.8,0.0,1,1,3.8e-31,1e-26,95.4,0.0,2,164,4,165,3,169,0.97,Glycosyl transferase family 2,Nosema_bombycis_CQ1
+Pho88,PF10032.16,184,EOB15036.1,-,184,3.8e-35,122.3,0.0,1,1,8.5e-40,4.5e-35,122.1,0.0,4,179,10,181,8,184,0.91,Phosphate transport (Pho88),Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB15195.1,-,889,2.2e-27,97.4,0.0,1,1,5e-31,6.7e-27,95.8,0.0,19,412,45,600,33,602,0.83,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB15195.1,-,889,2.1e-19,71.1,0.0,1,2,7.2e-12,9.6e-08,32.7,0.0,1,60,51,110,51,129,0.93,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB15195.1,-,889,2.1e-19,71.1,0.0,2,2,7.8e-13,1e-08,35.9,0.1,286,370,519,605,494,615,0.9,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1e,PF01406.26,301,EOB15195.1,-,889,4.9e-09,37.5,0.0,1,1,3.7e-12,5e-08,34.2,0.0,207,282,515,591,506,609,0.85,tRNA synthetases class I (C) catalytic domain,Nosema_bombycis_CQ1
+Cpn60_TCP1,PF00118.31,490,EOB15438.1,-,498,2.3e-103,348.0,1.4,1,1,5e-108,2.7e-103,347.8,1.4,3,488,23,496,21,498,0.92,TCP-1/cpn60 chaperonin family,Nosema_bombycis_CQ1
+Zn_ribbon_TFIIS,PF01096.24,39,EOB14250.1,-,99,7e-14,52.9,3.5,1,1,1.3e-18,7e-14,52.9,3.5,2,37,60,94,59,96,0.95,Transcription factor S-II (TFIIS),Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB15032.1,-,237,1.7e-36,125.6,5.6,1,2,2.6e-21,7e-17,62.8,1.5,1,46,55,101,55,101,0.98,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB15032.1,-,237,1.7e-36,125.6,5.6,2,2,7.8e-22,2.1e-17,64.5,0.1,1,44,107,150,107,152,0.97,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-bind_6,PF13921.14,60,EOB15032.1,-,237,1.2e-28,100.5,4.1,1,2,1e-22,2.8e-18,67.3,0.4,1,58,58,116,58,118,0.95,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-bind_6,PF13921.14,60,EOB15032.1,-,237,1.2e-28,100.5,4.1,2,2,8.4e-14,2.2e-09,38.8,0.3,2,50,111,159,110,163,0.89,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Helicase_C,PF00271.39,110,EOB14642.1,-,722,1.8e-13,52.2,2.4,1,1,4.3e-17,4.6e-13,50.9,0.1,3,109,294,420,292,421,0.85,Helicase conserved C-terminal domain,Nosema_bombycis_CQ1
+OB_NTP_bind,PF07717.23,83,EOB14642.1,-,722,3.5e-13,51.1,1.1,1,1,7.6e-17,8.1e-13,49.9,1.1,3,79,627,697,625,701,0.92,Oligonucleotide/oligosaccharide-binding (OB)-fold,Nosema_bombycis_CQ1
+DEAD,PF00270.37,167,EOB14642.1,-,722,1.3e-11,46.1,0.1,1,1,3.9e-15,4.1e-11,44.4,0.1,8,161,111,254,106,260,0.78,DEAD/DEAH box helicase,Nosema_bombycis_CQ1
+HA2_C,PF21010.4,77,EOB14642.1,-,722,2.6e-08,35.7,0.0,1,1,7.2e-12,7.6e-08,34.3,0.0,2,77,512,573,511,573,0.72,"Helicase associated domain (HA2), ratchet-like",Nosema_bombycis_CQ1
+zf-RING_2,PF13639.14,44,EOB13647.1,-,247,4.9e-12,47.4,8.6,1,1,5.5e-16,4.9e-12,47.4,8.6,2,44,188,230,187,230,0.97,Ring finger domain,Nosema_bombycis_CQ1
+zf-rbx1,PF12678.14,55,EOB13647.1,-,247,1.2e-07,33.4,6.1,1,1,1.3e-11,1.2e-07,33.4,6.1,14,55,189,230,184,230,0.83,RING-H2 zinc finger domain,Nosema_bombycis_CQ1
+zf-C3HC4_2,PF13923.14,40,EOB13647.1,-,247,1.1e-07,33.1,8.3,1,1,1.2e-11,1.1e-07,33.1,8.3,2,40,189,229,188,229,0.87,"Zinc finger, C3HC4 type (RING finger)",Nosema_bombycis_CQ1
+zf-C3HC4,PF00097.32,40,EOB13647.1,-,247,2.1e-07,32.2,6.9,1,1,2.3e-11,2.1e-07,32.2,6.9,1,40,189,229,189,229,0.91,"Zinc finger, C3HC4 type (RING finger)",Nosema_bombycis_CQ1
+zf-RING_5,PF14634.14,43,EOB13647.1,-,247,4.7e-06,28.0,6.5,1,1,5.2e-10,4.7e-06,28.0,6.5,1,43,188,231,188,231,0.98,zinc-RING finger domain,Nosema_bombycis_CQ1
+zf-RING_UBOX,PF13445.14,39,EOB13647.1,-,247,1.3e-05,26.6,3.3,1,1,1.5e-09,1.3e-05,26.6,3.3,1,39,189,227,189,227,0.87,RING-type zinc-finger,Nosema_bombycis_CQ1
+RIO1,PF01163.29,187,EOB14065.1,-,274,1.9e-35,123.7,1.1,1,1,4.9e-40,2.6e-35,123.3,1.1,4,181,99,261,96,267,0.9,RIO domain,Nosema_bombycis_CQ1
+Rotamase,PF00639.29,96,EOB12386.1,-,140,6.9e-19,70.1,0.0,1,1,4.2e-23,1.1e-18,69.4,0.0,1,94,37,138,37,139,0.89,PPIC-type PPIASE domain,Nosema_bombycis_CQ1
+Rotamase_3,PF13616.14,115,EOB12386.1,-,140,1.5e-14,55.9,0.0,1,1,8.5e-19,2.3e-14,55.4,0.0,10,109,27,136,21,137,0.86,PPIC-type PPIASE domain,Nosema_bombycis_CQ1
+Pho88,PF10032.16,184,EOB15050.1,-,184,3.6e-34,119.2,0.0,1,1,7.9e-39,4.2e-34,119.0,0.0,4,179,10,181,8,184,0.91,Phosphate transport (Pho88),Nosema_bombycis_CQ1
+RRP40_S1,PF21262.5,83,EOB14057.1,-,181,6e-16,59.6,0.0,1,1,1.8e-20,9.6e-16,59.0,0.0,1,78,52,127,52,131,0.91,"Exosome complex component RRP40, S1 domain",Nosema_bombycis_CQ1
+CTP_transf_1,PF01148.26,264,EOB13923.1,-,236,8.2e-47,161.8,5.9,1,1,1.7e-51,9.2e-47,161.6,5.9,102,264,15,200,1,200,0.9,Cytidylyltransferase family,Nosema_bombycis_CQ1
+HMG_CoA_synt_N,PF01154.23,174,EOB13524.1,-,297,3.8e-44,152.1,0.1,1,1,1.1e-48,6e-44,151.5,0.1,5,172,6,171,3,173,0.98,Hydroxymethylglutaryl-coenzyme A synthase N terminal,Nosema_bombycis_CQ1
+RPN1_C,PF18051.8,54,EOB12597.1,-,497,2e-09,38.9,0.0,1,1,1.5e-13,3.9e-09,37.9,0.0,1,49,451,496,451,497,0.9,26S proteasome non-ATPase regulatory subunit RPN1 C-terminal,Nosema_bombycis_CQ1
+RRP40_S1,PF21262.5,83,EOB11348.1,-,251,5.2e-16,59.8,0.0,1,1,1.5e-20,7.8e-16,59.3,0.0,1,78,122,197,122,201,0.91,"Exosome complex component RRP40, S1 domain",Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB14304.1,-,317,2.3e-58,199.2,0.2,1,1,2.4e-61,6.5e-57,194.4,0.2,1,262,8,299,8,299,0.86,Protein kinase domain,Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB14304.1,-,317,2.1e-26,94.3,0.0,1,1,1.2e-30,3.1e-26,93.8,0.0,4,198,11,213,8,229,0.87,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12389.1,-,361,3.4e-26,92.0,4.7,1,3,2.3e-07,0.0015,20.5,0.0,2,39,151,188,150,188,0.94,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12389.1,-,361,3.4e-26,92.0,4.7,2,3,2.6e-10,1.7e-06,29.8,0.0,2,39,194,234,193,234,0.91,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12389.1,-,361,3.4e-26,92.0,4.7,3,3,1e-10,6.7e-07,31.1,0.0,2,38,313,349,312,350,0.91,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+Beta-prop_DCAF12,PF23760.2,381,EOB12389.1,-,361,7.7e-11,43.1,0.3,1,1,2.5e-12,1.7e-08,35.4,0.1,25,146,129,241,124,276,0.74,DDB1- and CUL4-associated factor 12 beta propeller,Nosema_bombycis_CQ1
+EIF3I,PF24805.3,324,EOB12191.1,-,325,5.8e-66,224.3,0.0,1,1,4.6e-70,8.2e-66,223.9,0.0,6,311,8,303,5,310,0.92,EIF3I,Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12191.1,-,325,2.5e-17,64.0,10.8,1,3,5.1e-07,0.0091,18.1,0.1,3,34,4,35,2,38,0.92,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12191.1,-,325,2.5e-17,64.0,10.8,2,3,3.3e-10,5.9e-06,28.1,0.7,1,35,43,77,43,81,0.93,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12191.1,-,325,2.5e-17,64.0,10.8,3,3,2.8e-05,0.5,12.5,0.0,4,39,174,209,171,209,0.88,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+Forkhead,PF00250.26,88,EOB14414.1,-,213,2.7e-33,115.4,2.1,1,1,1.1e-37,5.7e-33,114.4,2.1,1,83,38,119,38,137,0.96,Forkhead domain,Nosema_bombycis_CQ1
+Forkhead,PF00250.26,88,EOB14398.1,-,213,1.4e-33,116.4,2.7,1,1,5.5e-38,2.9e-33,115.3,2.7,1,83,38,119,38,139,0.96,Forkhead domain,Nosema_bombycis_CQ1
+CBFD_NFYB_HMF,PF00808.31,65,EOB15449.1,-,86,1.9e-11,45.6,0.1,1,1,4.3e-16,2.3e-11,45.3,0.1,3,65,24,86,22,86,0.98,Histone-like transcription factor (CBF/NF-Y) and archaeal histone,Nosema_bombycis_CQ1
+GTP_EFTU,PF00009.34,188,EOB15161.1,-,454,2e-40,139.9,0.0,1,1,1.5e-44,2.6e-40,139.5,0.0,2,176,12,205,11,275,0.84,Elongation factor Tu GTP binding domain,Nosema_bombycis_CQ1
+GTP_EFTU_D3,PF03143.25,103,EOB15161.1,-,454,6.3e-13,50.5,0.1,1,1,9.6e-17,1.7e-12,49.1,0.0,5,102,360,453,356,454,0.88,Elongation factor Tu C-terminal domain,Nosema_bombycis_CQ1
+GTP-eEF1A_C,PF22594.4,101,EOB15161.1,-,454,1.2e-07,33.6,0.2,1,1,1.7e-11,3e-07,32.3,0.2,2,100,363,450,362,451,0.92,GTP-eEF1A C-terminal domain-like,Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB14276.1,-,909,5.5e-136,455.1,0.0,1,1,6.9e-140,9.3e-136,454.4,0.0,2,414,51,677,50,677,0.93,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+Anticodon_1,PF08264.21,147,EOB14276.1,-,909,3.7e-21,77.1,1.1,1,1,5.7e-25,7.5e-21,76.1,1.1,2,135,726,869,725,878,0.89,Anticodon-binding domain of tRNA ligase,Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB14276.1,-,909,1.6e-20,74.7,0.2,1,1,5.2e-17,7e-13,49.6,0.0,2,136,91,240,90,248,0.8,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1_2,PF13603.14,185,EOB14276.1,-,909,1.8e-06,29.1,0.0,1,1,1.7e-09,2.3e-05,25.5,0.0,84,142,303,361,290,368,0.87,"Leucyl-tRNA synthetase, editing domain",Nosema_bombycis_CQ1
+Proteasome,PF00227.32,189,EOB11142.1,-,283,1.3e-32,114.5,0.0,1,1,2.9e-37,1.5e-32,114.3,0.0,3,189,83,268,81,268,0.94,Proteasome subunit,Nosema_bombycis_CQ1
+GTP_EFTU,PF00009.34,188,EOB14135.1,-,456,5.8e-40,138.4,0.0,1,1,4.4e-44,7.7e-40,138.0,0.0,2,175,12,204,11,267,0.87,Elongation factor Tu GTP binding domain,Nosema_bombycis_CQ1
+GTP_EFTU_D3,PF03143.25,103,EOB14135.1,-,456,6.5e-13,50.5,0.1,1,1,9.7e-17,1.7e-12,49.1,0.0,5,102,362,455,358,456,0.88,Elongation factor Tu C-terminal domain,Nosema_bombycis_CQ1
+GTP-eEF1A_C,PF22594.4,101,EOB14135.1,-,456,1.2e-07,33.6,0.2,1,1,1.7e-11,3e-07,32.3,0.2,2,100,365,452,364,453,0.92,GTP-eEF1A C-terminal domain-like,Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB14966.1,-,545,8.8e-72,243.2,0.1,1,1,1.4e-75,1.5e-71,242.4,0.1,1,262,42,296,42,296,0.94,Protein kinase domain,Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB14966.1,-,545,1.3e-33,117.9,0.0,1,1,1.7e-37,1.8e-33,117.5,0.0,2,257,43,293,42,294,0.88,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+Kinase-like,PF14531.13,289,EOB14966.1,-,545,8.3e-09,36.6,0.0,1,1,1.7e-12,1.8e-08,35.5,0.0,130,289,127,284,123,284,0.82,Kinase-like,Nosema_bombycis_CQ1
+ABC1,PF03109.23,245,EOB14966.1,-,545,9e-06,26.5,0.1,1,1,8.9e-09,9.5e-05,23.2,0.1,145,221,118,195,112,206,0.81,ABC1 atypical kinase-like domain,Nosema_bombycis_CQ1
+tRNA-synt_1,PF00133.29,414,EOB11641.1,-,915,3e-136,456.0,0.5,1,1,3e-140,4e-136,455.6,0.5,22,413,83,675,49,676,0.93,"tRNA synthetases class I (I, L, M and V)",Nosema_bombycis_CQ1
+Anticodon_1,PF08264.21,147,EOB11641.1,-,915,1.1e-21,78.8,1.3,1,1,1.7e-25,2.2e-21,77.8,1.3,2,134,725,867,724,879,0.89,Anticodon-binding domain of tRNA ligase,Nosema_bombycis_CQ1
+tRNA-synt_1g,PF09334.18,391,EOB11641.1,-,915,8.6e-21,75.7,0.2,1,1,1.4e-16,1.9e-12,48.2,0.0,2,136,90,239,89,247,0.78,tRNA synthetases class I (M),Nosema_bombycis_CQ1
+tRNA-synt_1_2,PF13603.14,185,EOB11641.1,-,915,2.1e-06,28.9,0.0,1,1,1.8e-09,2.4e-05,25.5,0.0,84,142,302,360,289,367,0.87,"Leucyl-tRNA synthetase, editing domain",Nosema_bombycis_CQ1
+HMG-CoA_red,PF00368.25,369,EOB15016.1,-,339,4.6e-87,294.0,2.3,1,2,6.5e-61,3.5e-56,192.3,0.4,5,207,14,217,7,219,0.93,Hydroxymethylglutaryl-coenzyme A reductase,Nosema_bombycis_CQ1
+HMG-CoA_red,PF00368.25,369,EOB15016.1,-,339,4.6e-87,294.0,2.3,2,2,1e-33,5.5e-29,102.8,0.1,259,369,217,336,212,336,0.96,Hydroxymethylglutaryl-coenzyme A reductase,Nosema_bombycis_CQ1
+Ribosomal_L7Ae,PF01248.32,95,EOB12360.1,-,103,7.7e-12,46.3,0.6,1,1,1.9e-16,1e-11,45.8,0.6,17,70,28,81,11,94,0.92,Ribosomal protein L7Ae/L30e/S12e/Gadd45 family,Nosema_bombycis_CQ1
+Proteasome,PF00227.32,189,EOB13532.1,-,294,3.4e-33,116.4,0.0,1,1,7.7e-38,4.1e-33,116.2,0.0,3,189,94,279,92,279,0.94,Proteasome subunit,Nosema_bombycis_CQ1
+XPG_I,PF00867.24,88,EOB14980.1,-,209,3.8e-31,108.8,0.3,1,1,6.5e-35,3.4e-30,105.7,0.0,1,88,2,86,2,86,0.96,XPG I-region,Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB15489.1,-,208,1.3e-05,27.0,0.3,1,1,2.4e-06,0.13,14.4,0.0,4,39,59,94,56,94,0.88,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+Ribosomal_L7Ae,PF01248.32,95,EOB12935.1,-,103,2.2e-12,48.0,0.5,1,1,5.8e-17,3.1e-12,47.5,0.5,16,70,27,81,11,95,0.9,Ribosomal protein L7Ae/L30e/S12e/Gadd45 family,Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB13610.1,-,321,5.6e-11,44.0,1.1,1,2,2e-06,0.026,16.6,0.0,5,38,144,176,140,177,0.76,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB13610.1,-,321,5.6e-11,44.0,1.1,2,2,1.9e-06,0.026,16.6,0.6,16,39,196,219,185,219,0.94,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+DUF2415,PF10313.16,43,EOB13610.1,-,321,6.7e-07,30.6,0.0,1,1,1.3e-09,1.7e-05,26.1,0.0,1,42,239,278,239,279,0.93,Uncharacterised protein domain (DUF2415),Nosema_bombycis_CQ1
+Sec1,PF00995.30,576,EOB12306.1,-,700,1.7e-77,263.4,17.2,1,1,5.7e-82,3e-77,262.6,17.2,2,576,187,693,186,693,0.78,Sec1 family,Nosema_bombycis_CQ1
+Prenyltrans,PF00432.29,302,EOB11850.1,-,320,4e-79,267.7,0.0,1,1,1.7e-83,4.6e-79,267.5,0.0,2,302,3,320,2,320,0.94,Prenyltransferase alpha-alpha toroid domain,Nosema_bombycis_CQ1
+Prenyltrans,PF00432.29,302,EOB13944.1,-,320,2e-79,268.7,0.0,1,1,4.4e-84,2.3e-79,268.4,0.0,2,302,3,320,2,320,0.94,Prenyltransferase alpha-alpha toroid domain,Nosema_bombycis_CQ1
+RPN1_RPN2_N,PF17781.9,301,EOB12596.1,-,837,2.8e-35,123.8,5.2,1,1,1.7e-39,4.5e-35,123.1,5.2,1,286,37,304,37,312,0.9,RPN1 N-terminal domain,Nosema_bombycis_CQ1
+RPN1_C,PF18051.8,54,EOB12596.1,-,837,3.7e-09,38.0,0.0,1,1,2.8e-13,7.5e-09,37.0,0.0,1,49,791,836,791,837,0.9,26S proteasome non-ATPase regulatory subunit RPN1 C-terminal,Nosema_bombycis_CQ1
+Kinesin,PF00225.30,327,EOB12722.1,-,553,5.9e-89,299.8,4.9,1,1,4.1e-93,1.1e-88,298.9,4.9,24,327,14,298,2,298,0.93,Kinesin motor domain,Nosema_bombycis_CQ1
+Microtub_bd,PF16796.13,153,EOB12722.1,-,553,6.4e-19,69.9,0.9,1,1,8e-23,2.1e-18,68.2,0.9,42,153,17,124,1,124,0.87,Microtubule binding,Nosema_bombycis_CQ1
+RPN1_RPN2_N,PF17781.9,301,EOB13658.1,-,740,6.4e-35,122.6,4.5,1,1,1.9e-39,1e-34,122.0,4.5,1,286,6,273,6,281,0.9,RPN1 N-terminal domain,Nosema_bombycis_CQ1
+VTC,PF09359.17,240,EOB14139.1,-,384,3.7e-36,126.4,0.0,1,1,2.3e-40,6.2e-36,125.7,0.0,116,240,5,185,1,185,0.88,VTC domain,Nosema_bombycis_CQ1
+DUF202,PF02656.22,68,EOB14139.1,-,384,6.6e-15,56.8,1.4,1,1,2.5e-19,6.6e-15,56.8,1.4,1,66,283,344,283,346,0.9,Domain of unknown function (DUF202),Nosema_bombycis_CQ1
+HIT,PF01230.30,98,EOB11886.1,-,139,1.1e-12,49.9,0.3,1,1,8.8e-17,1.6e-12,49.4,0.3,7,97,24,108,20,109,0.87,HIT domain,Nosema_bombycis_CQ1
+DcpS_C,PF11969.15,114,EOB11886.1,-,139,4.7e-09,38.2,1.6,1,1,3.7e-13,6.6e-09,37.8,1.6,1,101,12,105,12,119,0.82,Scavenger mRNA decapping enzyme C-term binding,Nosema_bombycis_CQ1
+CwfJ_C_1,PF04677.21,122,EOB11886.1,-,139,0.00023,22.6,1.8,1,1,1.6e-08,0.00029,22.2,1.8,4,108,3,105,1,117,0.91,Protein similar to CwfJ C-terminal,Nosema_bombycis_CQ1
+HIT,PF01230.30,98,EOB12464.1,-,137,2.1e-12,49.0,0.2,1,1,1.1e-16,3e-12,48.5,0.2,7,97,23,107,19,108,0.89,HIT domain,Nosema_bombycis_CQ1
+DcpS_C,PF11969.15,114,EOB12464.1,-,137,7.6e-07,31.1,2.5,1,1,4.8e-11,1.3e-06,30.4,2.5,1,101,11,104,11,118,0.82,Scavenger mRNA decapping enzyme C-term binding,Nosema_bombycis_CQ1
+HIT,PF01230.30,98,EOB15575.1,-,139,1.1e-13,53.1,0.1,1,1,8.8e-18,1.6e-13,52.6,0.1,7,97,24,108,20,109,0.9,HIT domain,Nosema_bombycis_CQ1
+DcpS_C,PF11969.15,114,EOB15575.1,-,139,3.2e-08,35.5,2.3,1,1,3e-12,5.4e-08,34.8,2.3,1,101,12,105,12,119,0.82,Scavenger mRNA decapping enzyme C-term binding,Nosema_bombycis_CQ1
+CwfJ_C_1,PF04677.21,122,EOB15575.1,-,139,1.9e-05,26.0,1.1,1,1,1.3e-09,2.4e-05,25.7,1.1,4,108,3,105,1,117,0.92,Protein similar to CwfJ C-terminal,Nosema_bombycis_CQ1
+Homeodomain,PF00046.37,57,EOB12095.1,-,113,2.3e-13,51.3,0.2,1,1,6.1e-18,3.2e-13,50.8,0.2,7,56,34,83,28,84,0.92,Homeodomain,Nosema_bombycis_CQ1
+Homeodomain,PF00046.37,57,EOB14479.1,-,113,2.3e-13,51.3,0.2,1,1,6.1e-18,3.2e-13,50.8,0.2,7,56,34,83,28,84,0.92,Homeodomain,Nosema_bombycis_CQ1
+SKIP_SNW,PF02731.22,158,EOB12670.1,-,110,2.9e-08,35.1,1.2,1,1,1.4e-12,7.6e-08,33.7,1.2,65,124,46,105,10,109,0.8,SKIP/SNW domain,Nosema_bombycis_CQ1
+Homeodomain,PF00046.37,57,EOB11232.1,-,110,2e-11,45.0,1.0,1,1,5.8e-16,3.1e-11,44.4,1.0,5,57,24,76,20,76,0.94,Homeodomain,Nosema_bombycis_CQ1
+Homeodomain,PF00046.37,57,EOB13947.1,-,124,1.6e-10,42.2,0.4,1,1,4.8e-15,2.6e-10,41.5,0.4,7,56,39,88,33,89,0.92,Homeodomain,Nosema_bombycis_CQ1
+NIF,PF03031.26,160,EOB13360.1,-,231,4.7e-50,170.9,1.3,1,1,1.2e-54,6.4e-50,170.5,1.3,1,158,59,217,59,219,0.95,NLI interacting factor-like phosphatase,Nosema_bombycis_CQ1
+MIF4G,PF02854.26,203,EOB15190.1,-,362,6e-08,34.2,2.1,1,1,1.1e-12,6e-08,34.2,2.1,8,110,216,354,211,361,0.96,MIF4G domain,Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB14836.1,-,359,2.3e-10,42.0,18.3,1,2,2.4e-07,0.013,17.6,0.2,5,38,9,41,5,42,0.81,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB14836.1,-,359,2.3e-10,42.0,18.3,2,2,1.2e-07,0.0065,18.5,0.4,5,35,69,98,65,100,0.82,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12312.1,-,374,3.2e-10,41.6,16.6,1,2,6.4e-07,0.034,16.2,0.1,5,38,9,41,5,42,0.79,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+WD40,PF00400.40,39,EOB12312.1,-,374,3.2e-10,41.6,16.6,2,2,1.1e-07,0.0058,18.7,0.4,5,36,78,108,74,111,0.83,"WD domain, G-beta repeat",Nosema_bombycis_CQ1
+dCMP_cyt_deam_1,PF00383.30,102,EOB13974.1,-,268,2.2e-06,29.0,0.3,1,1,1.3e-10,3.6e-06,28.3,0.3,28,100,170,237,162,239,0.85,Cytidine and deoxycytidylate deaminase zinc-binding region,Nosema_bombycis_CQ1
+Zn_ribbon_15,PF17032.12,73,EOB13408.1,-,118,5e-18,67.1,17.2,1,1,9.4e-23,5e-18,67.1,17.2,1,73,31,103,31,103,0.99,zinc-ribbon family,Nosema_bombycis_CQ1
+Adap_comp_sub,PF00928.27,259,EOB11514.1,-,465,8e-09,36.7,0.0,1,1,8.5e-13,4.5e-08,34.3,0.0,9,247,203,452,195,463,0.8,Adaptor complexes medium subunit family,Nosema_bombycis_CQ1
+DHHC,PF01529.26,133,EOB13239.1,-,158,1.7e-11,45.8,12.9,1,1,4.3e-16,2.3e-11,45.4,12.9,32,130,1,95,1,97,0.94,DHHC palmitoyltransferase,Nosema_bombycis_CQ1
+zf-U1,PF06220.19,38,EOB15476.1,-,126,2.2e-08,35.2,5.6,1,1,7e-13,3.7e-08,34.5,5.6,1,38,1,38,1,38,0.95,U1 zinc finger,Nosema_bombycis_CQ1
+Acyltransferase,PF01553.27,132,EOB14195.1,-,249,7.6e-20,72.6,0.0,1,1,2.2e-24,1.2e-19,72.0,0.0,13,105,53,147,42,185,0.81,Acyltransferase,Nosema_bombycis_CQ1
+DnaJ,PF00226.38,63,EOB15532.1,-,159,1.9e-06,29.4,0.3,1,1,3.5e-11,1.9e-06,29.4,0.3,12,60,29,74,16,76,0.86,DnaJ domain,Nosema_bombycis_CQ1
+cNMP_binding,PF00027.37,89,EOB14870.1,-,324,6.4e-19,69.2,0.0,1,1,2.5e-23,1.3e-18,68.2,0.0,2,87,136,216,135,218,0.93,Cyclic nucleotide-binding domain,Nosema_bombycis_CQ1
+dCMP_cyt_deam_1,PF00383.30,102,EOB12687.1,-,266,3.3e-07,31.7,0.3,1,1,1.9e-11,5.2e-07,31.0,0.3,28,100,155,222,147,224,0.85,Cytidine and deoxycytidylate deaminase zinc-binding region,Nosema_bombycis_CQ1
+MafB19-deam,PF14437.14,144,EOB12687.1,-,266,4.3e-06,28.1,0.1,1,1,2.4e-10,6.5e-06,27.6,0.1,28,109,155,232,125,255,0.79,MafB19-like deaminase,Nosema_bombycis_CQ1
+Hydrolase,PF00702.34,191,EOB14012.1,-,267,4.4e-12,48.3,0.0,1,1,3.4e-16,1.8e-11,46.3,0.0,4,191,63,240,62,240,0.77,haloacid dehalogenase-like hydrolase,Nosema_bombycis_CQ1
+HTH_DNAJC9,PF23302.3,69,EOB14170.1,-,287,1.5e-14,55.5,3.3,1,1,1.6e-18,4.2e-14,54.0,3.3,1,53,150,202,150,206,0.96,DNAJC9 HTH domain,Nosema_bombycis_CQ1
+DnaJ,PF00226.38,63,EOB14170.1,-,287,7.7e-12,46.7,1.0,1,1,1.2e-15,3.1e-11,44.7,1.0,2,57,82,134,81,140,0.89,DnaJ domain,Nosema_bombycis_CQ1
+UQ_con,PF00179.32,140,EOB15281.1,-,144,8.9e-31,107.9,0.0,1,1,1.8e-35,9.8e-31,107.7,0.0,1,138,8,142,8,144,0.94,Ubiquitin-conjugating enzyme,Nosema_bombycis_CQ1
+HSCB_C,PF07743.20,74,EOB11323.1,-,160,0.00022,23.0,1.2,1,1,4.1e-09,0.00022,23.0,1.2,1,43,87,128,87,131,0.92,HSCB C-terminal oligomerisation domain,Nosema_bombycis_CQ1
+PSP,PF04046.23,46,EOB15038.1,-,306,8e-20,71.8,2.3,1,1,2.7e-24,1.4e-19,71.0,2.3,2,45,153,196,152,197,0.98,PSP,Nosema_bombycis_CQ1
+HTH_DNAJC9,PF23302.3,69,EOB14021.1,-,310,4.7e-14,53.9,4.0,1,1,5.4e-18,1.4e-13,52.3,4.0,1,53,174,226,174,229,0.96,DNAJC9 HTH domain,Nosema_bombycis_CQ1
+DnaJ,PF00226.38,63,EOB14021.1,-,310,8.6e-12,46.5,1.2,1,1,1.3e-15,3.4e-11,44.6,1.2,2,57,106,158,105,164,0.89,DnaJ domain,Nosema_bombycis_CQ1
+NTF2,PF02136.27,116,EOB11736.1,-,165,2.1e-05,26.4,0.8,1,1,1.2e-09,6.6e-05,24.9,0.7,4,102,11,104,10,111,0.85,Nuclear transport factor 2 (NTF2) domain,Nosema_bombycis_CQ1
+Syja_N,PF02383.25,302,EOB14639.1,-,509,4.6e-42,145.9,2.6,1,1,1.2e-46,6.5e-42,145.5,2.6,2,297,42,290,41,310,0.8,SacI homology domain,Nosema_bombycis_CQ1
+AAA_12,PF13087.14,194,EOB12068.1,-,647,1.1e-47,163.6,0.2,1,1,1.2e-51,1.1e-47,163.6,0.2,4,193,444,610,442,611,0.89,AAA domain,Nosema_bombycis_CQ1
+AAA_11,PF13086.14,260,EOB12068.1,-,647,5.4e-36,126.2,0.9,1,2,2e-22,1.7e-18,68.8,0.1,1,127,256,375,256,384,0.82,AAA domain,Nosema_bombycis_CQ1
+AAA_11,PF13086.14,260,EOB12068.1,-,647,5.4e-36,126.2,0.9,2,2,3.3e-19,2.9e-15,58.3,0.2,172,255,362,440,348,444,0.86,AAA domain,Nosema_bombycis_CQ1
+AAA_19,PF13245.13,134,EOB12068.1,-,647,6.1e-14,53.9,0.0,1,1,2.4e-17,2.1e-13,52.1,0.0,1,131,261,440,261,443,0.77,AAA domain,Nosema_bombycis_CQ1
+Viral_helicase1,PF01443.26,229,EOB12068.1,-,647,9e-08,33.7,0.5,1,1,3.8e-08,0.00034,22.0,0.1,45,228,386,607,353,608,0.57,Viral superfamily 1 RNA helicase core domain,Nosema_bombycis_CQ1
+AAA_30,PF13604.14,191,EOB12068.1,-,647,4.8e-07,31.3,0.0,1,1,6.6e-10,5.8e-06,27.8,0.0,2,129,257,439,256,465,0.84,AAA domain,Nosema_bombycis_CQ1
+ResIII,PF04851.23,164,EOB12068.1,-,647,3.1e-06,28.7,10.2,1,1,5.8e-10,5.2e-06,28.0,0.5,4,134,257,411,248,433,0.76,"Type III restriction enzyme, res subunit",Nosema_bombycis_CQ1
+PLDc_2,PF13091.14,130,EOB11218.1,-,386,1.5e-14,55.5,1.3,1,1,1.2e-11,6.4e-07,30.8,0.2,9,128,30,159,27,161,0.75,"Cardiolipin synthase, PLD-like domain",Nosema_bombycis_CQ1
+TPR_19,PF14559.14,68,EOB13632.1,-,488,2.8e-10,41.9,0.9,1,1,3.9e-09,2.1e-05,26.3,0.1,2,63,332,393,331,398,0.95,Tetratricopeptide repeat,Nosema_bombycis_CQ1
+TPR_16,PF13432.14,65,EOB13632.1,-,488,6e-09,37.6,0.0,1,1,5.3e-08,0.00028,22.7,0.0,9,49,367,407,363,413,0.95,Tetratricopeptide repeat,Nosema_bombycis_CQ1
+TPR_6,PF13174.14,33,EOB13632.1,-,488,6.4e-08,34.2,0.4,1,1,1.1e-05,0.06,15.5,0.1,3,29,358,384,357,387,0.91,Tetratricopeptide repeat,Nosema_bombycis_CQ1
+DUF8432,PF28536.2,40,EOB12773.1,-,117,1.7e-06,29.0,0.0,1,1,7.3e-11,3.9e-06,27.8,0.0,11,36,91,116,88,117,0.91,Domain of unknown function (DUF8432),Nosema_bombycis_CQ1
+Sugar_tr,PF00083.31,452,EOB15272.1,-,344,3.1e-40,139.9,6.7,1,1,3.2e-44,8.6e-40,138.5,6.7,80,439,2,344,1,344,0.84,Sugar (and other) transporter,Nosema_bombycis_CQ1
+MFS_1,PF07690.23,348,EOB15272.1,-,344,8.9e-13,49.4,23.5,1,1,1.6e-12,4.2e-08,34.0,7.8,66,243,2,216,1,222,0.72,Major Facilitator Superfamily,Nosema_bombycis_CQ1
+Hydrolase,PF00702.34,191,EOB15339.1,-,240,1.1e-11,47.0,0.0,1,1,7.5e-16,4e-11,45.2,0.0,2,187,48,214,48,215,0.87,haloacid dehalogenase-like hydrolase,Nosema_bombycis_CQ1
+DUF8432,PF28536.2,40,EOB12788.1,-,117,2e-06,28.8,0.0,1,1,7.3e-11,3.9e-06,27.8,0.0,11,36,91,116,88,117,0.91,Domain of unknown function (DUF8432),Nosema_bombycis_CQ1
+RNase_P_p30,PF01876.25,233,EOB12051.1,-,161,3.8e-21,77.1,1.0,1,1,9.2e-26,4.9e-21,76.8,1.0,75,233,7,151,2,151,0.9,RNase P subunit p30,Nosema_bombycis_CQ1
+ECU10_0150_M,PF30296.1,95,EOB11947.1,-,373,2.3e-43,147.7,0.9,1,1,8.6e-48,2.3e-43,147.7,0.9,1,95,164,259,164,259,0.99,ECU10_0150 middle domain,Nosema_bombycis_CQ1
+ECU10_0150_N,PF32370.1,55,EOB11947.1,-,373,3.9e-21,76.0,5.0,1,1,3.5e-25,9.4e-21,74.8,4.0,4,55,3,54,1,54,0.97,"ECU10_0150-like, N-terminal domain",Nosema_bombycis_CQ1
+Peptidase_M1,PF01433.27,218,EOB13243.1,-,788,2.2e-42,146.6,4.6,1,1,2.1e-46,3.8e-42,145.9,4.6,1,218,219,433,219,433,0.98,Peptidase family M1 domain,Nosema_bombycis_CQ1
+ERAP1_C,PF11838.16,318,EOB13243.1,-,788,1.2e-33,118.4,0.3,1,1,1e-37,1.8e-33,117.9,0.3,2,291,502,775,501,779,0.89,ERAP1-like C-terminal domain,Nosema_bombycis_CQ1
+Peptidase_M1_N,PF17900.7,186,EOB13243.1,-,788,4.8e-23,83.8,1.0,1,1,6.1e-27,1.1e-22,82.6,1.0,2,185,11,183,10,184,0.86,Peptidase M1 N-terminal domain,Nosema_bombycis_CQ1
+Pyr_redox_2,PF07992.22,291,EOB13701.1,-,345,1.7e-12,48.9,0.0,1,1,4.6e-12,4.1e-08,34.5,0.0,2,173,2,151,1,222,0.72,Pyridine nucleotide-disulphide oxidoreductase,Nosema_bombycis_CQ1
+NAD_binding_8,PF13450.14,68,EOB13701.1,-,345,4.2e-09,38.1,0.0,1,1,1.3e-12,1.2e-08,36.6,0.0,1,40,5,44,5,56,0.89,NAD(P)-binding Rossmann-like domain,Nosema_bombycis_CQ1
+Hydrolase,PF00702.34,191,EOB15152.1,-,240,8.2e-11,44.2,0.0,1,1,1.8e-14,4.7e-10,41.7,0.0,2,187,48,214,48,215,0.83,haloacid dehalogenase-like hydrolase,Nosema_bombycis_CQ1
+GDPD,PF03009.24,244,EOB13958.1,-,257,3.8e-26,94.2,0.0,1,1,9.4e-31,5e-26,93.8,0.0,6,243,16,251,12,252,0.82,Glycerophosphoryl diester phosphodiesterase family,Nosema_bombycis_CQ1
+PDEase_I,PF00233.27,238,EOB11988.1,-,286,2.3e-16,61.7,9.5,1,1,4.3e-19,2.3e-14,55.2,9.5,1,238,65,273,65,273,0.78,3'5'-cyclic nucleotide phosphodiesterase,Nosema_bombycis_CQ1
+DNA_pol_E_B,PF04042.22,210,EOB13510.1,-,349,4.4e-17,63.7,0.1,1,1,2.4e-21,6.4e-17,63.2,0.1,66,210,184,338,177,338,0.91,DNA polymerase alpha/epsilon subunit B,Nosema_bombycis_CQ1
+OB_DPOA2,PF22062.4,109,EOB13510.1,-,349,8.3e-08,33.7,0.1,1,1,6.3e-12,1.7e-07,32.7,0.1,65,106,95,136,68,139,0.86,"DNA polymerase alpha subunit B, OB domain",Nosema_bombycis_CQ1
+Hydrolase,PF00702.34,191,EOB15151.1,-,240,4.9e-10,41.6,0.0,1,1,5.4e-14,2.9e-09,39.1,0.0,2,185,48,212,48,214,0.82,haloacid dehalogenase-like hydrolase,Nosema_bombycis_CQ1
+TK,PF00265.25,176,EOB15520.1,-,191,1.4e-26,95.0,3.8,1,1,2.8e-31,1.5e-26,94.8,3.8,2,155,3,159,2,182,0.86,Thymidine kinase,Nosema_bombycis_CQ1
+PPV_E1_N,PF00524.25,121,EOB14450.1,-,215,7e-05,24.7,7.7,1,1,1.3e-09,7e-05,24.7,7.7,10,88,92,170,84,181,0.89,"E1 Protein, N terminal domain",Nosema_bombycis_CQ1
+TK,PF00265.25,176,EOB11324.1,-,191,5e-26,93.1,3.9,1,1,1e-30,5.6e-26,93.0,3.9,2,155,3,159,2,182,0.86,Thymidine kinase,Nosema_bombycis_CQ1
+SWIRM,PF04433.25,84,EOB14240.1,-,269,1.3e-11,46.1,0.1,1,1,1.5e-15,3.9e-11,44.6,0.1,4,83,57,135,48,136,0.92,SWIRM domain,Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB14240.1,-,269,1.1e-08,36.6,0.3,1,1,8.7e-13,2.3e-08,35.5,0.3,1,38,228,265,228,267,0.94,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Choline_kinase,PF01633.27,300,EOB13738.1,-,313,2.5e-25,90.9,6.3,1,1,7.1e-29,1.9e-24,88.1,6.3,59,297,77,293,33,296,0.71,Choline/ethanolamine kinase,Nosema_bombycis_CQ1
+APH,PF01636.30,239,EOB13738.1,-,313,6.4e-07,30.9,0.0,1,1,9.8e-11,2.6e-06,28.9,0.0,154,210,160,211,113,233,0.78,Phosphotransferase enzyme family,Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB12668.1,-,429,2e-59,202.7,0.1,1,1,2.5e-63,3.3e-59,201.9,0.1,4,262,14,253,11,253,0.92,Protein kinase domain,Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB12668.1,-,429,2e-28,100.9,0.0,1,1,2.1e-32,2.9e-28,100.4,0.0,1,256,11,249,11,250,0.87,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+Kinase-like,PF14531.13,289,EOB12668.1,-,429,8.5e-10,39.9,0.0,1,1,1.2e-13,1.6e-09,39.0,0.0,150,289,107,241,95,241,0.8,Kinase-like,Nosema_bombycis_CQ1
+ABC1,PF03109.23,245,EOB12668.1,-,429,9.1e-07,29.8,0.1,1,1,1.3e-10,1.8e-06,28.9,0.1,143,222,76,156,52,164,0.85,ABC1 atypical kinase-like domain,Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB14809.1,-,154,5.7e-19,69.5,9.4,1,2,5.4e-13,1.4e-08,36.2,1.4,1,44,75,117,75,119,0.94,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-binding,PF00249.39,46,EOB14809.1,-,154,5.7e-19,69.5,9.4,2,2,2.2e-10,5.9e-06,27.8,0.2,1,28,124,152,124,154,0.93,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-bind_6,PF13921.14,60,EOB14809.1,-,154,4.2e-18,66.8,12.8,1,2,2.1e-09,5.7e-05,24.7,0.1,1,57,32,83,32,84,0.9,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+Myb_DNA-bind_6,PF13921.14,60,EOB14809.1,-,154,4.2e-18,66.8,12.8,2,2,4.8e-14,1.3e-09,39.6,2.9,1,57,78,132,78,132,0.97,Myb-like DNA-binding domain,Nosema_bombycis_CQ1
+ERAP1_C,PF11838.16,318,EOB12046.1,-,746,1.6e-39,137.8,1.3,1,1,1.3e-43,2.3e-39,137.2,1.3,2,317,434,733,433,733,0.92,ERAP1-like C-terminal domain,Nosema_bombycis_CQ1
+Peptidase_M1,PF01433.27,218,EOB12046.1,-,746,8.8e-33,115.3,0.9,1,1,1.4e-36,2.4e-32,113.8,0.9,1,185,182,365,182,377,0.95,Peptidase family M1 domain,Nosema_bombycis_CQ1
+Peptidase_M1_N,PF17900.7,186,EOB12046.1,-,746,1.5e-20,75.6,0.3,1,1,4.3e-24,7.6e-20,73.3,0.2,64,185,29,146,7,147,0.89,Peptidase M1 N-terminal domain,Nosema_bombycis_CQ1
+SKI_C,PF32026.1,88,EOB11249.1,-,376,1.1e-05,27.1,2.7,1,1,2.1e-10,1.1e-05,27.1,2.7,9,85,249,325,245,328,0.93,SKI oncogene C-terminal coiled-coil domain,Nosema_bombycis_CQ1
+RWD,PF05773.29,109,EOB11549.1,-,161,3.9e-06,28.5,2.0,1,1,1.4e-10,7.7e-06,27.6,1.0,3,103,16,96,14,101,0.8,RWD domain,Nosema_bombycis_CQ1
+CBF,PF03914.25,166,EOB11553.1,-,178,9.7e-09,36.9,2.5,1,1,2.1e-13,1.1e-08,36.7,2.5,1,111,21,129,21,169,0.83,CBF/Mak21 family,Nosema_bombycis_CQ1
+RhoGAP,PF00620.34,148,EOB14764.1,-,323,1.7e-12,49.0,0.3,1,1,7.4e-17,3.9e-12,47.8,0.3,4,146,147,287,145,289,0.89,RhoGAP domain,Nosema_bombycis_CQ1
+CDT1,PF08839.19,173,EOB15167.1,-,458,1.2e-05,27.1,0.0,1,1,4.4e-10,2.4e-05,26.1,0.0,1,87,189,274,189,321,0.81,DNA replication factor CDT1 like,Nosema_bombycis_CQ1
+MS_channel_2nd,PF00924.26,68,EOB14970.1,-,504,4e-05,25.2,2.5,1,1,1.3e-09,6.7e-05,24.4,1.5,3,67,352,416,350,417,0.86,"Mechanosensitive ion channel, beta-domain",Nosema_bombycis_CQ1
+MS_channel_2nd,PF00924.26,68,EOB14292.1,-,504,3.7e-05,25.3,2.5,1,1,1.3e-09,6.7e-05,24.4,1.5,3,67,352,416,350,417,0.86,"Mechanosensitive ion channel, beta-domain",Nosema_bombycis_CQ1
+CDT1,PF08839.19,173,EOB11157.1,-,445,9.1e-06,27.5,0.0,1,1,3.5e-10,1.9e-05,26.5,0.0,1,87,164,249,164,297,0.8,DNA replication factor CDT1 like,Nosema_bombycis_CQ1
+ABC_tran,PF00005.34,137,EOB12162.1,-,534,4.7e-27,96.8,0.0,1,1,7.1e-31,1.3e-26,95.4,0.0,2,137,340,487,339,487,0.93,ABC transporter,Nosema_bombycis_CQ1
+ABC_membrane,PF00664.29,274,EOB12162.1,-,534,1.5e-06,29.6,18.0,1,1,1.1e-10,2e-06,29.3,18.0,7,271,22,290,16,293,0.81,ABC transporter transmembrane region,Nosema_bombycis_CQ1
+RhoGAP,PF00620.34,148,EOB13996.1,-,323,8.5e-11,43.5,0.2,1,1,1.6e-15,8.5e-11,43.5,0.2,5,146,148,287,145,289,0.86,RhoGAP domain,Nosema_bombycis_CQ1
+Far-17a_AIG1,PF04750.21,202,EOB11974.1,-,209,1.7e-09,39.0,11.9,1,1,3.8e-14,2e-09,38.7,11.9,34,196,26,188,2,194,0.88,FAR-17a/AIG1-like protein,Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB12380.1,-,262,5.4e-50,171.8,0.0,1,1,3.4e-54,6.1e-50,171.6,0.0,1,262,2,255,2,255,0.9,Protein kinase domain,Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB12380.1,-,262,1.4e-20,75.3,0.0,1,1,8.7e-25,1.5e-20,75.1,0.0,2,256,3,251,2,253,0.83,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+Kinase-like,PF14531.13,289,EOB12380.1,-,262,1.3e-07,32.7,0.0,1,1,1e-11,1.8e-07,32.3,0.0,153,286,106,241,83,243,0.75,Kinase-like,Nosema_bombycis_CQ1
+Choline_transpo,PF04515.20,327,EOB11628.1,-,426,1e-16,62.6,42.0,1,1,1.9e-21,1e-16,62.6,42.0,4,318,108,383,104,398,0.78,Plasma-membrane choline transporter,Nosema_bombycis_CQ1
+tRNA-synt_1b,PF00579.32,292,EOB12748.1,-,316,1.7e-16,61.9,1.1,1,1,4.4e-21,2.4e-16,61.5,1.1,18,291,32,297,30,298,0.82,tRNA synthetases class I (W and Y),Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB11908.1,-,184,1.5e-42,147.4,2.8,1,1,6.3e-47,1.7e-42,147.2,2.8,1,160,24,184,24,184,0.97,Protein kinase domain,Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB11908.1,-,184,1.6e-26,94.7,1.4,1,1,7.4e-31,2e-26,94.4,1.4,3,157,26,177,24,183,0.85,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+Choline_transpo,PF04515.20,327,EOB14573.1,-,392,1.4e-17,65.5,41.2,1,1,2.6e-22,1.4e-17,65.5,41.2,2,306,72,348,71,358,0.8,Plasma-membrane choline transporter,Nosema_bombycis_CQ1
+Choline_transpo,PF04515.20,327,EOB14224.1,-,426,6.1e-18,66.6,42.3,1,1,1.2e-22,6.1e-18,66.6,42.3,4,307,108,383,104,396,0.8,Plasma-membrane choline transporter,Nosema_bombycis_CQ1
+Choline_transpo,PF04515.20,327,EOB12869.1,-,338,1.2e-17,65.6,43.9,1,1,1.9e-21,1e-16,62.6,43.9,4,318,38,313,34,325,0.8,Plasma-membrane choline transporter,Nosema_bombycis_CQ1
+DUF8860,PF31314.1,115,EOB13786.1,-,432,6.3e-07,31.1,24.5,1,1,8.5e-11,2.3e-06,29.3,0.8,2,52,6,55,5,58,0.91,Domain of unknown function (DUF8860),Nosema_bombycis_CQ1
+Pkinase,PF00069.32,262,EOB11661.1,-,187,4.1e-40,139.4,4.0,1,1,1.8e-44,4.9e-40,139.1,4.0,1,152,24,176,24,184,0.95,Protein kinase domain,Nosema_bombycis_CQ1
+PK_Tyr_Ser-Thr,PF07714.24,258,EOB11661.1,-,187,4.4e-26,93.3,2.0,1,1,2e-30,5.4e-26,93.0,2.0,3,154,26,174,24,181,0.85,Protein tyrosine and serine/threonine kinase,Nosema_bombycis_CQ1
+zf-RRPl_C4,PF17026.12,108,EOB11842.1,-,210,5.9e-40,137.3,23.5,1,1,1.5e-44,8.1e-40,136.9,23.5,1,107,1,107,1,108,0.99,Putative ribonucleoprotein zinc-finger pf C4 type,Nosema_bombycis_CQ1
+zf-RRPl_C4,PF17026.12,108,EOB13003.1,-,210,5.9e-40,137.3,23.5,1,1,1.5e-44,8.1e-40,136.9,23.5,1,107,1,107,1,108,0.99,Putative ribonucleoprotein zinc-finger pf C4 type,Nosema_bombycis_CQ1
+zf-C2H2_jaz,PF12171.16,27,EOB12458.1,-,298,5.4e-08,34.3,13.8,1,1,2.5e-11,2.6e-07,32.1,7.8,1,26,176,201,176,202,0.98,Zinc-finger double-stranded RNA-binding,Nosema_bombycis_CQ1
+zf-C2H2_4,PF13894.14,24,EOB12458.1,-,298,5.4e-07,31.3,8.6,1,1,4.6e-08,0.00049,22.1,1.5,1,23,177,199,177,200,0.95,C2H2-type zinc finger,Nosema_bombycis_CQ1
+zf-C2H2_2,PF12756.15,100,EOB12458.1,-,298,1.1e-05,27.1,3.6,1,1,5.8e-08,0.00062,21.5,0.5,46,88,172,211,144,221,0.77,C2H2 type zinc-finger (2 copies),Nosema_bombycis_CQ1
+zf-C2H2,PF00096.34,23,EOB12458.1,-,298,1.4e-05,26.7,12.5,1,1,1.1e-06,0.012,17.6,3.6,1,22,177,198,177,201,0.91,"Zinc finger, C2H2 type",Nosema_bombycis_CQ1
+zf-met,PF12874.15,25,EOB12458.1,-,298,8.6e-05,24.3,9.6,1,1,1e-07,0.0011,20.9,4.9,1,25,177,201,177,201,0.96,Zinc-finger of C2H2 type,Nosema_bombycis_CQ1

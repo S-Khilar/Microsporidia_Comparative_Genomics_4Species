@@ -1,0 +1,318 @@
+Pfam_Domain,Pfam_Accession,Domain_Length,Protein_ID,Protein_Accession,Protein_Length,Full_Evalue,Full_Score,Full_Bias,Domain_Number,Total_Domains,Conditional_Evalue,Independent_Evalue,Domain_Score,Domain_Bias,HMM_Start,HMM_End,Alignment_Start,Alignment_End,Envelope_Start,Envelope_End,Accuracy,Description,Species
+TBP,PF00352.29,85,KAF5140762.1,-,199,1.1e-67,225.4,0.9,1,2,5.8e-37,3.1e-32,111.8,0.3,4,85,26,105,23,105,0.97,"Transcription factor TFIID (or TATA-binding protein, TBP)",Vairimorpha_ceranae
+TBP,PF00352.29,85,KAF5140762.1,-,199,1.1e-67,225.4,0.9,2,2,3.3e-37,1.8e-32,112.6,0.0,1,85,113,196,113,196,0.97,"Transcription factor TFIID (or TATA-binding protein, TBP)",Vairimorpha_ceranae
+Tubulin,PF00091.33,190,KAF5140171.1,-,439,9.6e-64,216.7,0.0,1,1,8.8e-68,1.6e-63,216.0,0.0,1,189,3,211,3,212,0.99,"Tubulin/FtsZ family, GTPase domain",Vairimorpha_ceranae
+Tubulin_C,PF03953.23,126,KAF5140171.1,-,439,1.8e-41,142.7,0.2,1,1,1.6e-45,2.9e-41,142.1,0.2,1,125,261,382,261,383,0.99,Tubulin C-terminal domain,Vairimorpha_ceranae
+TUB2_C,PF31485.1,50,KAF5140171.1,-,439,1.8e-30,105.9,5.4,1,1,1.9e-34,3.4e-30,105.0,5.4,1,50,386,435,386,435,0.97,"Tubulin beta chain-like, C-terminal domain",Vairimorpha_ceranae
+Tubulin,PF00091.33,190,KAF5139813.1,-,441,9.8e-63,213.4,0.0,1,1,1.3e-66,2.4e-62,212.2,0.0,1,190,3,211,3,211,0.98,"Tubulin/FtsZ family, GTPase domain",Vairimorpha_ceranae
+Tubulin_C,PF03953.23,126,KAF5139813.1,-,441,8.1e-49,166.5,0.4,1,1,7.3e-53,1.3e-48,165.8,0.4,1,125,259,388,259,389,0.99,Tubulin C-terminal domain,Vairimorpha_ceranae
+TUB2_C,PF31485.1,50,KAF5139813.1,-,441,2.5e-21,76.6,0.7,1,1,2.3e-25,4.2e-21,75.9,0.7,1,40,392,431,392,441,0.92,"Tubulin beta chain-like, C-terminal domain",Vairimorpha_ceranae
+AAA,PF00004.37,131,KAF5141135.1,-,389,9.4e-46,157.0,0.0,1,1,1.9e-49,1.6e-45,156.2,0.0,1,131,173,306,173,306,0.98,ATPase family associated with various cellular activities (AAA),Vairimorpha_ceranae
+Prot_ATP_ID_OB_C,PF16450.13,56,KAF5141135.1,-,389,2.5e-13,51.2,0.1,1,1,3.1e-16,2.7e-12,47.9,0.0,2,56,61,115,60,115,0.98,Proteasomal ATPase OB C-terminal domain,Vairimorpha_ceranae
+AAA_lid_3,PF17862.9,45,KAF5141135.1,-,389,1.9e-08,35.2,0.0,1,1,4.3e-12,3.8e-08,34.2,0.0,1,45,328,372,328,372,0.98,AAA+ lid domain,Vairimorpha_ceranae
+AAA_5,PF07728.22,140,KAF5141135.1,-,389,4.1e-08,34.8,0.1,1,1,1.5e-11,1.4e-07,33.1,0.1,1,138,172,294,172,295,0.76,AAA domain (dynein-related subfamily),Vairimorpha_ceranae
+Rad51,PF08423.18,244,KAF5141623.1,-,332,1.6e-126,422.1,0.0,1,1,1.5e-130,2e-126,421.8,0.0,1,244,87,330,87,330,1.0,Rad51,Vairimorpha_ceranae
+RecA_N,PF00154.28,262,KAF5141623.1,-,332,3.2e-10,41.4,0.0,1,1,3.3e-14,4.5e-10,41.0,0.0,25,221,86,298,65,306,0.79,RecA N-terminal domain,Vairimorpha_ceranae
+HHH_5,PF14520.14,57,KAF5141623.1,-,332,9.1e-08,34.0,0.5,1,1,1.7e-11,2.3e-07,32.7,0.5,9,57,24,72,17,72,0.94,SAM-like Helix-hairpin-helix tandem,Vairimorpha_ceranae
+ATP-synt_ab,PF00006.33,213,KAF5141217.1,-,485,4.3e-75,253.6,0.0,1,1,3.4e-79,6.1e-75,253.1,0.0,1,213,143,368,143,368,0.98,"ATP synthase alpha/beta family, nucleotide-binding domain",Vairimorpha_ceranae
+ATP-synt_VA_C,PF22919.3,101,KAF5141217.1,-,485,4e-30,105.3,0.1,1,1,4.3e-34,7.6e-30,104.4,0.1,2,100,374,472,373,473,0.98,C-terminal domain of V and A type ATP synthase,Vairimorpha_ceranae
+ATP-synt_ab_N,PF02874.31,69,KAF5141217.1,-,485,5.9e-12,47.4,1.8,1,1,6e-16,1.1e-11,46.6,1.8,1,69,20,86,20,86,0.91,"ATP synthase alpha/beta family, beta-barrel domain",Vairimorpha_ceranae
+Actin,PF00022.27,410,KAF5141512.1,-,375,6.2e-137,458.1,0.0,1,1,7.4e-141,3.9e-136,455.4,0.0,4,410,5,375,2,375,0.98,Actin,Vairimorpha_ceranae
+ATP-synt_ab,PF00006.33,213,KAF5140619.1,-,610,5.1e-71,240.2,0.0,1,1,6e-75,8e-71,239.6,0.0,1,213,234,457,234,457,0.98,"ATP synthase alpha/beta family, nucleotide-binding domain",Vairimorpha_ceranae
+ATP-synt_ab_Xtn,PF16886.13,87,KAF5140619.1,-,610,3.3e-28,98.9,0.1,1,1,5.4e-32,7.2e-28,97.8,0.1,1,87,130,216,130,216,0.99,ATPsynthase alpha/beta subunit barrel-sandwich domain,Vairimorpha_ceranae
+ATP-synt_VA_C,PF22919.3,101,KAF5140619.1,-,610,1.5e-25,90.6,0.6,1,1,2.3e-29,3.1e-25,89.6,0.1,2,93,464,558,463,565,0.93,C-terminal domain of V and A type ATP synthase,Vairimorpha_ceranae
+ATP-synt_ab_N,PF02874.31,69,KAF5140619.1,-,610,2.4e-14,55.1,2.6,1,1,4.2e-18,5.5e-14,53.9,2.6,1,69,27,89,27,89,0.98,"ATP synthase alpha/beta family, beta-barrel domain",Vairimorpha_ceranae
+MMR_HSR1_Xtn,PF16897.12,106,KAF5140887.1,-,362,4.1e-33,115.1,0.1,1,1,6e-37,8e-33,114.1,0.1,12,106,191,285,184,285,0.96,C-terminal region of MMR_HSR1 domain,Vairimorpha_ceranae
+MMR_HSR1,PF01926.31,113,KAF5140887.1,-,362,1.3e-21,78.3,0.0,1,1,3.6e-25,4.7e-21,76.5,0.0,1,104,64,172,64,182,0.85,50S ribosome-binding GTPase,Vairimorpha_ceranae
+TGS,PF02824.28,60,KAF5140887.1,-,362,4e-18,66.7,0.2,1,1,6e-22,8e-18,65.7,0.2,1,60,286,360,286,360,0.98,TGS domain,Vairimorpha_ceranae
+FeoB_N,PF02421.26,156,KAF5140887.1,-,362,4.9e-10,40.7,0.1,1,1,1.9e-13,2.5e-09,38.4,0.0,3,57,65,119,63,125,0.96,Ferrous iron transport protein B,Vairimorpha_ceranae
+eRF1_1,PF03463.23,131,KAF5140878.1,-,386,1.4e-51,175.4,0.1,1,1,1.8e-55,3.3e-51,174.2,0.1,2,130,6,133,5,134,0.97,eRF1 domain 1,Vairimorpha_ceranae
+eRF1_2,PF03464.21,133,KAF5140878.1,-,386,6.5e-33,115.4,0.3,1,1,6e-37,1.1e-32,114.7,0.3,1,133,138,266,138,266,0.96,eRF1 domain 2,Vairimorpha_ceranae
+eRF1_3,PF03465.22,106,KAF5140878.1,-,386,1.8e-30,107.0,0.0,1,1,2.3e-34,4.1e-30,105.9,0.0,2,106,270,367,269,367,0.95,eRF1 domain 3,Vairimorpha_ceranae
+ELP3_N,PF23613.3,70,KAF5141302.1,-,559,5.6e-23,82.2,3.0,1,1,1.2e-26,1.3e-22,81.1,3.0,1,70,4,72,4,72,0.98,ELP3 N-terminal domain,Vairimorpha_ceranae
+Radical_SAM_C,PF16199.12,85,KAF5141302.1,-,559,9.5e-23,81.7,0.0,1,1,2e-26,2.1e-22,80.6,0.0,2,78,301,376,300,381,0.95,Radical_SAM C-terminal domain,Vairimorpha_ceranae
+Radical_SAM,PF04055.28,166,KAF5141302.1,-,559,9.8e-17,63.1,0.2,1,1,9.6e-20,1e-15,59.8,0.1,10,157,96,283,85,290,0.93,Radical SAM superfamily,Vairimorpha_ceranae
+Acetyltransf_1,PF00583.33,116,KAF5141302.1,-,559,3.7e-05,25.5,0.1,1,1,5.1e-08,0.00055,21.7,0.1,69,116,503,548,486,548,0.9,Acetyltransferase (GNAT) family,Vairimorpha_ceranae
+Metallophos,PF00149.35,194,KAF5140708.1,-,301,2.2e-48,166.8,0.1,1,1,5.6e-53,3e-48,166.3,0.1,2,193,43,236,42,237,0.96,Calcineurin-like phosphoesterase,Vairimorpha_ceranae
+NifU_N,PF01592.22,127,KAF5141003.1,-,138,1.7e-50,171.9,0.0,1,1,3.7e-55,2e-50,171.7,0.0,2,125,15,138,14,138,0.98,NifU-like N terminal domain,Vairimorpha_ceranae
+zf-rbx1,PF12678.14,55,KAF5141076.1,-,104,9.8e-22,78.5,12.1,1,1,1e-25,1.4e-21,78.0,12.1,1,54,25,80,25,81,0.94,RING-H2 zinc finger domain,Vairimorpha_ceranae
+zf-ANAPC11,PF12861.14,65,KAF5141076.1,-,104,1.1e-11,46.1,7.5,1,1,1.1e-15,1.5e-11,45.7,7.5,2,62,25,85,24,88,0.87,Anaphase-promoting complex subunit 11 RING-H2 finger,Vairimorpha_ceranae
+zf-RING_2,PF13639.14,44,KAF5141076.1,-,104,2.8e-08,35.4,6.5,1,1,2.1e-12,2.8e-08,35.4,6.5,1,42,36,79,36,81,0.91,Ring finger domain,Vairimorpha_ceranae
+TFIIB,PF00382.25,92,KAF5140062.1,-,312,5.1e-44,149.7,1.0,1,2,8.7e-28,2.3e-23,83.5,0.0,3,90,108,195,106,197,0.95,Transcription factor TFIIB repeat,Vairimorpha_ceranae
+TFIIB,PF00382.25,92,KAF5140062.1,-,312,5.1e-44,149.7,1.0,2,2,4.9e-22,1.3e-17,65.1,0.2,3,90,201,289,199,290,0.93,Transcription factor TFIIB repeat,Vairimorpha_ceranae
+Zn_Ribbon_TF,PF08271.18,43,KAF5140062.1,-,312,3.6e-13,50.4,5.5,1,1,2.6e-17,6.8e-13,49.4,5.5,2,43,13,55,12,55,0.97,TFIIB zinc-binding,Vairimorpha_ceranae
+TAF6_C,PF07571.21,184,KAF5141225.1,-,353,1.6e-49,169.7,1.1,1,1,8.7e-54,2.3e-49,169.1,1.1,2,182,162,330,161,332,0.97,TAF6 C-terminal HEAT repeat domain,Vairimorpha_ceranae
+TAF,PF02969.24,66,KAF5141225.1,-,353,5.7e-20,72.8,0.0,1,1,5.2e-24,1.4e-19,71.5,0.0,4,65,3,64,1,65,0.96,TATA box binding protein associated factor (TAF),Vairimorpha_ceranae
+GTP_EFTU,PF00009.34,188,KAF5140498.1,-,680,6.9e-35,121.9,0.0,1,1,2.6e-37,2.8e-33,116.6,0.0,4,186,101,305,98,307,0.82,Elongation factor Tu GTP binding domain,Vairimorpha_ceranae
+IF-2,PF11987.15,100,KAF5140498.1,-,680,7.7e-16,59.7,2.1,1,1,2.4e-19,2.6e-15,58.0,2.1,3,99,440,537,438,538,0.91,Translation-initiation factor 2,Vairimorpha_ceranae
+GTP_EFTU_D4,PF14578.14,87,KAF5140498.1,-,680,1.1e-15,58.8,0.1,1,1,3.5e-19,3.8e-15,57.1,0.1,2,87,552,643,551,643,0.87,Elongation factor Tu domain 4,Vairimorpha_ceranae
+MMR_HSR1,PF01926.31,113,KAF5140498.1,-,680,1.1e-06,30.2,0.0,1,1,1e-10,1.1e-06,30.2,0.0,3,113,104,220,102,220,0.74,50S ribosome-binding GTPase,Vairimorpha_ceranae
+DNA_pol_B,PF00136.27,453,KAF5140465.1,-,977,2e-135,453.6,3.1,1,1,1.9e-139,2.6e-135,453.3,3.1,3,453,427,852,425,852,0.96,DNA polymerase family B,Vairimorpha_ceranae
+DNA_pol_B_exo1,PF03104.26,242,KAF5140465.1,-,977,7e-50,171.2,2.1,1,1,5.2e-54,7e-50,171.2,2.1,2,242,133,361,132,361,0.91,"DNA polymerase family B, exonuclease domain",Vairimorpha_ceranae
+zf-C4pol,PF14260.13,70,KAF5140465.1,-,977,2.2e-15,58.2,10.6,1,1,3.8e-19,5e-15,57.1,10.6,1,70,888,955,888,955,0.95,C4-type zinc-finger of DNA polymerase delta,Vairimorpha_ceranae
+DNA_pol_B_2,PF03175.20,468,KAF5140465.1,-,977,4.7e-07,30.5,0.4,1,1,1e-10,1.4e-06,29.0,0.2,109,296,366,547,343,567,0.74,"DNA polymerase type B, organellar and viral",Vairimorpha_ceranae
+Ras,PF00071.30,162,KAF5141808.1,-,190,2.8e-44,152.1,0.3,1,1,4.6e-48,3.5e-44,151.7,0.3,1,160,9,164,9,166,0.94,Ras family,Vairimorpha_ceranae
+Roc,PF08477.20,119,KAF5141808.1,-,190,2.9e-32,112.9,0.1,1,1,6.7e-36,5.1e-32,112.1,0.1,1,119,9,122,9,122,0.94,"Ras of Complex, Roc, domain of DAPkinase",Vairimorpha_ceranae
+Arf,PF00025.28,174,KAF5141808.1,-,190,9.2e-16,59.3,0.4,1,1,1.4e-19,1.1e-15,59.1,0.4,13,142,6,138,1,172,0.88,ADP-ribosylation factor family,Vairimorpha_ceranae
+MMR_HSR1,PF01926.31,113,KAF5141808.1,-,190,7.5e-07,30.8,0.1,1,1,1.6e-10,1.2e-06,30.1,0.1,2,113,10,120,9,120,0.78,50S ribosome-binding GTPase,Vairimorpha_ceranae
+Gtr1_RagA,PF04670.19,232,KAF5141808.1,-,190,9.8e-07,29.9,0.2,1,1,1.8e-10,1.4e-06,29.4,0.2,1,141,9,141,9,162,0.77,Gtr1/RagA G protein conserved region,Vairimorpha_ceranae
+SRPRB,PF09439.17,178,KAF5141808.1,-,190,4.4e-06,27.7,0.3,1,1,8.2e-10,6.3e-06,27.2,0.3,4,140,8,142,5,186,0.84,Signal recognition particle receptor beta subunit,Vairimorpha_ceranae
+SNF2-rel_dom,PF00176.30,288,KAF5140998.1,-,1262,3.3e-78,264.2,0.6,1,1,3.1e-82,3.3e-78,264.2,0.6,1,288,321,602,321,602,0.98,SNF2-related domain,Vairimorpha_ceranae
+Helicase_C,PF00271.39,110,KAF5140998.1,-,1262,1.3e-24,88.0,0.0,1,1,1.2e-27,1.3e-23,84.9,0.0,2,110,670,782,669,782,0.9,Helicase conserved C-terminal domain,Vairimorpha_ceranae
+Chromo,PF00385.32,53,KAF5140998.1,-,1262,4e-11,44.2,5.6,1,1,4.3e-12,4.5e-08,34.4,2.9,2,53,233,284,232,284,0.96,Chromo (CHRromatin Organisation MOdifier) domain,Vairimorpha_ceranae
+HDA2-3,PF11496.16,279,KAF5140998.1,-,1262,8.6e-09,36.5,0.0,1,1,1.1e-11,1.2e-07,32.7,0.0,81,228,659,800,654,820,0.86,Class II histone deacetylase complex subunits 2 and 3,Vairimorpha_ceranae
+ResIII,PF04851.23,164,KAF5140998.1,-,1262,1.9e-07,32.6,0.0,1,1,4.6e-11,4.9e-07,31.3,0.0,3,162,317,483,315,485,0.8,"Type III restriction enzyme, res subunit",Vairimorpha_ceranae
+MMR_HSR1_Xtn,PF16897.12,106,KAF5141308.1,-,362,1.4e-35,123.0,4.1,1,1,2.5e-39,3.3e-35,121.8,4.1,2,106,183,287,182,287,0.99,C-terminal region of MMR_HSR1 domain,Vairimorpha_ceranae
+MMR_HSR1,PF01926.31,113,KAF5141308.1,-,362,7.7e-22,79.0,0.0,1,1,1.3e-25,1.7e-21,77.9,0.0,1,105,63,171,63,179,0.87,50S ribosome-binding GTPase,Vairimorpha_ceranae
+TGS,PF02824.28,60,KAF5141308.1,-,362,4.6e-18,66.5,0.0,1,1,7.6e-22,1e-17,65.4,0.0,2,58,289,359,288,360,0.98,TGS domain,Vairimorpha_ceranae
+FeoB_N,PF02421.26,156,KAF5141308.1,-,362,5.6e-11,43.7,0.1,1,1,7.5e-15,1e-10,42.9,0.1,2,107,63,167,62,205,0.91,Ferrous iron transport protein B,Vairimorpha_ceranae
+Transket_pyr,PF02779.30,174,KAF5139679.1,-,319,6.7e-33,115.3,0.0,1,1,3.4e-37,9e-33,114.9,0.0,3,173,2,176,1,178,0.97,"Transketolase, pyrimidine binding domain",Vairimorpha_ceranae
+Transketolase_C,PF02780.26,124,KAF5139679.1,-,319,2e-23,84.1,0.1,1,1,1.4e-27,3.6e-23,83.3,0.1,2,124,192,310,191,310,0.98,"Transketolase, C-terminal domain",Vairimorpha_ceranae
+tRNA-synt_2b,PF00587.31,179,KAF5140295.1,-,499,3.1e-20,74.5,0.1,1,1,7e-24,1.2e-19,72.5,0.0,9,176,106,274,98,277,0.88,"tRNA synthetase class II core domain (G, H, P, S and T)",Vairimorpha_ceranae
+ProRS-C_1,PF09180.18,70,KAF5140295.1,-,499,4.9e-20,73.0,5.9,1,1,8.3e-24,1.5e-19,71.4,4.5,3,70,423,499,421,499,0.96,"Prolyl-tRNA synthetase, C-terminal",Vairimorpha_ceranae
+HGTP_anticodon,PF03129.27,94,KAF5140295.1,-,499,2.9e-15,57.7,0.3,1,1,4.3e-19,7.6e-15,56.3,0.3,1,88,293,388,293,393,0.94,Anticodon binding domain,Vairimorpha_ceranae
+MCM,PF00493.30,224,KAF5140230.1,-,677,2.2e-98,329.4,0.1,1,1,4.9e-102,4.4e-98,328.4,0.1,2,224,269,488,268,488,0.97,MCM P-loop domain,Vairimorpha_ceranae
+MCM_OB,PF17207.11,126,KAF5140230.1,-,677,2.8e-30,106.2,0.4,1,1,5.5e-34,4.9e-30,105.4,0.4,2,124,116,237,115,239,0.95,MCM OB domain,Vairimorpha_ceranae
+MCM_lid,PF17855.8,87,KAF5140230.1,-,677,5.3e-27,95.6,1.2,1,1,1.5e-30,1.3e-26,94.4,1.2,1,86,504,594,504,595,0.95,MCM AAA-lid domain,Vairimorpha_ceranae
+MCM_N,PF14551.13,95,KAF5140230.1,-,677,4.5e-10,41.3,1.9,1,1,5.1e-14,4.5e-10,41.3,1.9,2,72,27,94,26,128,0.91,MCM N-terminal domain,Vairimorpha_ceranae
+AAA_5,PF07728.22,140,KAF5140230.1,-,677,8.1e-05,24.1,0.0,1,1,2.5e-08,0.00022,22.7,0.0,1,125,325,439,325,447,0.86,AAA domain (dynein-related subfamily),Vairimorpha_ceranae
+Hsp90_M,PF54562.1,128,KAF5140323.1,-,679,2.4e-42,145.6,3.3,1,1,7e-46,1.2e-41,143.3,0.7,2,128,277,403,276,403,0.99,Hsp90 middle domain,Vairimorpha_ceranae
+Hsp90_C,PF00183.25,171,KAF5140323.1,-,679,5.8e-34,118.9,0.4,1,1,3.3e-38,5.8e-34,118.9,0.4,1,141,536,676,536,678,0.94,Hsp90 C-terminal domain,Vairimorpha_ceranae
+HATPase_c_3,PF13589.14,137,KAF5140323.1,-,679,1.1e-09,40.0,0.0,1,1,2.3e-13,4.1e-09,38.1,0.0,3,94,31,152,28,172,0.8,"Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase",Vairimorpha_ceranae
+AAA,PF00004.37,131,KAF5140968.1,-,508,2.3e-58,197.8,0.0,1,2,2.2e-14,6.5e-11,44.3,0.0,1,129,76,183,76,185,0.9,ATPase family associated with various cellular activities (AAA),Vairimorpha_ceranae
+AAA,PF00004.37,131,KAF5140968.1,-,508,2.3e-58,197.8,0.0,2,2,5.1e-47,1.5e-43,149.9,0.0,1,131,302,430,302,430,0.98,ATPase family associated with various cellular activities (AAA),Vairimorpha_ceranae
+AAA_lid_3,PF17862.9,45,KAF5140968.1,-,508,5.8e-14,52.8,0.0,1,1,8.8e-11,2.6e-07,31.6,0.0,3,45,208,250,207,250,0.96,AAA+ lid domain,Vairimorpha_ceranae
+EIF_2_alpha,PF07541.19,114,KAF5141645.1,-,285,2.1e-22,80.8,0.1,1,1,1.8e-26,4.8e-22,79.6,0.1,1,114,126,229,126,229,0.95,Eukaryotic translation initiation factor 2 alpha subunit,Vairimorpha_ceranae
+S1,PF00575.30,74,KAF5141645.1,-,285,1.4e-08,36.5,0.1,1,1,2.6e-12,6.8e-08,34.3,0.1,2,73,14,87,13,88,0.97,S1 RNA binding domain,Vairimorpha_ceranae
+Pro_isomerase,PF00160.28,159,KAF5140602.1,-,169,1.4e-42,147.1,0.6,1,1,3e-47,1.6e-42,147.0,0.6,2,157,7,164,6,166,0.88,Cyclophilin type peptidyl-prolyl cis-trans isomerase/CLD,Vairimorpha_ceranae
+SNF2-rel_dom,PF00176.30,288,KAF5140088.1,-,594,1.5e-27,98.0,0.0,1,1,2.8e-31,5e-27,96.3,0.0,2,239,168,391,167,400,0.85,SNF2-related domain,Vairimorpha_ceranae
+Helicase_C,PF00271.39,110,KAF5140088.1,-,594,6e-16,60.2,0.0,1,1,9.8e-20,1.7e-15,58.7,0.0,9,110,431,532,420,532,0.91,Helicase conserved C-terminal domain,Vairimorpha_ceranae
+ResIII,PF04851.23,164,KAF5140088.1,-,594,3.9e-08,34.9,1.1,1,1,9.9e-12,1.8e-07,32.8,0.0,12,163,172,306,154,307,0.79,"Type III restriction enzyme, res subunit",Vairimorpha_ceranae
+ABC_tran,PF00005.34,137,KAF5140809.1,-,555,7.4e-35,122.0,5.7,1,2,3.1e-16,3.3e-12,48.7,0.2,2,137,106,218,105,218,0.83,ABC transporter,Vairimorpha_ceranae
+ABC_tran,PF00005.34,137,KAF5140809.1,-,555,7.4e-35,122.0,5.7,2,2,4.3e-22,4.6e-18,67.7,0.1,2,137,368,493,367,493,0.9,ABC transporter,Vairimorpha_ceranae
+ABC_tran_Xtn,PF12848.14,85,KAF5140809.1,-,555,1.9e-25,90.2,1.2,1,1,4.2e-29,4.4e-25,89.1,0.3,1,84,256,338,256,339,0.94,ABC transporter,Vairimorpha_ceranae
+PGI,PF00342.25,486,KAF5140924.1,-,507,3.3e-142,476.1,4.2,1,1,8.7e-147,4.7e-142,475.6,4.2,1,486,31,503,31,503,0.92,Phosphoglucose isomerase,Vairimorpha_ceranae
+TFIIE_alpha,PF02002.24,105,KAF5141357.1,-,288,1.1e-16,62.2,13.4,1,1,2e-21,1.1e-16,62.2,13.4,2,101,10,112,9,116,0.96,TFIIE alpha subunit,Vairimorpha_ceranae
+TFIIS_M,PF07500.21,114,KAF5140704.1,-,166,5.7e-25,89.5,2.1,1,1,2.2e-29,5.7e-25,89.5,2.1,2,113,8,114,7,115,0.95,"Transcription factor S-II (TFIIS), central domain",Vairimorpha_ceranae
+Zn_ribbon_TFIIS,PF01096.24,39,KAF5140704.1,-,166,7.7e-17,62.3,4.7,1,1,7e-21,1.9e-16,61.1,4.7,1,39,127,164,127,164,0.98,Transcription factor S-II (TFIIS),Vairimorpha_ceranae
+Bromodomain,PF00439.31,84,KAF5139630.1,-,368,3e-48,163.2,6.0,1,2,1.8e-28,4.7e-24,85.7,0.5,1,82,16,99,16,101,0.95,Bromodomain,Vairimorpha_ceranae
+Bromodomain,PF00439.31,84,KAF5139630.1,-,368,3e-48,163.2,6.0,2,2,1.9e-26,5e-22,79.2,0.1,1,82,152,236,152,238,0.92,Bromodomain,Vairimorpha_ceranae
+BET,PF17035.12,64,KAF5139630.1,-,368,1.8e-08,35.8,1.4,1,1,2.3e-12,6.3e-08,34.1,1.4,2,62,294,354,293,356,0.92,Bromodomain extra-terminal - transcription regulation,Vairimorpha_ceranae
+Pyr_redox_2,PF07992.22,291,KAF5141082.1,-,308,1.6e-40,140.9,0.1,1,1,1.1e-44,2e-40,140.6,0.1,2,291,4,295,3,295,0.89,Pyridine nucleotide-disulphide oxidoreductase,Vairimorpha_ceranae
+Pyr_redox_3,PF13738.14,304,KAF5141082.1,-,308,1.1e-17,65.8,3.8,1,1,4.2e-21,7.5e-17,63.1,0.1,84,304,65,278,44,278,0.77,Pyridine nucleotide-disulphide oxidoreductase,Vairimorpha_ceranae
+Pyr_redox,PF00070.35,81,KAF5141082.1,-,308,4.9e-10,41.2,0.0,1,1,9.2e-13,1.6e-08,36.4,0.0,3,81,151,223,150,223,0.93,Pyridine nucleotide-disulphide oxidoreductase,Vairimorpha_ceranae
+Gp_dh_C,PF02800.27,165,KAF5141371.1,-,327,1.4e-62,212.0,0.1,1,1,6.9e-67,1.8e-62,211.5,0.1,1,165,145,309,145,309,0.98,"Glyceraldehyde 3-phosphate dehydrogenase, C-terminal domain",Vairimorpha_ceranae
+Gp_dh_N,PF00044.32,101,KAF5141371.1,-,327,1.3e-28,100.7,0.0,1,1,1.2e-32,3.3e-28,99.5,0.0,2,100,4,101,3,102,0.96,"Glyceraldehyde 3-phosphate dehydrogenase, NAD binding domain",Vairimorpha_ceranae
+AAA,PF00004.37,131,KAF5141738.1,-,293,1.8e-12,49.3,0.0,1,1,5.5e-16,2.9e-12,48.7,0.0,1,123,38,137,38,147,0.9,ATPase family associated with various cellular activities (AAA),Vairimorpha_ceranae
+AAA_14,PF13173.14,129,KAF5141738.1,-,293,6.8e-08,34.1,0.0,1,1,2.6e-11,1.4e-07,33.1,0.0,4,111,37,137,34,147,0.79,AAA domain,Vairimorpha_ceranae
+Sigma54_activ_2,PF14532.13,138,KAF5141738.1,-,293,9.8e-08,33.9,0.0,1,1,3.9e-11,2.1e-07,32.9,0.0,23,109,37,125,20,151,0.8,Sigma-54 interaction domain,Vairimorpha_ceranae
+RuvB_N,PF05496.20,159,KAF5141738.1,-,293,3.9e-07,31.5,0.0,1,1,1.1e-10,6.1e-07,30.9,0.0,35,111,37,114,10,130,0.88,Holliday junction DNA helicase RuvB P-loop domain,Vairimorpha_ceranae
+AAA_24,PF13479.14,195,KAF5141738.1,-,293,1.1e-06,30.0,0.0,1,1,3.3e-10,1.8e-06,29.4,0.0,4,81,37,123,34,136,0.87,AAA domain,Vairimorpha_ceranae
+RNA_helicase,PF00910.30,105,KAF5141738.1,-,293,6.1e-05,24.9,0.0,1,1,4.1e-08,0.00022,23.1,0.0,2,83,39,122,38,139,0.81,RNA helicase,Vairimorpha_ceranae
+tRNA-synt_2d,PF01409.26,246,KAF5140634.1,-,474,2.8e-87,293.8,0.1,1,1,2.4e-91,4.3e-87,293.2,0.1,2,244,189,466,188,468,0.98,tRNA synthetases class II core domain (F),Vairimorpha_ceranae
+PheRS_DBD3,PF18553.9,60,KAF5140634.1,-,474,1.2e-09,39.8,0.6,1,1,2.7e-13,4.7e-09,37.9,0.1,1,60,66,115,66,115,0.86,PheRS DNA binding domain 3,Vairimorpha_ceranae
+Myb_DNA-binding,PF00249.39,46,KAF5141699.1,-,192,6.2e-38,130.2,7.3,1,2,2.7e-21,7.1e-17,62.8,2.5,1,46,13,59,13,59,0.98,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-binding,PF00249.39,46,KAF5141699.1,-,192,6.2e-38,130.2,7.3,2,2,1.6e-23,4.1e-19,69.9,0.2,1,44,65,108,65,110,0.96,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-bind_6,PF13921.14,60,KAF5141699.1,-,192,3.2e-30,105.6,9.1,1,2,2.3e-23,6.2e-19,69.4,2.1,1,59,16,75,16,76,0.95,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-bind_6,PF13921.14,60,KAF5141699.1,-,192,3.2e-30,105.6,9.1,2,2,2.1e-16,5.6e-12,47.1,0.7,1,50,68,117,68,128,0.92,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Thioredoxin,PF00085.27,103,KAF5141501.1,-,148,7e-09,37.1,0.2,1,1,4.1e-13,1.1e-08,36.5,0.2,17,90,45,117,27,125,0.9,Thioredoxin,Vairimorpha_ceranae
+Phosducin,PF02114.23,265,KAF5141501.1,-,148,6.6e-09,36.7,1.7,1,1,7.5e-13,2e-08,35.1,1.7,99,216,12,117,4,137,0.86,Phosducin,Vairimorpha_ceranae
+tRNA-synt_1,PF00133.29,414,KAF5141598.1,-,1046,4e-139,465.5,0.0,1,1,3.9e-141,6.9e-137,458.1,0.0,1,412,15,652,15,654,0.94,"tRNA synthetases class I (I, L, M and V)",Vairimorpha_ceranae
+Anticodon_1,PF08264.21,147,KAF5141598.1,-,1046,2.4e-25,90.7,1.7,1,1,4.7e-29,8.4e-25,88.9,0.5,1,145,694,835,694,838,0.87,Anticodon-binding domain of tRNA ligase,Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5141598.1,-,1046,9.6e-14,52.5,5.1,1,1,2.3e-09,4.2e-05,24.0,0.2,8,134,46,191,44,199,0.77,tRNA synthetases class I (M),Vairimorpha_ceranae
+Med31,PF05669.19,95,KAF5140632.1,-,99,6.5e-28,98.1,6.7,1,1,1.3e-32,7.1e-28,98.0,6.7,3,93,5,95,3,97,0.97,SOH1,Vairimorpha_ceranae
+DEAD,PF00270.37,167,KAF5140225.1,-,1329,4.6e-25,89.8,0.0,1,1,1.5e-28,1.6e-24,88.0,0.0,4,161,523,676,520,680,0.84,DEAD/DEAH box helicase,Vairimorpha_ceranae
+DUF22996,PF48613.1,93,KAF5140225.1,-,1329,1.9e-23,84.0,5.8,1,1,1.8e-27,1.9e-23,84.0,5.8,1,90,726,815,726,818,0.98,Domain of unknown function (DUF22996),Vairimorpha_ceranae
+ResIII,PF04851.23,164,KAF5140225.1,-,1329,2.7e-15,58.2,0.0,1,1,2.5e-19,2.7e-15,58.2,0.0,19,162,529,675,511,677,0.76,"Type III restriction enzyme, res subunit",Vairimorpha_ceranae
+DUF22997,PF48614.1,164,KAF5140225.1,-,1329,1.7e-12,49.3,4.3,1,1,1.5e-16,1.7e-12,49.3,4.3,19,114,9,101,2,127,0.89,Domain of unknown function (DUF22997),Vairimorpha_ceranae
+Helicase_C,PF00271.39,110,KAF5140225.1,-,1329,1.9e-10,42.4,0.6,1,1,6.1e-13,6.5e-09,37.5,0.0,41,110,966,1036,940,1036,0.89,Helicase conserved C-terminal domain,Vairimorpha_ceranae
+Rad52_Rad22,PF04098.23,153,KAF5140502.1,-,199,7.2e-59,199.6,1.2,1,1,1.7e-63,8.9e-59,199.3,1.2,4,150,14,158,11,161,0.97,Rad52/22 family double-strand break repair protein,Vairimorpha_ceranae
+YEATS,PF03366.24,80,KAF5140243.1,-,146,1.4e-16,61.7,0.7,1,1,9.1e-21,2.4e-16,60.9,0.7,2,79,25,95,24,96,0.92,YEATS family,Vairimorpha_ceranae
+pYEATS,PF20305.6,73,KAF5140243.1,-,146,1.1e-08,36.3,0.1,1,1,9.5e-13,2.5e-08,35.2,0.1,2,72,28,92,27,93,0.86,prokaryotic YEATS domain,Vairimorpha_ceranae
+MTS,PF05175.21,169,KAF5141564.1,-,166,2.6e-05,25.4,0.1,1,1,1.6e-09,8.7e-05,23.7,0.1,11,108,4,92,1,100,0.86,Methyltransferase small domain,Vairimorpha_ceranae
+AMG1_III,PF21404.5,140,KAF5141484.1,-,518,6.7e-28,98.8,0.3,1,1,1.1e-31,1.5e-27,97.7,0.3,1,137,287,412,287,415,0.93,"Phosphoacetylglucosamine mutase AMG1, domain III",Vairimorpha_ceranae
+PGM_PMM_I,PF02878.24,138,KAF5141484.1,-,518,5.3e-19,69.8,0.1,1,2,1.3e-11,1.8e-07,32.5,0.0,93,122,55,84,42,95,0.87,"Phosphoglucomutase/phosphomannomutase, alpha/beta/alpha domain I",Vairimorpha_ceranae
+PGM_PMM_I,PF02878.24,138,KAF5141484.1,-,518,5.3e-19,69.8,0.1,2,2,4.3e-12,5.7e-08,34.1,0.0,40,92,122,174,107,185,0.9,"Phosphoglucomutase/phosphomannomutase, alpha/beta/alpha domain I",Vairimorpha_ceranae
+PGM_PMM_IV,PF00408.28,69,KAF5141484.1,-,518,2.5e-07,32.1,0.1,1,1,5.6e-11,7.5e-07,30.6,0.1,29,67,459,497,429,499,0.77,"Phosphoglucomutase/phosphomannomutase, C-terminal domain",Vairimorpha_ceranae
+AMG1_II,PF21405.3,118,KAF5141484.1,-,518,5.5e-07,31.7,0.2,1,1,3.2e-10,4.3e-06,28.8,0.2,38,117,205,274,181,275,0.7,"Phosphoacetylglucosamine mutase AMG1, domain II",Vairimorpha_ceranae
+MOZ_SAS,PF01853.27,212,KAF5141185.1,-,369,1.8e-82,277.5,1.9,1,1,1.9e-86,3.4e-82,276.6,1.9,1,197,163,356,163,367,0.94,MOZ/SAS family,Vairimorpha_ceranae
+zf-MYST,PF17772.9,55,KAF5141185.1,-,369,3.2e-20,73.1,7.7,1,1,1.8e-24,3.2e-20,73.1,7.7,1,55,105,159,105,159,0.99,MYST family zinc finger domain,Vairimorpha_ceranae
+Tudor-knot,PF11717.15,55,KAF5141185.1,-,369,6.5e-16,59.5,1.3,1,1,6.2e-20,1.1e-15,58.7,0.1,1,50,6,56,6,60,0.95,RNA binding activity-knot of a chromodomain,Vairimorpha_ceranae
+SRP54,PF00448.29,196,KAF5141149.1,-,408,1.7e-47,163.2,0.1,1,1,1.3e-51,3.4e-47,162.1,0.1,3,195,202,407,200,408,0.93,"SRP54-type protein, GTPase domain",Vairimorpha_ceranae
+Glycolytic,PF00274.27,349,KAF5140988.1,-,334,1.7e-98,331.2,0.0,1,1,3.6e-103,1.9e-98,331.0,0.0,2,328,11,334,10,334,0.99,Fructose-bisphosphate aldolase class-I,Vairimorpha_ceranae
+Evr1_Alr,PF04777.20,93,KAF5140069.1,-,169,3.5e-32,112.1,0.3,1,1,1.1e-36,5.8e-32,111.4,0.3,1,92,71,162,71,163,0.98,Erv1 / Alr family,Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5140170.1,-,560,1.4e-129,433.9,6.0,1,1,9.4e-134,1.7e-129,433.6,6.0,2,391,10,413,9,413,0.94,tRNA synthetases class I (M),Vairimorpha_ceranae
+Anticodon_3,PF19303.7,152,KAF5140170.1,-,560,2.3e-06,29.0,0.0,1,1,3.2e-10,5.6e-06,27.8,0.0,9,125,431,540,426,557,0.8,Anticodon binding domain of methionyl tRNA ligase,Vairimorpha_ceranae
+Enolase_C,PF00113.29,296,KAF5141768.1,-,413,2e-86,291.5,0.0,1,1,9.2e-91,2.4e-86,291.2,0.0,3,281,144,411,142,413,0.96,"Enolase, C-terminal TIM barrel domain",Vairimorpha_ceranae
+Enolase_N,PF03952.23,131,KAF5141768.1,-,413,1.6e-32,114.0,0.0,1,1,1.1e-36,2.8e-32,113.2,0.0,5,131,9,135,6,135,0.95,"Enolase, N-terminal domain",Vairimorpha_ceranae
+Sec6,PF06046.21,537,KAF5140635.1,-,691,1e-76,260.1,21.0,1,1,2e-81,1e-76,260.1,21.0,3,536,163,659,155,660,0.87,Exocyst complex component Sec6,Vairimorpha_ceranae
+tRNA-synt_1e,PF01406.26,301,KAF5140098.1,-,467,1.5e-105,354.4,4.3,1,1,9e-110,2.4e-105,353.8,4.3,2,300,15,306,14,307,0.95,tRNA synthetases class I (C) catalytic domain,Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5140098.1,-,467,4e-11,43.8,5.5,1,2,3.3e-09,8.9e-05,23.0,0.9,12,125,34,147,25,156,0.89,tRNA synthetases class I (M),Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5140098.1,-,467,4e-11,43.8,5.5,2,2,2.9e-09,7.8e-05,23.1,0.3,313,377,245,308,225,324,0.8,tRNA synthetases class I (M),Vairimorpha_ceranae
+ER_lumen_recept,PF00810.25,143,KAF5140789.1,-,227,1.1e-44,154.3,11.3,1,1,4e-49,1.1e-44,154.3,11.3,1,142,34,183,34,184,0.98,ER lumen protein retaining receptor,Vairimorpha_ceranae
+CBFD_NFYB_HMF,PF00808.31,65,KAF5141576.1,-,150,2.7e-13,51.5,1.1,1,1,8.2e-18,4.4e-13,50.8,1.1,2,65,11,75,10,75,0.98,Histone-like transcription factor (CBF/NF-Y) and archaeal histone,Vairimorpha_ceranae
+Aminotran_1_2,PF00155.28,361,KAF5140051.1,-,469,9.3e-45,154.9,0.0,1,1,2.1e-49,1.1e-44,154.7,0.0,3,360,100,454,98,455,0.89,Aminotransferase class I and II,Vairimorpha_ceranae
+CTP_transf_like,PF01467.33,133,KAF5140182.1,-,291,9.5e-27,95.3,0.1,1,1,3.1e-31,1.7e-26,94.5,0.1,1,132,71,198,71,199,0.98,Cytidylyltransferase-like,Vairimorpha_ceranae
+Pkinase,PF00069.32,262,KAF5140925.1,-,666,1e-51,177.4,0.1,1,1,1.3e-55,2.2e-51,176.3,0.1,6,262,59,309,54,309,0.91,Protein kinase domain,Vairimorpha_ceranae
+DUF28218,PF54205.1,63,KAF5140925.1,-,666,2.2e-45,153.6,4.1,1,2,9.5e-32,1.7e-27,96.3,0.5,1,63,511,573,511,573,0.99,Domain of unknown function (DUF28218),Vairimorpha_ceranae
+DUF28218,PF54205.1,63,KAF5140925.1,-,666,2.2e-45,153.6,4.1,2,2,9.2e-20,1.6e-15,58.0,0.2,5,61,604,659,601,661,0.86,Domain of unknown function (DUF28218),Vairimorpha_ceranae
+PK_Tyr_Ser-Thr,PF07714.24,258,KAF5140925.1,-,666,7.2e-38,131.9,0.0,1,1,7.3e-42,1.3e-37,131.1,0.0,6,243,59,293,55,304,0.89,Protein tyrosine and serine/threonine kinase,Vairimorpha_ceranae
+dCMP_cyt_deam_1,PF00383.30,102,KAF5140599.1,-,145,8.8e-18,65.6,1.0,1,1,4.4e-22,1.2e-17,65.2,0.7,5,94,3,87,1,94,0.89,Cytidine and deoxycytidylate deaminase zinc-binding region,Vairimorpha_ceranae
+MafB19-deam,PF14437.14,144,KAF5140599.1,-,145,5.5e-16,60.2,0.7,1,1,2.5e-20,6.7e-16,60.0,0.7,5,142,4,130,1,132,0.8,MafB19-like deaminase,Vairimorpha_ceranae
+Ras,PF00071.30,162,KAF5139932.1,-,207,1.4e-38,133.6,0.1,1,1,1.3e-42,1.7e-38,133.3,0.1,2,159,12,181,11,184,0.97,Ras family,Vairimorpha_ceranae
+Roc,PF08477.20,119,KAF5139932.1,-,207,3.5e-18,67.5,0.0,1,1,4.3e-22,5.7e-18,66.8,0.0,2,119,12,124,11,124,0.86,"Ras of Complex, Roc, domain of DAPkinase",Vairimorpha_ceranae
+Arf,PF00025.28,174,KAF5139932.1,-,207,2e-07,32.2,0.0,1,1,1.9e-11,2.5e-07,31.9,0.0,15,145,10,143,2,182,0.75,ADP-ribosylation factor family,Vairimorpha_ceranae
+MMR_HSR1,PF01926.31,113,KAF5139932.1,-,207,0.0001,23.9,0.0,1,1,1.1e-08,0.00015,23.3,0.0,3,110,13,119,11,122,0.7,50S ribosome-binding GTPase,Vairimorpha_ceranae
+Glycos_transf_2,PF00535.33,168,KAF5140836.1,-,227,1.2e-25,91.9,0.0,1,1,4.1e-30,2.2e-25,91.1,0.0,2,166,4,164,3,166,0.95,Glycosyl transferase family 2,Vairimorpha_ceranae
+TB2_DP1_HVA22,PF03134.26,77,KAF5140597.1,-,171,1.2e-15,58.7,1.0,1,1,2.3e-20,1.2e-15,58.7,1.0,1,76,58,135,58,136,0.89,"TB2/DP1, HVA22 family",Vairimorpha_ceranae
+HlyIII,PF03006.28,223,KAF5139547.1,-,142,3.9e-19,70.8,11.6,1,1,8.4e-24,4.5e-19,70.6,11.6,4,147,4,139,1,141,0.9,Haemolysin-III related,Vairimorpha_ceranae
+Pho88,PF10032.16,184,KAF5141693.1,-,181,5.8e-29,102.2,0.5,1,1,1.3e-33,6.7e-29,102.0,0.5,4,173,10,178,8,181,0.91,Phosphate transport (Pho88),Vairimorpha_ceranae
+tRNA-synt_1,PF00133.29,414,KAF5139734.1,-,884,1.3e-26,94.8,0.0,1,1,2.1e-30,3.8e-26,93.3,0.0,20,412,28,604,16,606,0.85,"tRNA synthetases class I (I, L, M and V)",Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5139734.1,-,884,3.1e-21,77.1,0.2,1,2,4.9e-13,8.8e-09,36.1,0.0,1,62,33,94,33,113,0.91,tRNA synthetases class I (M),Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5139734.1,-,884,3.1e-21,77.1,0.2,2,2,1.3e-13,2.3e-09,38.1,0.0,285,370,522,609,500,614,0.88,tRNA synthetases class I (M),Vairimorpha_ceranae
+tRNA-synt_1e,PF01406.26,301,KAF5139734.1,-,884,2.5e-10,41.7,2.3,1,1,8.9e-13,1.6e-08,35.8,0.1,207,281,519,594,510,612,0.87,tRNA synthetases class I (C) catalytic domain,Vairimorpha_ceranae
+Cpn60_TCP1,PF00118.31,490,KAF5139969.1,-,484,2.8e-106,357.6,4.9,1,1,6.5e-111,3.5e-106,357.3,4.9,3,487,22,481,20,483,0.93,TCP-1/cpn60 chaperonin family,Vairimorpha_ceranae
+Zn_ribbon_TFIIS,PF01096.24,39,KAF5141316.1,-,99,2.4e-14,54.4,2.0,1,1,4.5e-19,2.4e-14,54.4,2.0,2,37,60,94,59,96,0.96,Transcription factor S-II (TFIIS),Vairimorpha_ceranae
+Helicase_C,PF00271.39,110,KAF5141617.1,-,722,4.1e-13,51.0,1.0,1,1,6.3e-16,6.8e-12,47.1,0.4,3,110,309,436,307,436,0.9,Helicase conserved C-terminal domain,Vairimorpha_ceranae
+OB_NTP_bind,PF07717.23,83,KAF5141617.1,-,722,2.9e-12,48.1,0.3,1,1,8e-16,8.5e-12,46.6,0.3,5,80,645,714,641,717,0.87,Oligonucleotide/oligosaccharide-binding (OB)-fold,Vairimorpha_ceranae
+DEAD,PF00270.37,167,KAF5141617.1,-,722,3.2e-12,48.0,0.2,1,1,3e-16,3.2e-12,48.0,0.2,8,162,126,271,121,276,0.82,DEAD/DEAH box helicase,Vairimorpha_ceranae
+WHD_HA2,PF04408.31,29,KAF5141617.1,-,722,3.5e-07,31.6,0.0,1,1,6.2e-11,6.6e-07,30.7,0.0,1,29,497,525,497,525,0.98,"Helicase associated domain (HA2), winged-helix",Vairimorpha_ceranae
+HA2_C,PF21010.4,77,KAF5141617.1,-,722,2.9e-05,26.0,0.0,1,1,1.5e-08,0.00016,23.6,0.0,1,77,526,589,526,589,0.77,"Helicase associated domain (HA2), ratchet-like",Vairimorpha_ceranae
+zf-RING_2,PF13639.14,44,KAF5140717.1,-,246,6.9e-13,50.1,10.8,1,1,5.2e-17,6.9e-13,50.1,10.8,2,44,187,229,186,229,0.98,Ring finger domain,Vairimorpha_ceranae
+zf-RING_11,PF17123.13,29,KAF5140717.1,-,246,7.3e-08,33.5,9.0,1,1,1.5e-11,2e-07,32.0,9.0,2,29,188,215,187,215,0.99,RING-like zinc finger,Vairimorpha_ceranae
+zf-C3HC4_2,PF13923.14,40,KAF5140717.1,-,246,1.3e-07,32.8,10.5,1,1,2.4e-11,3.2e-07,31.5,10.5,2,40,188,228,187,228,0.96,"Zinc finger, C3HC4 type (RING finger)",Vairimorpha_ceranae
+zf-C3HC4,PF00097.32,40,KAF5140717.1,-,246,1.5e-05,26.3,10.9,1,1,1.1e-09,1.5e-05,26.3,10.9,1,40,188,228,188,228,0.92,"Zinc finger, C3HC4 type (RING finger)",Vairimorpha_ceranae
+RIO1,PF01163.29,187,KAF5141819.1,-,281,4.6e-35,122.5,1.0,1,1,2.6e-39,6.8e-35,121.9,1.0,9,180,107,264,100,271,0.9,RIO domain,Vairimorpha_ceranae
+Rio2_N,PF09202.19,82,KAF5141819.1,-,281,5.2e-08,34.6,0.2,1,1,4.1e-12,1.1e-07,33.6,0.2,2,82,9,84,8,84,0.93,"Rio2, N-terminal",Vairimorpha_ceranae
+Rotamase,PF00639.29,96,KAF5140231.1,-,138,2.9e-18,68.1,0.0,1,1,1.5e-22,4e-18,67.6,0.0,1,94,36,137,36,138,0.91,PPIC-type PPIASE domain,Vairimorpha_ceranae
+Rotamase_3,PF13616.14,115,KAF5140231.1,-,138,1.8e-14,55.7,0.0,1,1,1e-18,2.8e-14,55.1,0.0,12,109,28,135,17,136,0.85,PPIC-type PPIASE domain,Vairimorpha_ceranae
+RRP40_S1,PF21262.5,83,KAF5141810.1,-,205,6.9e-14,53.0,0.0,1,1,7.3e-18,1.9e-13,51.6,0.0,1,81,56,134,56,135,0.9,"Exosome complex component RRP40, S1 domain",Vairimorpha_ceranae
+KH_6,PF15985.13,47,KAF5141810.1,-,205,1.5e-06,29.9,0.2,1,1,1.4e-10,3.8e-06,28.6,0.2,1,42,134,175,134,179,0.92,KH domain,Vairimorpha_ceranae
+CTP_transf_1,PF01148.26,264,KAF5140455.1,-,387,9e-50,171.5,21.3,1,1,2.1e-54,1.1e-49,171.2,21.3,2,263,54,350,53,351,0.81,Cytidylyltransferase family,Vairimorpha_ceranae
+HMG_CoA_synt_N,PF01154.23,174,KAF5141169.1,-,377,9.5e-46,157.4,0.6,1,1,8.7e-50,1.5e-45,156.7,0.6,3,172,5,172,3,174,0.98,Hydroxymethylglutaryl-coenzyme A synthase N terminal,Vairimorpha_ceranae
+HMG_CoA_synt_C,PF08540.17,280,KAF5141169.1,-,377,1.5e-19,72.3,3.2,1,1,3e-18,5.3e-14,54.0,0.0,141,244,256,349,250,371,0.84,Hydroxymethylglutaryl-coenzyme A synthase C terminal,Vairimorpha_ceranae
+ACP_syn_III_C,PF08541.17,90,KAF5141169.1,-,377,2.3e-07,32.4,0.0,1,1,2.3e-11,4.1e-07,31.6,0.0,11,82,232,306,226,313,0.9,3-Oxoacyl-[acyl-carrier-protein (ACP)] synthase III C terminal,Vairimorpha_ceranae
+RPN1_RPN2_N,PF17781.9,301,KAF5140700.1,-,797,2.3e-31,110.9,8.7,1,1,2.4e-35,4.3e-31,110.1,8.7,5,282,10,266,6,278,0.87,RPN1 N-terminal domain,Vairimorpha_ceranae
+RPN1_C,PF18051.8,54,KAF5140700.1,-,797,4.1e-08,34.7,0.1,1,1,5e-12,8.9e-08,33.6,0.1,1,49,751,796,751,797,0.89,26S proteasome non-ATPase regulatory subunit RPN1 C-terminal,Vairimorpha_ceranae
+Pkinase,PF00069.32,262,KAF5140152.1,-,295,1.9e-63,215.8,0.1,1,1,1.2e-67,2.2e-63,215.6,0.1,1,262,2,278,2,278,0.93,Protein kinase domain,Vairimorpha_ceranae
+PK_Tyr_Ser-Thr,PF07714.24,258,KAF5140152.1,-,295,2e-30,107.5,0.0,1,1,1.5e-34,2.6e-30,107.1,0.0,4,199,5,191,2,209,0.9,Protein tyrosine and serine/threonine kinase,Vairimorpha_ceranae
+WD40_CDC20-Fz,PF24807.3,292,KAF5140234.1,-,344,2.5e-73,248.5,8.7,1,1,2.2e-77,2.9e-73,248.3,8.7,5,292,46,331,42,331,0.94,CDC20/Fizzy WD40 domain,Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5140234.1,-,344,1.7e-23,83.5,5.9,1,3,8.8e-08,0.0012,20.9,0.0,2,39,159,196,158,196,0.92,"WD domain, G-beta repeat",Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5140234.1,-,344,1.7e-23,83.5,5.9,2,3,3.6e-09,4.7e-05,25.3,0.1,3,39,203,242,201,242,0.87,"WD domain, G-beta repeat",Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5140234.1,-,344,1.7e-23,83.5,5.9,3,3,3.8e-10,5e-06,28.3,0.1,2,38,295,331,294,332,0.92,"WD domain, G-beta repeat",Vairimorpha_ceranae
+EIF3I,PF24805.3,324,KAF5141147.1,-,325,9.8e-73,246.6,5.3,1,1,9.2e-77,1.2e-72,246.3,5.3,4,320,11,318,10,322,0.95,EIF3I,Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5141147.1,-,325,2.2e-19,70.5,16.5,1,3,7.3e-08,0.00098,21.1,0.1,7,37,13,43,9,44,0.91,"WD domain, G-beta repeat",Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5141147.1,-,325,2.2e-19,70.5,16.5,2,3,2.2e-09,2.9e-05,25.9,0.4,1,39,48,86,48,86,0.96,"WD domain, G-beta repeat",Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5141147.1,-,325,2.2e-19,70.5,16.5,3,3,3.7e-05,0.49,12.6,0.1,3,37,275,309,273,310,0.86,"WD domain, G-beta repeat",Vairimorpha_ceranae
+Forkhead,PF00250.26,88,KAF5141511.1,-,198,3.3e-34,118.4,0.2,1,1,1.3e-38,6.7e-34,117.4,0.2,1,82,36,116,36,120,0.97,Forkhead domain,Vairimorpha_ceranae
+CBFD_NFYB_HMF,PF00808.31,65,KAF5141675.1,-,92,1e-11,46.4,0.0,1,1,2.3e-16,1.2e-11,46.2,0.0,3,65,12,74,10,74,0.98,Histone-like transcription factor (CBF/NF-Y) and archaeal histone,Vairimorpha_ceranae
+GTP_EFTU,PF00009.34,188,KAF5140806.1,-,418,1.5e-41,143.6,0.0,1,1,1.3e-45,2.3e-41,143.0,0.0,1,180,11,209,11,239,0.91,Elongation factor Tu GTP binding domain,Vairimorpha_ceranae
+GTP_EFTU_D3,PF03143.25,103,KAF5140806.1,-,418,3e-12,48.4,0.6,1,1,4.8e-16,8.5e-12,46.9,0.1,3,102,322,417,320,418,0.93,Elongation factor Tu C-terminal domain,Vairimorpha_ceranae
+GTP-eEF1A_C,PF22594.4,101,KAF5140806.1,-,418,8.2e-09,37.3,0.4,1,1,2.4e-12,4.3e-08,35.0,0.2,2,100,327,414,326,415,0.91,GTP-eEF1A C-terminal domain-like,Vairimorpha_ceranae
+tRNA-synt_1,PF00133.29,414,KAF5140581.1,-,879,6e-131,438.5,3.2,1,1,3.4e-135,6e-131,438.5,3.2,2,414,52,659,51,659,0.95,"tRNA synthetases class I (I, L, M and V)",Vairimorpha_ceranae
+Anticodon_1,PF08264.21,147,KAF5140581.1,-,879,1.1e-21,78.9,4.5,1,1,1.4e-25,2.4e-21,77.7,4.5,3,144,713,840,712,843,0.81,Anticodon-binding domain of tRNA ligase,Vairimorpha_ceranae
+tRNA-synt_1g,PF09334.18,391,KAF5140581.1,-,879,1.9e-16,61.3,3.4,1,1,4.3e-14,7.6e-10,39.6,0.0,8,135,78,220,71,224,0.76,tRNA synthetases class I (M),Vairimorpha_ceranae
+Proteasome,PF00227.32,189,KAF5139831.1,-,282,9.5e-27,95.4,0.0,1,1,2.2e-31,1.2e-26,95.1,0.0,3,189,82,267,80,267,0.94,Proteasome subunit,Vairimorpha_ceranae
+Pkinase,PF00069.32,262,KAF5140130.1,-,552,3e-73,248.0,0.9,1,1,2.2e-77,3e-73,248.0,0.9,1,262,38,291,38,291,0.94,Protein kinase domain,Vairimorpha_ceranae
+PK_Tyr_Ser-Thr,PF07714.24,258,KAF5140130.1,-,552,2.4e-35,123.6,0.0,1,1,2.7e-39,3.6e-35,123.0,0.0,2,256,39,287,38,288,0.89,Protein tyrosine and serine/threonine kinase,Vairimorpha_ceranae
+ABC1,PF03109.23,245,KAF5140130.1,-,552,4.3e-08,34.1,1.1,1,1,2.2e-11,2.9e-07,31.4,0.2,141,222,109,191,91,200,0.87,ABC1 atypical kinase-like domain,Vairimorpha_ceranae
+Kinase-like,PF14531.13,289,KAF5140130.1,-,552,2.4e-06,28.6,0.0,1,1,3e-10,4e-06,27.8,0.0,144,286,137,276,116,279,0.81,Kinase-like,Vairimorpha_ceranae
+HMG-CoA_red,PF00368.25,369,KAF5139822.1,-,392,1.3e-98,332.0,0.0,1,1,2.7e-103,1.4e-98,331.8,0.0,4,369,15,390,8,390,0.94,Hydroxymethylglutaryl-coenzyme A reductase,Vairimorpha_ceranae
+Ribosomal_L7Ae,PF01248.32,95,KAF5141647.1,-,103,1.4e-13,51.8,0.2,1,1,2.9e-18,1.5e-13,51.7,0.2,11,70,22,81,12,94,0.92,Ribosomal protein L7Ae/L30e/S12e/Gadd45 family,Vairimorpha_ceranae
+XPG_I,PF00867.24,88,KAF5140145.1,-,347,2e-28,100.1,0.0,1,1,2.3e-32,6.3e-28,98.5,0.0,1,88,148,232,148,232,0.96,XPG I-region,Vairimorpha_ceranae
+XPG_N,PF00752.24,101,KAF5140145.1,-,347,5.1e-26,92.6,0.0,1,1,5.1e-30,1.4e-25,91.2,0.0,1,100,1,105,1,106,0.92,XPG N-terminal domain,Vairimorpha_ceranae
+EF-hand_7,PF13499.14,67,KAF5140015.1,-,200,1.8e-15,58.5,5.3,1,1,1.7e-15,3e-11,45.0,3.6,2,67,99,161,98,161,0.97,EF-hand domain pair,Vairimorpha_ceranae
+DUF2415,PF10313.16,43,KAF5140548.1,-,323,1.7e-07,32.6,0.0,1,1,1.4e-11,3.6e-07,31.5,0.0,1,42,240,279,240,280,0.91,Uncharacterised protein domain (DUF2415),Vairimorpha_ceranae
+Sec1,PF00995.30,576,KAF5141053.1,-,515,8e-77,261.2,19.3,1,1,1.9e-81,1e-76,260.9,19.3,1,576,22,508,22,508,0.78,Sec1 family,Vairimorpha_ceranae
+Prenyltrans,PF00432.29,302,KAF5141307.1,-,321,4.9e-75,254.3,0.3,1,1,1.1e-79,5.6e-75,254.1,0.3,1,302,9,321,9,321,0.94,Prenyltransferase alpha-alpha toroid domain,Vairimorpha_ceranae
+Kinesin,PF00225.30,327,KAF5139785.1,-,849,2.6e-83,281.3,4.7,1,1,9.8e-88,2.6e-83,281.3,4.7,23,327,19,298,1,298,0.91,Kinesin motor domain,Vairimorpha_ceranae
+Microtub_bd,PF16796.13,153,KAF5139785.1,-,849,1.2e-15,59.3,0.9,1,1,4.3e-20,1.2e-15,59.3,0.9,39,153,20,128,2,128,0.74,Microtubule binding,Vairimorpha_ceranae
+VTC,PF09359.17,240,KAF5140803.1,-,578,9.5e-72,242.9,4.3,1,1,3.6e-76,9.5e-72,242.9,4.3,2,240,153,403,152,403,0.95,VTC domain,Vairimorpha_ceranae
+DUF202,PF02656.22,68,KAF5140803.1,-,578,3.1e-13,51.5,5.7,1,1,2.2e-17,5.9e-13,50.6,5.7,1,66,476,536,476,538,0.91,Domain of unknown function (DUF202),Vairimorpha_ceranae
+HIT,PF01230.30,98,KAF5141034.1,-,127,7.3e-18,66.5,0.3,1,1,5.5e-22,9.7e-18,66.1,0.3,4,95,12,97,10,100,0.93,HIT domain,Vairimorpha_ceranae
+DcpS_C,PF11969.15,114,KAF5141034.1,-,127,4.5e-11,44.7,3.8,1,1,3.9e-15,7e-11,44.1,3.8,1,106,2,101,2,108,0.81,Scavenger mRNA decapping enzyme C-term binding,Vairimorpha_ceranae
+CwfJ_C_1,PF04677.21,122,KAF5141034.1,-,127,1.2e-05,26.7,3.2,1,1,8.1e-10,1.4e-05,26.4,3.2,13,114,2,102,1,109,0.85,Protein similar to CwfJ C-terminal,Vairimorpha_ceranae
+Homeodomain,PF00046.37,57,KAF5141081.1,-,112,6.9e-11,43.3,0.2,1,1,2.4e-15,1.3e-10,42.4,0.1,3,55,29,81,28,83,0.94,Homeodomain,Vairimorpha_ceranae
+Homeodomain,PF00046.37,57,KAF5140314.1,-,116,1.1e-09,39.5,0.1,1,1,3.2e-14,1.7e-09,38.8,0.1,7,57,33,83,28,83,0.94,Homeodomain,Vairimorpha_ceranae
+NIF,PF03031.26,160,KAF5141427.1,-,197,2.6e-27,97.0,2.4,1,1,7.1e-32,3.8e-27,96.5,2.4,2,135,61,190,60,196,0.86,NLI interacting factor-like phosphatase,Vairimorpha_ceranae
+MIF4G,PF02854.26,203,KAF5139740.1,-,601,1.8e-15,58.8,10.5,1,1,3.3e-20,1.8e-15,58.8,10.5,8,202,216,433,212,433,0.98,MIF4G domain,Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5141309.1,-,326,5.2e-12,47.2,3.9,1,3,1.7e-07,0.0091,18.0,0.0,5,38,17,49,13,50,0.83,"WD domain, G-beta repeat",Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5141309.1,-,326,5.2e-12,47.2,3.9,2,3,1.4e-06,0.072,15.2,0.1,7,35,80,107,72,110,0.81,"WD domain, G-beta repeat",Vairimorpha_ceranae
+WD40,PF00400.40,39,KAF5141309.1,-,326,5.2e-12,47.2,3.9,3,3,9.7e-06,0.52,12.5,0.1,2,37,159,194,158,194,0.9,"WD domain, G-beta repeat",Vairimorpha_ceranae
+Zn_ribbon_15,PF17032.12,73,KAF5139657.1,-,116,1.7e-16,62.2,17.7,1,1,3.2e-21,1.7e-16,62.2,17.7,1,73,31,103,31,103,0.99,zinc-ribbon family,Vairimorpha_ceranae
+Cnd1,PF12717.15,162,KAF5139581.1,-,739,7.7e-14,53.6,20.2,1,1,4.4e-17,1.2e-12,49.7,1.0,2,106,569,674,568,728,0.88,non-SMC mitotic condensation complex subunit 1,Vairimorpha_ceranae
+DHHC,PF01529.26,133,KAF5140483.1,-,246,1.4e-27,97.9,14.4,1,1,2.6e-32,1.4e-27,97.9,14.4,4,130,74,191,71,194,0.95,DHHC palmitoyltransferase,Vairimorpha_ceranae
+Hydrolase_4,PF12146.17,239,KAF5139677.1,-,215,1.8e-07,32.3,0.0,1,1,8.3e-11,4.4e-06,27.7,0.0,5,126,30,144,26,162,0.83,"Serine aminopeptidase, S33",Vairimorpha_ceranae
+zf-U1,PF06220.19,38,KAF5141133.1,-,124,5.8e-09,37.1,3.2,1,1,2e-13,1.1e-08,36.3,3.2,1,38,1,38,1,38,0.97,U1 zinc finger,Vairimorpha_ceranae
+Acyltransferase,PF01553.27,132,KAF5141239.1,-,327,7e-18,66.2,0.0,1,1,1.9e-22,1e-17,65.7,0.0,11,105,59,155,50,211,0.86,Acyltransferase,Vairimorpha_ceranae
+DnaJ,PF00226.38,63,KAF5141739.1,-,145,6.9e-08,34.0,2.3,1,1,2.6e-12,6.9e-08,34.0,2.3,2,62,7,66,6,66,0.84,DnaJ domain,Vairimorpha_ceranae
+HSCB_C,PF07743.20,74,KAF5141739.1,-,145,7.2e-05,24.6,7.8,1,1,1.5e-08,0.0004,22.2,3.9,2,43,77,116,76,137,0.93,HSCB C-terminal oligomerisation domain,Vairimorpha_ceranae
+cNMP_binding,PF00027.37,89,KAF5141291.1,-,313,7.3e-16,59.4,0.2,1,1,9.7e-20,5.2e-15,56.7,0.0,3,85,133,210,131,212,0.92,Cyclic nucleotide-binding domain,Vairimorpha_ceranae
+Hydrolase,PF00702.34,191,KAF5141434.1,-,236,2.8e-09,39.1,0.1,1,1,1.9e-12,1e-07,34.1,0.1,4,189,33,205,31,207,0.67,haloacid dehalogenase-like hydrolase,Vairimorpha_ceranae
+HTH_DNAJC9,PF23302.3,69,KAF5141407.1,-,188,3.3e-22,80.0,11.1,1,1,2.7e-26,7.2e-22,78.9,11.1,1,68,71,138,71,139,0.96,DNAJC9 HTH domain,Vairimorpha_ceranae
+DnaJ,PF00226.38,63,KAF5141407.1,-,188,4.8e-08,34.5,0.9,1,1,1.8e-12,4.8e-08,34.5,0.9,1,55,5,56,5,62,0.85,DnaJ domain,Vairimorpha_ceranae
+UQ_con,PF00179.32,140,KAF5139922.1,-,142,3.1e-25,89.9,0.3,1,1,6.2e-30,3.3e-25,89.8,0.3,33,138,37,140,9,142,0.85,Ubiquitin-conjugating enzyme,Vairimorpha_ceranae
+SF3B2_M,PF04037.20,127,KAF5141677.1,-,261,5.9e-30,105.5,0.7,1,1,2.2e-34,5.9e-30,105.5,0.7,2,126,43,162,42,163,0.97,Splicing factor 3B subunit 2 central domain,Vairimorpha_ceranae
+PSP,PF04046.23,46,KAF5141677.1,-,261,4.7e-22,79.0,1.4,1,1,3.4e-26,9.1e-22,78.0,1.4,2,46,171,215,170,215,0.98,PSP,Vairimorpha_ceranae
+NTF2,PF02136.27,116,KAF5140306.1,-,197,1.4e-08,36.7,0.5,1,1,4.2e-13,2.2e-08,36.0,0.5,3,108,10,114,9,119,0.87,Nuclear transport factor 2 (NTF2) domain,Vairimorpha_ceranae
+Syja_N,PF02383.25,302,KAF5141630.1,-,483,2e-49,170.2,5.4,1,1,3.7e-54,2e-49,170.2,5.4,2,284,34,281,33,313,0.83,SacI homology domain,Vairimorpha_ceranae
+AAA_12,PF13087.14,194,KAF5140953.1,-,618,5.4e-50,171.2,0.3,1,1,1.8e-53,1.4e-49,169.8,0.3,3,193,412,582,410,583,0.91,AAA domain,Vairimorpha_ceranae
+AAA_11,PF13086.14,260,KAF5140953.1,-,618,5.1e-39,136.2,1.1,1,2,2.5e-19,1.9e-15,58.9,0.0,2,92,226,307,225,325,0.84,AAA domain,Vairimorpha_ceranae
+AAA_11,PF13086.14,260,KAF5140953.1,-,618,5.1e-39,136.2,1.1,2,2,1.8e-24,1.3e-20,75.8,0.0,160,255,319,409,309,413,0.9,AAA domain,Vairimorpha_ceranae
+AAA_19,PF13245.13,134,KAF5140953.1,-,618,8.6e-12,46.9,0.0,1,1,6.1e-15,4.6e-11,44.5,0.0,1,131,230,409,230,412,0.8,AAA domain,Vairimorpha_ceranae
+Viral_helicase1,PF01443.26,229,KAF5140953.1,-,618,6.6e-09,37.4,0.1,1,1,5.4e-10,4.1e-06,28.2,0.0,47,228,358,579,324,580,0.7,Viral superfamily 1 RNA helicase core domain,Vairimorpha_ceranae
+ResIII,PF04851.23,164,KAF5140953.1,-,618,1.5e-05,26.5,3.2,1,1,2e-09,1.5e-05,26.5,3.2,3,139,225,385,223,402,0.71,"Type III restriction enzyme, res subunit",Vairimorpha_ceranae
+Y_phosphatase,PF00102.34,234,KAF5140057.1,-,236,2.3e-15,58.4,0.0,1,1,1.1e-16,5.6e-12,47.3,0.0,133,232,138,231,96,233,0.8,Protein-tyrosine phosphatase,Vairimorpha_ceranae
+NAC,PF01849.25,57,KAF5140855.1,-,83,7.4e-07,30.5,1.7,1,1,2.1e-11,1.1e-06,29.9,1.7,11,55,19,62,15,64,0.94,NAC domain,Vairimorpha_ceranae
+Sugar_tr,PF00083.31,452,KAF5139914.1,-,380,4.7e-32,113.0,23.0,1,2,7.1e-17,1.9e-12,48.4,9.5,45,188,43,178,12,187,0.8,Sugar (and other) transporter,Vairimorpha_ceranae
+Sugar_tr,PF00083.31,452,KAF5139914.1,-,380,4.7e-32,113.0,23.0,2,2,1.1e-23,2.9e-19,70.8,5.4,239,443,192,376,182,378,0.9,Sugar (and other) transporter,Vairimorpha_ceranae
+MFS_1,PF07690.23,348,KAF5139914.1,-,380,1.8e-10,41.8,13.1,1,1,6.9e-15,1.8e-10,41.8,13.1,9,312,14,304,6,313,0.74,Major Facilitator Superfamily,Vairimorpha_ceranae
+Hydrolase,PF00702.34,191,KAF5141414.1,-,237,1.3e-09,40.2,0.0,1,1,4.1e-13,2.2e-08,36.2,0.0,4,191,33,208,32,208,0.8,haloacid dehalogenase-like hydrolase,Vairimorpha_ceranae
+RNase_P_p30,PF01876.25,233,KAF5140020.1,-,234,8.4e-25,89.1,0.2,1,1,2.2e-29,1.2e-24,88.6,0.2,1,227,1,196,1,201,0.87,RNase P subunit p30,Vairimorpha_ceranae
+Hexokinase_1,PF00349.29,201,KAF5141402.1,-,336,1.2e-06,30.0,0.2,1,1,3.1e-11,1.7e-06,29.5,0.2,62,200,76,221,30,222,0.82,Hexokinase,Vairimorpha_ceranae
+ECU10_0150_N,PF32370.1,55,KAF5141200.1,-,337,7.1e-25,88.0,10.0,1,1,2.3e-29,1.2e-24,87.2,7.6,2,55,2,55,1,55,0.98,"ECU10_0150-like, N-terminal domain",Vairimorpha_ceranae
+Peptidase_M1,PF01433.27,218,KAF5139770.1,-,842,3.5e-84,283.3,2.3,1,1,3.9e-88,6.8e-84,282.4,2.3,5,218,219,433,215,433,0.98,Peptidase family M1 domain,Vairimorpha_ceranae
+Peptidase_M1_N,PF17900.7,186,KAF5139770.1,-,842,1.5e-35,124.5,1.4,1,1,5.2e-39,9.2e-35,121.9,0.9,1,186,10,180,10,180,0.85,Peptidase M1 N-terminal domain,Vairimorpha_ceranae
+ERAP1_C,PF11838.16,318,KAF5139770.1,-,842,1.3e-34,121.6,0.6,1,1,1e-38,1.9e-34,121.1,0.1,2,317,524,825,523,826,0.91,ERAP1-like C-terminal domain,Vairimorpha_ceranae
+Pyr_redox_2,PF07992.22,291,KAF5140617.1,-,283,2.4e-13,51.7,0.2,1,1,1.5e-13,1.4e-09,39.4,0.2,1,243,1,247,1,255,0.72,Pyridine nucleotide-disulphide oxidoreductase,Vairimorpha_ceranae
+NAD_binding_8,PF13450.14,68,KAF5140617.1,-,283,5.7e-07,31.2,0.0,1,1,1.4e-10,1.3e-06,30.1,0.0,1,34,5,38,5,56,0.88,NAD(P)-binding Rossmann-like domain,Vairimorpha_ceranae
+GDPD,PF03009.24,244,KAF5141110.1,-,294,5.5e-19,70.8,0.1,1,1,8.8e-22,4.7e-17,64.5,0.1,1,242,35,285,35,287,0.74,Glycerophosphoryl diester phosphodiesterase family,Vairimorpha_ceranae
+PDEase_I,PF00233.27,238,KAF5140511.1,-,269,1.4e-13,52.6,8.5,1,1,3e-16,1.6e-11,45.9,8.5,1,193,64,228,64,259,0.81,3'5'-cyclic nucleotide phosphodiesterase,Vairimorpha_ceranae
+DNA_pol_E_B,PF04042.22,210,KAF5141158.1,-,352,3.2e-08,34.8,0.2,1,1,1.9e-12,5e-08,34.2,0.2,80,208,189,320,157,322,0.85,DNA polymerase alpha/epsilon subunit B,Vairimorpha_ceranae
+OB_DPOA2,PF22062.4,109,KAF5141158.1,-,352,4e-06,28.3,0.0,1,1,2.7e-10,7.3e-06,27.4,0.0,57,107,85,135,44,137,0.85,"DNA polymerase alpha subunit B, OB domain",Vairimorpha_ceranae
+TK,PF00265.25,176,KAF5139713.1,-,197,7.8e-16,59.9,2.0,1,1,1.7e-20,9.2e-16,59.7,2.0,3,176,2,185,1,185,0.82,Thymidine kinase,Vairimorpha_ceranae
+Myb_DNA-binding,PF00249.39,46,KAF5140879.1,-,372,9.2e-10,40.0,0.1,1,1,1.1e-13,2e-09,39.0,0.1,4,44,206,246,204,248,0.96,Myb-like DNA-binding domain,Vairimorpha_ceranae
+SWIRM,PF04433.25,84,KAF5140879.1,-,372,4.6e-07,31.5,5.5,1,1,8.6e-11,1.5e-06,29.8,5.5,11,83,63,122,52,123,0.86,SWIRM domain,Vairimorpha_ceranae
+Myb_DNA-bind_6,PF13921.14,60,KAF5140879.1,-,372,2.2e-05,26.0,0.3,1,1,4.8e-09,8.5e-05,24.1,0.1,1,41,206,246,206,262,0.88,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Choline_kinase,PF01633.27,300,KAF5140781.1,-,292,2.4e-24,87.7,16.5,1,1,7.8e-28,1.4e-23,85.2,16.5,58,297,66,271,11,274,0.77,Choline/ethanolamine kinase,Vairimorpha_ceranae
+APH,PF01636.30,239,KAF5140781.1,-,292,1.6e-07,32.9,0.0,1,1,3.1e-11,5.6e-07,31.1,0.0,165,210,148,190,117,217,0.88,Phosphotransferase enzyme family,Vairimorpha_ceranae
+EcKL,PF02958.28,294,KAF5140781.1,-,292,7.1e-06,27.1,2.0,1,1,6.7e-10,1.2e-05,26.4,2.0,153,261,89,190,68,202,0.8,Ecdysteroid kinase-like family,Vairimorpha_ceranae
+RNase_PH,PF01138.28,130,KAF5141138.1,-,182,1.3e-10,43.3,0.1,1,1,4.3e-15,2.3e-10,42.5,0.1,3,130,2,118,1,118,0.86,"3' exoribonuclease family, domain 1",Vairimorpha_ceranae
+Pkinase,PF00069.32,262,KAF5141334.1,-,316,4.7e-62,211.3,0.0,1,1,2e-66,5.4e-62,211.1,0.0,3,262,9,261,7,261,0.93,Protein kinase domain,Vairimorpha_ceranae
+PK_Tyr_Ser-Thr,PF07714.24,258,KAF5141334.1,-,316,1.5e-35,124.3,0.0,1,1,6.7e-40,1.8e-35,124.0,0.0,1,249,7,247,7,258,0.9,Protein tyrosine and serine/threonine kinase,Vairimorpha_ceranae
+Myb_DNA-bind_6,PF13921.14,60,KAF5140066.1,-,267,4.4e-37,127.5,14.5,1,3,8.6e-18,2.3e-13,51.6,0.7,1,60,123,181,123,181,0.98,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-bind_6,PF13921.14,60,KAF5140066.1,-,267,4.4e-37,127.5,14.5,2,3,1.2e-20,3.2e-16,60.7,1.8,1,60,173,233,173,233,0.95,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-bind_6,PF13921.14,60,KAF5140066.1,-,267,4.4e-37,127.5,14.5,3,3,2.7e-10,7.2e-06,27.6,0.7,1,45,225,265,225,267,0.91,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-binding,PF00249.39,46,KAF5140066.1,-,267,3.5e-35,121.4,16.3,1,3,8.3e-13,2.2e-08,35.6,0.3,2,44,121,163,120,164,0.96,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-binding,PF00249.39,46,KAF5140066.1,-,267,3.5e-35,121.4,16.3,2,3,4.7e-17,1.2e-12,49.2,0.3,1,44,170,214,170,216,0.94,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Myb_DNA-binding,PF00249.39,46,KAF5140066.1,-,267,3.5e-35,121.4,16.3,3,3,5.3e-15,1.4e-10,42.6,0.5,1,45,222,263,222,264,0.96,Myb-like DNA-binding domain,Vairimorpha_ceranae
+Thioredoxin,PF00085.27,103,KAF5140040.1,-,493,6.3e-21,75.8,0.2,1,1,2.5e-19,4.5e-15,57.0,0.2,15,101,21,107,12,109,0.91,Thioredoxin,Vairimorpha_ceranae
+Thioredoxin_6,PF13848.13,184,KAF5140040.1,-,493,4.7e-11,44.4,14.4,1,1,5.9e-11,1e-06,30.3,2.5,34,180,298,442,284,446,0.78,Thioredoxin-like domain,Vairimorpha_ceranae
+Thioredoxin_2,PF13098.15,118,KAF5140040.1,-,493,7.2e-07,31.0,1.5,1,1,6.7e-10,1.2e-05,27.1,0.1,14,115,25,108,14,111,0.81,Thioredoxin-like domain,Vairimorpha_ceranae
+RhoGAP,PF00620.34,148,KAF5140406.1,-,273,3e-08,35.2,0.7,1,1,1.1e-12,6e-08,34.2,0.7,27,146,112,234,109,235,0.92,RhoGAP domain,Vairimorpha_ceranae
+CDT1,PF08839.19,173,KAF5140796.1,-,340,1.4e-06,30.2,6.4,1,1,9.5e-11,5.1e-06,28.3,6.4,1,96,82,210,82,308,0.73,DNA replication factor CDT1 like,Vairimorpha_ceranae
+MS_channel_2nd,PF00924.26,68,KAF5140134.1,-,332,2.3e-05,25.9,0.3,1,1,4.2e-10,2.3e-05,25.9,0.3,3,67,170,234,168,235,0.85,"Mechanosensitive ion channel, beta-domain",Vairimorpha_ceranae
+ABC_tran,PF00005.34,137,KAF5140249.1,-,586,3.3e-25,90.8,0.0,1,1,1.1e-29,5.8e-25,90.0,0.0,3,136,377,522,375,523,0.87,ABC transporter,Vairimorpha_ceranae
+Far-17a_AIG1,PF04750.21,202,KAF5140138.1,-,214,3.4e-27,96.7,20.2,1,1,8.1e-32,4.3e-27,96.4,20.2,5,196,16,207,12,210,0.9,FAR-17a/AIG1-like protein,Vairimorpha_ceranae
+Choline_transpo,PF04515.20,327,KAF5140259.1,-,424,1.3e-19,72.1,28.7,1,1,2.5e-24,1.3e-19,72.1,28.7,34,315,140,395,115,405,0.73,Plasma-membrane choline transporter,Vairimorpha_ceranae
+tRNA-synt_1b,PF00579.32,292,KAF5140969.1,-,297,3.4e-13,51.1,3.2,1,1,7.2e-17,3.9e-12,47.6,3.2,16,291,24,293,23,294,0.75,tRNA synthetases class I (W and Y),Vairimorpha_ceranae
+Pkinase,PF00069.32,262,KAF5141678.1,-,295,1.5e-56,193.2,1.0,1,1,1.5e-60,2e-56,192.9,1.0,1,259,4,254,4,257,0.91,Protein kinase domain,Vairimorpha_ceranae
+PK_Tyr_Ser-Thr,PF07714.24,258,KAF5141678.1,-,295,4.5e-38,132.6,0.1,1,1,4.3e-42,5.8e-38,132.2,0.1,2,254,5,251,4,254,0.85,Protein tyrosine and serine/threonine kinase,Vairimorpha_ceranae
+UL97,PF06734.21,306,KAF5141678.1,-,295,5.9e-07,30.5,0.1,1,1,7.3e-11,9.7e-07,29.8,0.1,92,149,102,158,85,171,0.86,UL97,Vairimorpha_ceranae
+Pkinase_fungal,PF17667.9,388,KAF5141678.1,-,295,1.1e-06,29.2,0.0,1,1,9.9e-10,1.3e-05,25.7,0.0,289,370,101,181,75,190,0.83,Fungal protein kinase,Vairimorpha_ceranae
+Choline_transpo,PF04515.20,327,KAF5139869.1,-,424,1.1e-20,75.6,33.4,1,1,2.1e-25,1.1e-20,75.6,33.4,7,311,114,399,112,404,0.74,Plasma-membrane choline transporter,Vairimorpha_ceranae
+DUF8860,PF31314.1,115,KAF5140031.1,-,389,1.2e-34,120.5,6.8,1,1,4.4e-39,1.2e-34,120.5,6.8,1,113,6,115,6,126,0.93,Domain of unknown function (DUF8860),Vairimorpha_ceranae
+zf-RRPl_C4,PF17026.12,108,KAF5141366.1,-,216,8.4e-17,62.9,18.8,1,1,1.6e-21,8.4e-17,62.9,18.8,3,106,16,116,14,118,0.91,Putative ribonucleoprotein zinc-finger pf C4 type,Vairimorpha_ceranae
+FH2,PF02181.29,372,KAF5139817.1,-,634,1.8e-14,55.2,9.5,1,1,3.3e-19,1.8e-14,55.2,9.5,15,241,307,517,293,521,0.76,Formin Homology 2 Domain,Vairimorpha_ceranae
+zf-C2H2_jaz,PF12171.16,27,KAF5140357.1,-,261,6e-08,34.2,5.7,1,1,2.2e-12,6e-08,34.2,5.7,3,27,160,184,159,184,0.96,Zinc-finger double-stranded RNA-binding,Vairimorpha_ceranae
+zf-met,PF12874.15,25,KAF5140357.1,-,261,6.3e-07,31.1,2.0,1,1,2.4e-11,6.3e-07,31.1,2.0,2,25,160,183,159,183,0.97,Zinc-finger of C2H2 type,Vairimorpha_ceranae

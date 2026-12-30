@@ -1,0 +1,15 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+PTP2                 PF17022.11   217 EOB11665.1           -            132   1.1e-22   66.8   9.5   1   1   1.3e-22   1.3e-22   66.6   9.5     1    87    54   131    54   132 0.98 Polar tube protein 2 from Microsporidia
+PTP2                 PF17022.11   217 EOB15197.1           -            277   1.3e-64  203.8  18.5   1   1   1.6e-64   1.6e-64  203.5  18.5     1   217    54   259    54   259 0.99 Polar tube protein 2 from Microsporidia
+#
+# Program:         hmmscan
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SCAN
+# Query file:      /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Nosema_bombycis_CQ1.faa
+# Target file:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/PF17022.hmm
+# Option settings: hmmscan --domtblout /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/HMMER_Results/Nosema_bombycis_CQ1_PTP2.domtblout --cpu 4 /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/06_PTP2_SSU_Targeted_Analysis/PF17022.hmm /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/results/04_Protein_Similarity/protein_input/Nosema_bombycis_CQ1.faa 
+# Current dir:     /mnt/d/CSB/Microsporidia_Comparative_Genomics_4Species/notebooks
+# Date:            Tue Dec 29 05:57:33 2026
+# [ok]

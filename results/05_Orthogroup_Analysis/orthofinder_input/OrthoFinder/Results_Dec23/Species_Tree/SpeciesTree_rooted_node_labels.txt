@@ -1,0 +1,1 @@
+(Encephalitozoon_intestinalis:0.38671,(Vairimorpha_ceranae:0.553736,(Nosema_granulosis:0.219702,Nosema_bombycis_CQ1:0.247819)N2:0.246973)N1:0.38671)N0;
